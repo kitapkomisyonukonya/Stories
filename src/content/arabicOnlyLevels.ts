@@ -2,8 +2,8 @@ import type { Level } from '../types';
 
 /**
  * Levels whose books have no English edition and always open in Arabic. None at the moment:
- * the old Arabic-only Pre-A1 editions were removed on 2026-11-28 and Pre-A1 is now English
- * (stories.json englishOnlyLevels) until its Arabic arrives.
+ * the old Arabic-only Pre-A1 editions were removed on 2026-11-28. Pre-A1 has an English and an
+ * Arabic edition; a book whose Arabic Pre-A1 has not arrived keeps Pre-A1 in stories.json englishOnlyLevels.
  */
 export const ARABIC_ONLY_LEVELS: readonly Level[] = [];
 export const isArabicOnlyLevel = (level: Level | null | undefined): boolean => Boolean(level && ARABIC_ONLY_LEVELS.includes(level));
