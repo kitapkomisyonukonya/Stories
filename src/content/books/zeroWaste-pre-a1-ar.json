@@ -6,678 +6,690 @@
  "collection": "today",
  "book": {
   "id": "zeroWaste-pre-a1-ar",
-  "title": "Zero Waste",
+  "title": "صِفْرُ النُّفَايَاتِ",
   "level": "Pre-A1",
   "baseFontSize": 12,
   "pages": [
    {
     "id": 1,
     "type": "story",
-    "title": "What Is Waste?",
+    "title": "مَا النُّفَايَاتُ؟",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/zeroWaste%2Fa2%2Fimages%2Fzero_waste_a2_ch1.jpeg?alt=media&token=e52d6569-c9bc-4be2-af52-25aa4ab214e8",
-    "content": "It is Saturday evening. Yusuf and his mother are in the kitchen. Yusuf helps her. There is some hard bread on the table. “Mom, this bread is hard. What can we do?” Yusuf asks.\n\nHis mother smiles. “Do not throw it away! It is not waste! We can make bread soup!” Yusuf is surprised. “What is waste, Mom?” he asks.\n\nMom laughs. “Waste is everything we throw away,” she says. “Hard bread, old boxes, bottles and bags. Every day, people throw away a lot of things. The bins in our city are full. But we can use many things again. Come here. Let’s look at our kitchen together.”",
+    "content": "إِنَّهُ مَسَاءُ السَّبْتِ. يُوسُفُ وَأُمُّهُ فِي الْمَطْبَخِ. يُسَاعِدُهَا يُوسُفُ. عَلَى الطَّاوِلَةِ بَعْضُ الْخُبْزِ الْيَابِسِ. «يَا أُمِّي، هَذَا الْخُبْزُ يَابِسٌ. مَاذَا نَسْتَطِيعُ أَنْ نَفْعَلَ؟»، يَسْأَلُ يُوسُفُ.\n\nتَبْتَسِمُ أُمُّهُ. «لَا تَرْمِهِ! هُوَ لَيْسَ نُفَايَاتٍ! نَسْتَطِيعُ أَنْ نَصْنَعَ شُورْبَةَ خُبْزٍ!» يُوسُفُ مُتَعَجِّبٌ. «مَا النُّفَايَاتُ يَا أُمِّي؟»، يَسْأَلُ.\n\nتَضْحَكُ الْأُمُّ. «النُّفَايَاتُ هِيَ كُلُّ شَيْءٍ نَرْمِيهِ»، تَقُولُ. «الْخُبْزُ الْيَابِسُ، وَالصَّنَادِيقُ الْقَدِيمَةُ، وَالْقَوَارِيرُ، وَالْأَكْيَاسُ. كُلَّ يَوْمٍ، يَرْمِي النَّاسُ أَشْيَاءَ كَثِيرَةً. الْحَاوِيَاتُ فِي مَدِينَتِنَا مُمْتَلِئَةٌ. لَكِنْ نَسْتَطِيعُ أَنْ نَسْتَعْمِلَ أَشْيَاءَ كَثِيرَةً مَرَّةً أُخْرَى. تَعَالَ إِلَى هُنَا. هَيَّا نَنْظُرْ إِلَى مَطْبَخِنَا مَعًا.»",
     "vocabulary": [
      {
-      "word": "waste",
-      "definition": "Things we throw away."
+      "word": "نُفَايَاتٍ",
+      "definition": "أَشْيَاءُ نَرْمِيهَا، لَا نُرِيدُهَا."
      },
      {
-      "word": "bins",
-      "definition": "Boxes for things we throw away."
+      "word": "الْحَاوِيَاتُ",
+      "definition": "صَنَادِيقُ كَبِيرَةٌ لِلنُّفَايَاتِ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "zeroWaste-pre-a1-quick-1",
+      "id": "zeroWaste-pre-a1-ar-quick-1",
       "type": "drag-drop",
-      "title": "What Is Waste?",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "مَا النُّفَايَاتُ؟",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Yusuf and his mother are in the kitchen.",
-         "They can make bread soup."
+         "يُوسُفُ وَأُمُّهُ فِي الْمَطْبَخِ.",
+         "نَسْتَطِيعُ أَنْ نَصْنَعَ شُورْبَةَ خُبْزٍ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "The bins in the city are empty."
+         "الْحَاوِيَاتُ فِي الْمَدِينَةِ فَارِغَةٌ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Yusuf and his mother are in the kitchen.",
-        "They can make bread soup."
+       "صَحِيحٌ": [
+        "يُوسُفُ وَأُمُّهُ فِي الْمَطْبَخِ.",
+        "نَسْتَطِيعُ أَنْ نَصْنَعَ شُورْبَةَ خُبْزٍ."
        ],
-       "False": [
-        "The bins in the city are empty."
+       "خَطَأٌ": [
+        "الْحَاوِيَاتُ فِي الْمَدِينَةِ فَارِغَةٌ."
        ]
       },
-      "explanation": "The answer is in Chapter 1.",
+      "explanation": "الجواب في الفصل ١.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What is on the table?",
+     "question": "خَمِّنْ: مَاذَا عَلَى الطَّاوِلَةِ؟",
      "options": [
-      "some hard bread",
-      "some new bottles",
-      "some flowers"
+      "خُبْزٌ يَابِسٌ",
+      "قَوَارِيرُ جَدِيدَةٌ",
+      "أَزْهَارٌ"
      ],
      "answer": 0,
-     "quote": "There is some hard bread on the table."
+     "quote": "عَلَى الطَّاوِلَةِ بَعْضُ الْخُبْزِ الْيَابِسِ."
     },
     "iCan": [
-     "I can say: Waste is everything we throw away."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: النُّفَايَاتُ هِيَ كُلُّ شَيْءٍ نَرْمِيهِ."
     ]
    },
    {
     "id": 2,
     "type": "story",
-    "title": "Paper and Glass",
+    "title": "الْوَرَقُ وَالزُّجَاجُ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/zeroWaste%2Fa2%2Fimages%2Fzero_waste_a2_ch2.jpeg?alt=media&token=b9bef184-e997-4ea1-9e65-06ad47c00164",
-    "content": "Yusuf looks at the table. There is an old box and an empty jar. “Are they waste, Mom?” he asks.\n\n“No, Yusuf,” Mom says. “This box is paper. Paper comes from trees. We can recycle it. Then people make new paper from it. This jar is glass. We can use it again. We can put sugar in it. We can put flowers in it, too. Old glass can go in the glass bin. Then people make new bottles and jars from it.”\n\nYusuf puts the box in the paper bin. Mom washes the jar.",
+    "content": "يَنْظُرُ يُوسُفُ إِلَى الطَّاوِلَةِ. هُنَاكَ صُنْدُوقٌ قَدِيمٌ وَمَرْطَبَانٌ فَارِغٌ. «هَلْ هُمَا نُفَايَاتٌ يَا أُمِّي؟»، يَسْأَلُ.\n\n«لَا يَا يُوسُفُ»، تَقُولُ الْأُمُّ. «هَذَا الصُّنْدُوقُ مِنْ وَرَقٍ. الْوَرَقُ يَأْتِي مِنَ الْأَشْجَارِ. نَسْتَطِيعُ أَنْ نُعِيدَ تَدْوِيرَهُ. ثُمَّ يَصْنَعُ النَّاسُ مِنْهُ وَرَقًا جَدِيدًا. هَذَا الْمَرْطَبَانُ مِنْ زُجَاجٍ. نَسْتَطِيعُ أَنْ نَسْتَعْمِلَهُ مَرَّةً أُخْرَى. نَسْتَطِيعُ أَنْ نَضَعَ فِيهِ السُّكَّرَ. وَنَسْتَطِيعُ أَنْ نَضَعَ فِيهِ الْأَزْهَارَ أَيْضًا. يُمْكِنُ أَنْ يَذْهَبَ الزُّجَاجُ الْقَدِيمُ إِلَى حَاوِيَةِ الزُّجَاجِ. ثُمَّ يَصْنَعُ النَّاسُ مِنْهُ قَوَارِيرَ وَمَرْطَبَانَاتٍ جَدِيدَةً.»\n\nيَضَعُ يُوسُفُ الصُّنْدُوقَ فِي حَاوِيَةِ الْوَرَقِ. تَغْسِلُ الْأُمُّ الْمَرْطَبَانَ.",
     "vocabulary": [
      {
-      "word": "jar",
-      "definition": "A glass box for food, like sugar or jam."
+      "word": "مَرْطَبَانٌ",
+      "definition": "إِنَاءٌ مِنْ زُجَاجٍ لِلطَّعَامِ."
      },
      {
-      "word": "recycle",
-      "definition": "Make new things from old things."
+      "word": "نُعِيدَ تَدْوِيرَهُ",
+      "definition": "يَصْنَعُ شَيْئًا جَدِيدًا مِنْ شَيْءٍ قَدِيمٍ."
      },
      {
-      "word": "glass",
-      "definition": "A hard material. You can see through it."
+      "word": "زُجَاجٍ",
+      "definition": "مَادَّةٌ صُلْبَةٌ، نَرَى مِنْ خِلَالِهَا."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "zeroWaste-pre-a1-quick-2",
+      "id": "zeroWaste-pre-a1-ar-quick-2",
       "type": "drag-drop",
-      "title": "Paper and Glass",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "الْوَرَقُ وَالزُّجَاجُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "We can use the jar again.",
-         "Yusuf puts the box in the paper bin."
+         "نَسْتَطِيعُ أَنْ نَسْتَعْمِلَ الْمَرْطَبَانَ مَرَّةً أُخْرَى.",
+         "يَضَعُ يُوسُفُ الصُّنْدُوقَ فِي حَاوِيَةِ الْوَرَقِ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "People can’t make new paper."
+         "لَا يَسْتَطِيعُ النَّاسُ أَنْ يَصْنَعُوا وَرَقًا جَدِيدًا."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "We can use the jar again.",
-        "Yusuf puts the box in the paper bin."
+       "صَحِيحٌ": [
+        "نَسْتَطِيعُ أَنْ نَسْتَعْمِلَ الْمَرْطَبَانَ مَرَّةً أُخْرَى.",
+        "يَضَعُ يُوسُفُ الصُّنْدُوقَ فِي حَاوِيَةِ الْوَرَقِ."
        ],
-       "False": [
-        "People can’t make new paper."
+       "خَطَأٌ": [
+        "لَا يَسْتَطِيعُ النَّاسُ أَنْ يَصْنَعُوا وَرَقًا جَدِيدًا."
        ]
       },
-      "explanation": "The answer is in Chapter 2.",
+      "explanation": "الجواب في الفصل ٢.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: Where does paper come from?",
+     "question": "خَمِّنْ: مِنْ أَيْنَ يَأْتِي الْوَرَقُ؟",
      "options": [
-      "from trees",
-      "from the sea",
-      "from glass"
+      "مِنَ الْأَشْجَارِ",
+      "مِنَ الْبَحْرِ",
+      "مِنَ الزُّجَاجِ"
      ],
      "answer": 0,
-     "quote": "Paper comes from trees."
+     "quote": "الْوَرَقُ يَأْتِي مِنَ الْأَشْجَارِ."
     },
     "iCan": [
-     "I can say: We can recycle paper and glass."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: نَسْتَطِيعُ أَنْ نُعِيدَ تَدْوِيرَ الْوَرَقِ وَالزُّجَاجِ."
     ]
    },
    {
     "id": 3,
     "type": "story",
-    "title": "Plastic and the Sea",
+    "title": "الْبِلَاسْتِيكُ وَالْبَحْرُ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/zeroWaste%2Fa2%2Fimages%2Fzero_waste_a2_ch3.jpeg?alt=media&token=117d3bca-7bb7-44b8-90cc-caa71b90da17",
-    "content": "Then Yusuf finds a plastic bottle. “And this, Mom?” he asks.\n\n“Plastic is a big problem,” Mom says. “Some people throw plastic into rivers and the sea. Fish and birds eat it. Then they are very sick. The water is dirty, too. So, we put plastic in the plastic bin. We never throw it on the ground or in the sea.” Yusuf looks sad. “Poor fish!” he says. Then he puts the bottle in the plastic bin.",
+    "content": "ثُمَّ يَجِدُ يُوسُفُ قَارُورَةً مِنَ الْبِلَاسْتِيكِ. «وَهَذِهِ يَا أُمِّي؟»، يَسْأَلُ.\n\n«الْبِلَاسْتِيكُ مُشْكِلَةٌ كَبِيرَةٌ»، تَقُولُ الْأُمُّ. «يَرْمِي بَعْضُ النَّاسِ الْبِلَاسْتِيكَ فِي الْأَنْهَارِ وَالْبَحْرِ. تَأْكُلُهُ الْأَسْمَاكُ وَالطُّيُورُ. ثُمَّ هِيَ مَرِيضَةٌ جِدًّا. وَالْمَاءُ وَسِخٌ أَيْضًا. لِذَلِكَ نَضَعُ الْبِلَاسْتِيكَ فِي حَاوِيَةِ الْبِلَاسْتِيكِ. وَلَا نَرْمِيهِ أَبَدًا عَلَى الْأَرْضِ أَوْ فِي الْبَحْرِ.» يَبْدُو يُوسُفُ حَزِينًا. «مِسْكِينَةٌ الْأَسْمَاكُ!»، يَقُولُ. ثُمَّ يَضَعُ الْقَارُورَةَ فِي حَاوِيَةِ الْبِلَاسْتِيكِ.",
     "vocabulary": [
      {
-      "word": "plastic",
-      "definition": "A light material. Bottles and bags are made of it."
+      "word": "الْبِلَاسْتِيكُ",
+      "definition": "مَادَّةٌ خَفِيفَةٌ، نَصْنَعُ مِنْهَا الْأَكْيَاسَ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "zeroWaste-pre-a1-quick-3",
+      "id": "zeroWaste-pre-a1-ar-quick-3",
       "type": "drag-drop",
-      "title": "Plastic and the Sea",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "الْبِلَاسْتِيكُ وَالْبَحْرُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Fish and birds eat plastic.",
-         "Yusuf puts the bottle in the plastic bin."
+         "تَأْكُلُ الْأَسْمَاكُ وَالطُّيُورُ الْبِلَاسْتِيكَ.",
+         "يَضَعُ يُوسُفُ الْقَارُورَةَ فِي حَاوِيَةِ الْبِلَاسْتِيكِ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Plastic is good for the sea."
+         "الْبِلَاسْتِيكُ جَيِّدٌ لِلْبَحْرِ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Fish and birds eat plastic.",
-        "Yusuf puts the bottle in the plastic bin."
+       "صَحِيحٌ": [
+        "تَأْكُلُ الْأَسْمَاكُ وَالطُّيُورُ الْبِلَاسْتِيكَ.",
+        "يَضَعُ يُوسُفُ الْقَارُورَةَ فِي حَاوِيَةِ الْبِلَاسْتِيكِ."
        ],
-       "False": [
-        "Plastic is good for the sea."
+       "خَطَأٌ": [
+        "الْبِلَاسْتِيكُ جَيِّدٌ لِلْبَحْرِ."
        ]
       },
-      "explanation": "The answer is in Chapter 3.",
+      "explanation": "الجواب في الفصل ٣.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What does Yusuf find?",
+     "question": "خَمِّنْ: مَاذَا يَجِدُ يُوسُفُ؟",
      "options": [
-      "a plastic bottle",
-      "a glass jar",
-      "an old phone"
+      "قَارُورَةً مِنَ الْبِلَاسْتِيكِ",
+      "مَرْطَبَانًا مِنْ زُجَاجٍ",
+      "هَاتِفًا قَدِيمًا"
      ],
      "answer": 0,
-     "quote": "Then Yusuf finds a plastic bottle."
+     "quote": "ثُمَّ يَجِدُ يُوسُفُ قَارُورَةً مِنَ الْبِلَاسْتِيكِ."
     },
     "iCan": [
-     "I can say: We put plastic in the plastic bin."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: نَضَعُ الْبِلَاسْتِيكَ فِي حَاوِيَةِ الْبِلَاسْتِيكِ."
     ]
    },
    {
     "id": 4,
     "type": "story",
-    "title": "Old Bread",
+    "title": "الْخُبْزُ الْقَدِيمُ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/zeroWaste%2Fa2%2Fimages%2Fzero_waste_a2_ch5.jpeg?alt=media&token=90699982-cbc6-4da8-bc4b-530dcf2b49c0",
-    "content": "Mom says again, “A lot of food goes in the bin. It is a big problem. And where is the biggest problem? It is at home! We buy a lot of food. Then we can’t eat it all. So, we only buy the food we need. And we eat yesterday’s bread first.” Yusuf smiles. “I like bread soup!” he says.",
+    "content": "تَقُولُ الْأُمُّ مَرَّةً أُخْرَى: «يَذْهَبُ طَعَامٌ كَثِيرٌ إِلَى الْحَاوِيَةِ. هَذِهِ مُشْكِلَةٌ كَبِيرَةٌ. وَأَيْنَ أَكْبَرُ مُشْكِلَةٍ؟ هِيَ فِي الْبَيْتِ! نَشْتَرِي طَعَامًا كَثِيرًا. ثُمَّ لَا نَسْتَطِيعُ أَنْ نَأْكُلَهُ كُلَّهُ. لِذَلِكَ نَشْتَرِي الطَّعَامَ الَّذِي نَحْتَاجُهُ فَقَطْ. وَنَأْكُلُ خُبْزَ الْأَمْسِ أَوَّلًا.» يَبْتَسِمُ يُوسُفُ. «أَنَا أُحِبُّ شُورْبَةَ الْخُبْزِ!»، يَقُولُ.",
     "vocabulary": [
      {
-      "word": "food",
-      "definition": "Things we eat."
+      "word": "طَعَامٌ",
+      "definition": "شَيْءٌ نَأْكُلُهُ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "zeroWaste-pre-a1-quick-4",
+      "id": "zeroWaste-pre-a1-ar-quick-4",
       "type": "drag-drop",
-      "title": "Old Bread",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "الْخُبْزُ الْقَدِيمُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "A lot of food goes in the bin.",
-         "They eat yesterday’s bread first."
+         "يَذْهَبُ طَعَامٌ كَثِيرٌ إِلَى الْحَاوِيَةِ.",
+         "نَأْكُلُ خُبْزَ الْأَمْسِ أَوَّلًا."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Yusuf doesn’t like bread soup."
+         "يُوسُفُ لَا يُحِبُّ شُورْبَةَ الْخُبْزِ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "A lot of food goes in the bin.",
-        "They eat yesterday’s bread first."
+       "صَحِيحٌ": [
+        "يَذْهَبُ طَعَامٌ كَثِيرٌ إِلَى الْحَاوِيَةِ.",
+        "نَأْكُلُ خُبْزَ الْأَمْسِ أَوَّلًا."
        ],
-       "False": [
-        "Yusuf doesn’t like bread soup."
+       "خَطَأٌ": [
+        "يُوسُفُ لَا يُحِبُّ شُورْبَةَ الْخُبْزِ."
        ]
       },
-      "explanation": "The answer is in Chapter 4.",
+      "explanation": "الجواب في الفصل ٤.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: Where is the biggest food problem?",
+     "question": "خَمِّنْ: أَيْنَ أَكْبَرُ مُشْكِلَةٍ؟",
      "options": [
-      "at home",
-      "at school",
-      "at the sea"
+      "فِي الْبَيْتِ",
+      "فِي الْمَدْرَسَةِ",
+      "فِي الْبَحْرِ"
      ],
      "answer": 0,
-     "quote": "It is at home!"
+     "quote": "هِيَ فِي الْبَيْتِ!"
     },
     "iCan": [
-     "I can say: We only buy the food we need."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: نَشْتَرِي الطَّعَامَ الَّذِي نَحْتَاجُهُ فَقَطْ."
     ]
    },
    {
     "id": 5,
     "type": "story",
-    "title": "Old Batteries",
+    "title": "الْبَطَّارِيَّاتُ الْقَدِيمَةُ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/zeroWaste%2Fa2%2Fimages%2Fzero_waste_a2_ch6.jpeg?alt=media&token=7d8bd405-f258-4d14-a34c-5d32daddc59e",
-    "content": "Yusuf opens a drawer. There are some old batteries in it. “Can I put these in the bin, Mom?” he asks.\n\n“No, Yusuf. Batteries are dangerous,” Mom says. “They can’t go in the kitchen bin. There is a battery bin at your school. Take them there.” Yusuf puts the batteries in his school bag. “And old phones?” he asks. “They go to a special bin, too,” Mom says. “People open them and take the good parts. They make new things with them.”",
+    "content": "يَفْتَحُ يُوسُفُ دُرْجًا. فِيهِ بَعْضُ الْبَطَّارِيَّاتِ الْقَدِيمَةِ. «هَلْ أَسْتَطِيعُ أَنْ أَضَعَ هَذِهِ فِي الْحَاوِيَةِ يَا أُمِّي؟»، يَسْأَلُ.\n\n«لَا يَا يُوسُفُ. الْبَطَّارِيَّاتُ خَطِيرَةٌ»، تَقُولُ الْأُمُّ. «لَا يُمْكِنُ أَنْ تَذْهَبَ إِلَى حَاوِيَةِ الْمَطْبَخِ. فِي مَدْرَسَتِكَ حَاوِيَةٌ لِلْبَطَّارِيَّاتِ. خُذْهَا إِلَى هُنَاكَ.» يَضَعُ يُوسُفُ الْبَطَّارِيَّاتِ فِي حَقِيبَتِهِ الْمَدْرَسِيَّةِ. «وَالْهَوَاتِفُ الْقَدِيمَةُ؟»، يَسْأَلُ. «هِيَ تَذْهَبُ إِلَى حَاوِيَةٍ خَاصَّةٍ أَيْضًا»، تَقُولُ الْأُمُّ. «يَفْتَحُهَا النَّاسُ، وَيَأْخُذُونَ الْأَجْزَاءَ الْجَيِّدَةَ. يَصْنَعُونَ بِهَا أَشْيَاءَ جَدِيدَةً.»",
     "vocabulary": [
      {
-      "word": "batteries",
-      "definition": "Small things with power for phones and toys."
+      "word": "الْبَطَّارِيَّاتِ",
+      "definition": "فِيهَا كَهْرَبَاءُ لِلْهَاتِفِ وَاللُّعَبِ."
      },
      {
-      "word": "dangerous",
-      "definition": "It can hurt you."
+      "word": "خَطِيرَةٌ",
+      "definition": "يُؤْذِي النَّاسَ وَالْأَرْضَ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "zeroWaste-pre-a1-quick-5",
+      "id": "zeroWaste-pre-a1-ar-quick-5",
       "type": "drag-drop",
-      "title": "Old Batteries",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "الْبَطَّارِيَّاتُ الْقَدِيمَةُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Batteries are dangerous.",
-         "There is a battery bin at Yusuf’s school."
+         "الْبَطَّارِيَّاتُ خَطِيرَةٌ.",
+         "فِي مَدْرَسَةِ يُوسُفَ حَاوِيَةٌ لِلْبَطَّارِيَّاتِ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Batteries go in the kitchen bin."
+         "تَذْهَبُ الْبَطَّارِيَّاتُ إِلَى حَاوِيَةِ الْمَطْبَخِ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Batteries are dangerous.",
-        "There is a battery bin at Yusuf’s school."
+       "صَحِيحٌ": [
+        "الْبَطَّارِيَّاتُ خَطِيرَةٌ.",
+        "فِي مَدْرَسَةِ يُوسُفَ حَاوِيَةٌ لِلْبَطَّارِيَّاتِ."
        ],
-       "False": [
-        "Batteries go in the kitchen bin."
+       "خَطَأٌ": [
+        "تَذْهَبُ الْبَطَّارِيَّاتُ إِلَى حَاوِيَةِ الْمَطْبَخِ."
        ]
       },
-      "explanation": "The answer is in Chapter 5.",
+      "explanation": "الجواب في الفصل ٥.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What is in the drawer?",
+     "question": "خَمِّنْ: مَاذَا فِي الدُّرْجِ؟",
      "options": [
-      "old batteries",
-      "hard bread",
-      "flowers"
+      "بَطَّارِيَّاتٌ قَدِيمَةٌ",
+      "خُبْزٌ يَابِسٌ",
+      "أَزْهَارٌ"
      ],
      "answer": 0,
-     "quote": "There are some old batteries in it."
+     "quote": "فِيهِ بَعْضُ الْبَطَّارِيَّاتِ الْقَدِيمَةِ."
     },
     "iCan": [
-     "I can say: Batteries are dangerous."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: الْبَطَّارِيَّاتُ خَطِيرَةٌ."
     ]
    },
    {
     "id": 6,
     "type": "story",
-    "title": "The Three Rs",
+    "title": "الرَّاءَاتُ الثَّلَاثُ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/zeroWaste%2Fa2%2Fimages%2Fzero_waste_a2_ch9.jpeg?alt=media&token=bf375533-669e-4e30-853c-8bcde6ba48d9",
-    "content": "Yusuf looks at the bins. “Mom, is there zero waste in our house now?” he asks.\n\nMom laughs. “Zero Waste doesn’t mean ‘no waste,’ Yusuf. It means less waste. Remember the three Rs,” she says. “Reduce: use less. Reuse: use things again. Recycle: make new things from old things.” Yusuf shows three fingers. “Reduce, reuse, recycle!” he says.\n\nThe next day, they go to the shop. Yusuf takes his own bag. “No plastic bags today, Mom!” he says. Mom is very happy.",
+    "content": "يَنْظُرُ يُوسُفُ إِلَى الْحَاوِيَاتِ. «يَا أُمِّي، هَلْ فِي بَيْتِنَا الْآنَ صِفْرُ نُفَايَاتٍ؟»، يَسْأَلُ.\n\nتَضْحَكُ الْأُمُّ. «صِفْرُ النُّفَايَاتِ لَا يَعْنِي “بِلَا نُفَايَاتٍ” يَا يُوسُفُ. هُوَ يَعْنِي نُفَايَاتٍ أَقَلَّ. تَذَكَّرِ الرَّاءَاتِ الثَّلَاثَ»، تَقُولُ. «قَلِّلْ: اسْتَعْمِلْ أَقَلَّ. أَعِدِ الِاسْتِعْمَالَ: اسْتَعْمِلِ الْأَشْيَاءَ مَرَّةً أُخْرَى. أَعِدِ التَّدْوِيرَ: اصْنَعْ أَشْيَاءَ جَدِيدَةً مِنْ أَشْيَاءَ قَدِيمَةٍ.» يُرِي يُوسُفُ ثَلَاثَ أَصَابِعَ. «قَلِّلْ، أَعِدِ الِاسْتِعْمَالَ، أَعِدِ التَّدْوِيرَ!»، يَقُولُ.\n\nفِي الْيَوْمِ التَّالِي، يَذْهَبَانِ إِلَى الدُّكَّانِ. يَأْخُذُ يُوسُفُ كِيسَهُ الْخَاصَّ. «الْيَوْمَ بِلَا أَكْيَاسٍ مِنَ الْبِلَاسْتِيكِ يَا أُمِّي!»، يَقُولُ. الْأُمُّ سَعِيدَةٌ جِدًّا.",
     "vocabulary": [
      {
-      "word": "reduce",
-      "definition": "Use less."
+      "word": "قَلِّلْ",
+      "definition": "اسْتَعْمِلْ أَشْيَاءَ قَلِيلَةً."
      },
      {
-      "word": "reuse",
-      "definition": "Use things again."
+      "word": "أَعِدِ الِاسْتِعْمَالَ",
+      "definition": "اسْتَعْمِلِ الشَّيْءَ مَرَّةً أُخْرَى."
+     },
+     {
+      "word": "أَعِدِ التَّدْوِيرَ",
+      "definition": "اصْنَعْ مِنَ الْقَدِيمِ شَيْئًا جَدِيدًا."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "zeroWaste-pre-a1-quick-6",
+      "id": "zeroWaste-pre-a1-ar-quick-6",
       "type": "drag-drop",
-      "title": "The Three Rs",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "الرَّاءَاتُ الثَّلَاثُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Zero Waste means less waste.",
-         "Yusuf takes his own bag to the shop."
+         "صِفْرُ النُّفَايَاتِ يَعْنِي نُفَايَاتٍ أَقَلَّ.",
+         "يَأْخُذُ يُوسُفُ كِيسَهُ الْخَاصَّ إِلَى الدُّكَّانِ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Zero Waste means no waste."
+         "صِفْرُ النُّفَايَاتِ يَعْنِي بِلَا نُفَايَاتٍ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Zero Waste means less waste.",
-        "Yusuf takes his own bag to the shop."
+       "صَحِيحٌ": [
+        "صِفْرُ النُّفَايَاتِ يَعْنِي نُفَايَاتٍ أَقَلَّ.",
+        "يَأْخُذُ يُوسُفُ كِيسَهُ الْخَاصَّ إِلَى الدُّكَّانِ."
        ],
-       "False": [
-        "Zero Waste means no waste."
+       "خَطَأٌ": [
+        "صِفْرُ النُّفَايَاتِ يَعْنِي بِلَا نُفَايَاتٍ."
        ]
       },
-      "explanation": "The answer is in Chapter 6.",
+      "explanation": "الجواب في الفصل ٦.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: How many Rs are there?",
+     "question": "خَمِّنْ: كَمْ رَاءً هُنَاكَ؟",
      "options": [
-      "three",
-      "two",
-      "four"
+      "ثَلَاثٌ",
+      "اثْنَتَانِ",
+      "أَرْبَعٌ"
      ],
      "answer": 0,
-     "quote": "Remember the three Rs,"
+     "quote": "تَذَكَّرِ الرَّاءَاتِ الثَّلَاثَ"
     },
     "iCan": [
-     "I can say: Reduce, reuse, recycle!"
+     "أَسْتَطِيعُ أَنْ أَقُولَ: قَلِّلْ، أَعِدِ الِاسْتِعْمَالَ، أَعِدِ التَّدْوِيرَ!"
     ]
    },
    {
     "id": 7,
     "type": "glossary",
-    "title": "Master Glossary",
-    "content": "All the words of the story in one place.",
+    "title": "المعجم الرئيسي",
+    "content": "كَلِمَاتُ الْقِصَّةِ فِي مَكَانٍ وَاحِدٍ.",
     "image": "",
     "vocabulary": [
      {
-      "word": "waste",
-      "definition": "Things we throw away.",
+      "word": "نُفَايَاتٍ",
+      "definition": "أَشْيَاءُ نَرْمِيهَا، لَا نُرِيدُهَا.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "What Is Waste?",
-      "storyExample": "It is not waste!"
+      "chapterTitle": "مَا النُّفَايَاتُ؟",
+      "storyExample": "هُوَ لَيْسَ نُفَايَاتٍ!"
      },
      {
-      "word": "bins",
-      "definition": "Boxes for things we throw away.",
+      "word": "الْحَاوِيَاتُ",
+      "definition": "صَنَادِيقُ كَبِيرَةٌ لِلنُّفَايَاتِ.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "What Is Waste?",
-      "storyExample": "The bins in our city are full."
+      "chapterTitle": "مَا النُّفَايَاتُ؟",
+      "storyExample": "الْحَاوِيَاتُ فِي مَدِينَتِنَا مُمْتَلِئَةٌ."
      },
      {
-      "word": "jar",
-      "definition": "A glass box for food, like sugar or jam.",
+      "word": "مَرْطَبَانٌ",
+      "definition": "إِنَاءٌ مِنْ زُجَاجٍ لِلطَّعَامِ.",
       "level": "Pre-A1",
       "chapter": 2,
-      "chapterTitle": "Paper and Glass",
-      "storyExample": "There is an old box and an empty jar."
+      "chapterTitle": "الْوَرَقُ وَالزُّجَاجُ",
+      "storyExample": "هُنَاكَ صُنْدُوقٌ قَدِيمٌ وَمَرْطَبَانٌ فَارِغٌ."
      },
      {
-      "word": "recycle",
-      "definition": "Make new things from old things.",
+      "word": "نُعِيدَ تَدْوِيرَهُ",
+      "definition": "يَصْنَعُ شَيْئًا جَدِيدًا مِنْ شَيْءٍ قَدِيمٍ.",
       "level": "Pre-A1",
       "chapter": 2,
-      "chapterTitle": "Paper and Glass",
-      "storyExample": "We can recycle it."
+      "chapterTitle": "الْوَرَقُ وَالزُّجَاجُ",
+      "storyExample": "نَسْتَطِيعُ أَنْ نُعِيدَ تَدْوِيرَهُ."
      },
      {
-      "word": "glass",
-      "definition": "A hard material. You can see through it.",
+      "word": "زُجَاجٍ",
+      "definition": "مَادَّةٌ صُلْبَةٌ، نَرَى مِنْ خِلَالِهَا.",
       "level": "Pre-A1",
       "chapter": 2,
-      "chapterTitle": "Paper and Glass",
-      "storyExample": "This jar is glass."
+      "chapterTitle": "الْوَرَقُ وَالزُّجَاجُ",
+      "storyExample": "هَذَا الْمَرْطَبَانُ مِنْ زُجَاجٍ."
      },
      {
-      "word": "plastic",
-      "definition": "A light material. Bottles and bags are made of it.",
+      "word": "الْبِلَاسْتِيكُ",
+      "definition": "مَادَّةٌ خَفِيفَةٌ، نَصْنَعُ مِنْهَا الْأَكْيَاسَ.",
       "level": "Pre-A1",
       "chapter": 3,
-      "chapterTitle": "Plastic and the Sea",
-      "storyExample": "Then Yusuf finds a plastic bottle."
+      "chapterTitle": "الْبِلَاسْتِيكُ وَالْبَحْرُ",
+      "storyExample": "ثُمَّ يَجِدُ يُوسُفُ قَارُورَةً مِنَ الْبِلَاسْتِيكِ."
      },
      {
-      "word": "food",
-      "definition": "Things we eat.",
+      "word": "طَعَامٌ",
+      "definition": "شَيْءٌ نَأْكُلُهُ.",
       "level": "Pre-A1",
       "chapter": 4,
-      "chapterTitle": "Old Bread",
-      "storyExample": "Mom says again, “A lot of food goes in the bin."
+      "chapterTitle": "الْخُبْزُ الْقَدِيمُ",
+      "storyExample": "تَقُولُ الْأُمُّ مَرَّةً أُخْرَى: «يَذْهَبُ طَعَامٌ كَثِيرٌ إِلَى الْحَاوِيَةِ."
      },
      {
-      "word": "batteries",
-      "definition": "Small things with power for phones and toys.",
+      "word": "الْبَطَّارِيَّاتِ",
+      "definition": "فِيهَا كَهْرَبَاءُ لِلْهَاتِفِ وَاللُّعَبِ.",
       "level": "Pre-A1",
       "chapter": 5,
-      "chapterTitle": "Old Batteries",
-      "storyExample": "There are some old batteries in it."
+      "chapterTitle": "الْبَطَّارِيَّاتُ الْقَدِيمَةُ",
+      "storyExample": "فِيهِ بَعْضُ الْبَطَّارِيَّاتِ الْقَدِيمَةِ."
      },
      {
-      "word": "dangerous",
-      "definition": "It can hurt you.",
+      "word": "خَطِيرَةٌ",
+      "definition": "يُؤْذِي النَّاسَ وَالْأَرْضَ.",
       "level": "Pre-A1",
       "chapter": 5,
-      "chapterTitle": "Old Batteries",
-      "storyExample": "Batteries are dangerous,”"
+      "chapterTitle": "الْبَطَّارِيَّاتُ الْقَدِيمَةُ",
+      "storyExample": "الْبَطَّارِيَّاتُ خَطِيرَةٌ»، تَقُولُ الْأُمُّ."
      },
      {
-      "word": "reduce",
-      "definition": "Use less.",
+      "word": "قَلِّلْ",
+      "definition": "اسْتَعْمِلْ أَشْيَاءَ قَلِيلَةً.",
       "level": "Pre-A1",
       "chapter": 6,
-      "chapterTitle": "The Three Rs",
-      "storyExample": "“Reduce: use less."
+      "chapterTitle": "الرَّاءَاتُ الثَّلَاثُ",
+      "storyExample": "«قَلِّلْ: اسْتَعْمِلْ أَقَلَّ."
      },
      {
-      "word": "reuse",
-      "definition": "Use things again.",
+      "word": "أَعِدِ الِاسْتِعْمَالَ",
+      "definition": "اسْتَعْمِلِ الشَّيْءَ مَرَّةً أُخْرَى.",
       "level": "Pre-A1",
       "chapter": 6,
-      "chapterTitle": "The Three Rs",
-      "storyExample": "Reuse: use things again."
+      "chapterTitle": "الرَّاءَاتُ الثَّلَاثُ",
+      "storyExample": "أَعِدِ الِاسْتِعْمَالَ: اسْتَعْمِلِ الْأَشْيَاءَ مَرَّةً أُخْرَى."
+     },
+     {
+      "word": "أَعِدِ التَّدْوِيرَ",
+      "definition": "اصْنَعْ مِنَ الْقَدِيمِ شَيْئًا جَدِيدًا.",
+      "level": "Pre-A1",
+      "chapter": 6,
+      "chapterTitle": "الرَّاءَاتُ الثَّلَاثُ",
+      "storyExample": "أَعِدِ التَّدْوِيرَ: اصْنَعْ أَشْيَاءَ جَدِيدَةً مِنْ أَشْيَاءَ قَدِيمَةٍ.»"
      }
     ]
    },
    {
     "id": 8,
     "type": "final-challenge",
-    "title": "Final Challenge",
-    "content": "Answer the questions.",
+    "title": "التحدي النهائي",
+    "content": "أَجِبْ عَنِ الْأَسْئِلَةِ.",
     "image": "",
     "exercises": [
      {
-      "id": "zeroWaste-pre-a1-final-1",
+      "id": "zeroWaste-pre-a1-ar-final-1",
       "type": "multiple-choice",
-      "title": "Who is with Yusuf in the kitchen?",
-      "instructions": "Choose the answer.",
-      "question": "Who is with Yusuf in the kitchen?",
+      "title": "مَنْ مَعَ يُوسُفَ فِي الْمَطْبَخِ؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "مَنْ مَعَ يُوسُفَ فِي الْمَطْبَخِ؟",
       "options": [
-       "his mother",
-       "his grandpa",
-       "his teacher"
+       "أُمُّهُ",
+       "جَدُّهُ",
+       "مُعَلِّمُهُ"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: his mother.",
+      "explanation": "الجواب: أمه.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "zeroWaste-pre-a1-final-2",
+      "id": "zeroWaste-pre-a1-ar-final-2",
       "type": "multiple-choice",
-      "title": "What can they make from hard bread?",
-      "instructions": "Choose the answer.",
-      "question": "What can they make from hard bread?",
+      "title": "مَاذَا نَصْنَعُ مِنَ الْخُبْزِ الْيَابِسِ؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "مَاذَا نَصْنَعُ مِنَ الْخُبْزِ الْيَابِسِ؟",
       "options": [
-       "bread soup",
-       "new paper",
-       "a jar"
+       "شُورْبَةَ خُبْزٍ",
+       "وَرَقًا جَدِيدًا",
+       "مَرْطَبَانًا"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: bread soup.",
+      "explanation": "الجواب: شوربة خبز.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "zeroWaste-pre-a1-final-3",
+      "id": "zeroWaste-pre-a1-ar-final-3",
       "type": "multiple-choice",
-      "title": "Where do old batteries go?",
-      "instructions": "Choose the answer.",
-      "question": "Where do old batteries go?",
+      "title": "إِلَى أَيْنَ تَذْهَبُ الْبَطَّارِيَّاتُ الْقَدِيمَةُ؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "إِلَى أَيْنَ تَذْهَبُ الْبَطَّارِيَّاتُ الْقَدِيمَةُ؟",
       "options": [
-       "to the battery bin",
-       "to the kitchen bin",
-       "to the sea"
+       "إِلَى حَاوِيَةِ الْبَطَّارِيَّاتِ",
+       "إِلَى حَاوِيَةِ الْمَطْبَخِ",
+       "إِلَى الْبَحْرِ"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: to the battery bin.",
+      "explanation": "الجواب: إلى حاوية البطاريات.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "zeroWaste-pre-a1-final-4",
+      "id": "zeroWaste-pre-a1-ar-final-4",
       "type": "multiple-choice",
-      "title": "What does Zero Waste mean?",
-      "instructions": "Choose the answer.",
-      "question": "What does Zero Waste mean?",
+      "title": "مَاذَا يَعْنِي صِفْرُ النُّفَايَاتِ؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "مَاذَا يَعْنِي صِفْرُ النُّفَايَاتِ؟",
       "options": [
-       "less waste",
-       "no waste",
-       "more waste"
+       "نُفَايَاتٍ أَقَلَّ",
+       "بِلَا نُفَايَاتٍ",
+       "نُفَايَاتٍ أَكْثَرَ"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: less waste.",
+      "explanation": "الجواب: نفايات أقل.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "zeroWaste-pre-a1-final-words",
+      "id": "zeroWaste-pre-a1-ar-final-words",
       "type": "matching",
-      "title": "Words",
-      "instructions": "Match the word and the meaning.",
-      "question": "What does it mean?",
+      "title": "الْكَلِمَاتُ",
+      "instructions": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا.",
+      "question": "مَا الْمَعْنَى؟",
       "matchingHeadings": {
-       "left": "Word",
-       "right": "Meaning"
+       "left": "الْكَلِمَةُ",
+       "right": "الْمَعْنَى"
       },
       "matchingPairs": [
        {
-        "left": "waste",
-        "right": "Things we throw away."
+        "left": "نُفَايَاتٍ",
+        "right": "أَشْيَاءُ نَرْمِيهَا، لَا نُرِيدُهَا."
        },
        {
-        "left": "jar",
-        "right": "A glass box for food, like sugar or jam."
+        "left": "مَرْطَبَانٌ",
+        "right": "إِنَاءٌ مِنْ زُجَاجٍ لِلطَّعَامِ."
        },
        {
-        "left": "plastic",
-        "right": "A light material. Bottles and bags are made of it."
+        "left": "الْبِلَاسْتِيكُ",
+        "right": "مَادَّةٌ خَفِيفَةٌ، نَصْنَعُ مِنْهَا الْأَكْيَاسَ."
        },
        {
-        "left": "food",
-        "right": "Things we eat."
+        "left": "طَعَامٌ",
+        "right": "شَيْءٌ نَأْكُلُهُ."
        }
       ],
       "correctAnswer": {
-       "waste": "Things we throw away.",
-       "jar": "A glass box for food, like sugar or jam.",
-       "plastic": "A light material. Bottles and bags are made of it.",
-       "food": "Things we eat."
+       "نُفَايَاتٍ": "أَشْيَاءُ نَرْمِيهَا، لَا نُرِيدُهَا.",
+       "مَرْطَبَانٌ": "إِنَاءٌ مِنْ زُجَاجٍ لِلطَّعَامِ.",
+       "الْبِلَاسْتِيكُ": "مَادَّةٌ خَفِيفَةٌ، نَصْنَعُ مِنْهَا الْأَكْيَاسَ.",
+       "طَعَامٌ": "شَيْءٌ نَأْكُلُهُ."
       },
-      "explanation": "The meanings are in the Word Notes.",
+      "explanation": "المعاني في ملاحظات الكلمات.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Look at the Master Glossary."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "انْظُرْ إِلَى الْمُعْجَمِ الرَّئِيسِيِّ."
       }
      },
      {
-      "id": "zeroWaste-pre-a1-final-order",
+      "id": "zeroWaste-pre-a1-ar-final-order",
       "type": "sequencing",
-      "title": "The Story",
-      "instructions": "Put the story in order.",
-      "question": "What happens first?",
+      "title": "الْقِصَّةُ",
+      "instructions": "رَتِّبِ الْقِصَّةَ.",
+      "question": "مَاذَا يَحْدُثُ أَوَّلًا؟",
       "sequencingItems": [
        {
         "id": "1",
-        "text": "Yusuf and his mother find some hard bread."
+        "text": "يَجِدُ يُوسُفُ وَأُمُّهُ خُبْزًا يَابِسًا."
        },
        {
         "id": "2",
-        "text": "Yusuf puts the box in the paper bin."
+        "text": "يَضَعُ يُوسُفُ الصُّنْدُوقَ فِي حَاوِيَةِ الْوَرَقِ."
        },
        {
         "id": "3",
-        "text": "Yusuf puts the bottle in the plastic bin."
+        "text": "يَضَعُ يُوسُفُ الْقَارُورَةَ فِي حَاوِيَةِ الْبِلَاسْتِيكِ."
        },
        {
         "id": "4",
-        "text": "Mom talks about food in the bin."
+        "text": "تَتَكَلَّمُ الْأُمُّ عَنِ الطَّعَامِ فِي الْحَاوِيَةِ."
        },
        {
         "id": "5",
-        "text": "Yusuf puts the batteries in his school bag."
+        "text": "يَضَعُ يُوسُفُ الْبَطَّارِيَّاتِ فِي حَقِيبَتِهِ."
        },
        {
         "id": "6",
-        "text": "Yusuf takes his own bag to the shop."
+        "text": "يَأْخُذُ يُوسُفُ كِيسَهُ إِلَى الدُّكَّانِ."
        }
       ],
       "correctAnswer": [
@@ -688,10 +700,10 @@
        "5",
        "6"
       ],
-      "explanation": "This is the order of the chapters.",
+      "explanation": "هذا ترتيب الفصول.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Look at the chapters again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "انْظُرْ إِلَى الْفُصُولِ مَرَّةً أُخْرَى."
       }
      }
     ]

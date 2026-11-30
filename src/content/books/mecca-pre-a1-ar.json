@@ -6,652 +6,652 @@
  "collection": "history",
  "book": {
   "id": "mecca-pre-a1-ar",
-  "title": "Bilal ibn Rabah and Mecca",
+  "title": "بِلَالُ بْنُ رَبَاحٍ وَمَكَّةُ",
   "level": "Pre-A1",
   "baseFontSize": 13,
   "pages": [
    {
     "id": 1,
     "type": "story",
-    "title": "A Beautiful Voice",
+    "title": "صَوْتٌ جَمِيلٌ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/mecca%2Fa2%2Fimages%2Fmecca_a2_ch4.png?alt=media&token=973d7f83-3ddb-4692-87c6-62963772b371",
-    "content": "It is Friday. Yusuf and Grandpa are together at home. Then they hear the adhan from the mosque. Yusuf listens. “Grandpa, who gives the first adhan?” he asks. Grandpa smiles. “His name is Bilal. He has got a very beautiful voice. Listen to his story, my boy.” “Great! I love stories!” Yusuf says.\n\n“Bilal lives in Mecca a long time ago,” Grandpa says. “He is a slave. His mother is a slave, too. Bilal works for a rich man. The man’s name is Umayya. Bilal works all day. He looks after the camels in the hot sun. It is very difficult.”",
+    "content": "إِنَّهُ يَوْمُ الْجُمُعَةِ. يُوسُفُ وَالْجَدُّ مَعًا فِي الْبَيْتِ. ثُمَّ يَسْمَعَانِ الْأَذَانَ مِنَ الْمَسْجِدِ. يَسْتَمِعُ يُوسُفُ. «يَا جَدِّي، مَنْ يَرْفَعُ الْأَذَانَ الْأَوَّلَ؟»، يَسْأَلُ. يَبْتَسِمُ الْجَدُّ. «اسْمُهُ بِلَالٌ. عِنْدَهُ صَوْتٌ جَمِيلٌ جِدًّا. اسْتَمِعْ إِلَى قِصَّتِهِ يَا وَلَدِي.» «رَائِعٌ! أَنَا أُحِبُّ الْقِصَصَ!»، يَقُولُ يُوسُفُ.\n\n«يَعِيشُ بِلَالٌ فِي مَكَّةَ قَبْلَ زَمَنٍ طَوِيلٍ»، يَقُولُ الْجَدُّ. «هُوَ عَبْدٌ. أُمُّهُ أَمَةٌ أَيْضًا. يَعْمَلُ بِلَالٌ لِرَجُلٍ غَنِيٍّ. اسْمُ الرَّجُلِ أُمَيَّةُ. يَعْمَلُ بِلَالٌ طُولَ الْيَوْمِ. هُوَ يَرْعَى الْجِمَالَ تَحْتَ الشَّمْسِ الْحَارَّةِ. هَذَا صَعْبٌ جِدًّا.»",
     "vocabulary": [
      {
-      "word": "adhan",
-      "definition": "The call to prayer from the mosque."
+      "word": "الْأَذَانَ",
+      "definition": "نِدَاءٌ لِلصَّلَاةِ مِنَ الْمَسْجِدِ."
      },
      {
-      "word": "voice",
-      "definition": "The sound of a person when they talk or sing."
+      "word": "صَوْتٌ",
+      "definition": "نَسْمَعُهُ بِالْأُذُنِ."
      },
      {
-      "word": "slave",
-      "definition": "A person who works for another person and is not free."
+      "word": "عَبْدٌ",
+      "definition": "إِنْسَانٌ يَمْلِكُهُ إِنْسَانٌ آخَرُ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "mecca-pre-a1-quick-1",
+      "id": "mecca-pre-a1-ar-quick-1",
       "type": "drag-drop",
-      "title": "A Beautiful Voice",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "صَوْتٌ جَمِيلٌ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Bilal has got a beautiful voice.",
-         "Bilal looks after the camels."
+         "عِنْدَ بِلَالٍ صَوْتٌ جَمِيلٌ.",
+         "يَرْعَى بِلَالٌ الْجِمَالَ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Bilal is a rich man."
+         "بِلَالٌ رَجُلٌ غَنِيٌّ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Bilal has got a beautiful voice.",
-        "Bilal looks after the camels."
+       "صَحِيحٌ": [
+        "عِنْدَ بِلَالٍ صَوْتٌ جَمِيلٌ.",
+        "يَرْعَى بِلَالٌ الْجِمَالَ."
        ],
-       "False": [
-        "Bilal is a rich man."
+       "خَطَأٌ": [
+        "بِلَالٌ رَجُلٌ غَنِيٌّ."
        ]
       },
-      "explanation": "The answer is in Chapter 1.",
+      "explanation": "الجواب في الفصل ١.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: Who gives the first adhan?",
+     "question": "خَمِّنْ: مَنْ يَرْفَعُ الْأَذَانَ الْأَوَّلَ؟",
      "options": [
-      "Bilal",
-      "Umayya",
-      "Yusuf"
+      "بِلَالٌ",
+      "أُمَيَّةُ",
+      "يُوسُفُ"
      ],
      "answer": 0,
-     "quote": "His name is Bilal."
+     "quote": "اسْمُهُ بِلَالٌ."
     },
     "iCan": [
-     "I can say: Bilal is a slave in Mecca."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: بِلَالٌ عَبْدٌ فِي مَكَّةَ."
     ]
    },
    {
     "id": 2,
     "type": "story",
-    "title": "Life in Old Mecca",
+    "title": "الْحَيَاةُ فِي مَكَّةَ الْقَدِيمَةِ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/mecca%2Fa2%2Fimages%2Fmecca_a2_ch2.png?alt=media&token=9b4da4cd-2f99-4e5e-b0f3-5a7d27d3bd72",
-    "content": "“Is Umayya a good man, Grandpa?” Yusuf asks.\n\n“No, Yusuf,” Grandpa says. “He is not kind to Bilal. In Mecca, many people pray to idols. Umayya loves his idols, too. Life in Mecca is not fair. Some people are very rich. They have got a lot of gold. They eat from gold plates. But many people are poor. They are hungry. Some people say, ‘Bilal is a slave. He is not important.’ Bilal is very sad.”",
+    "content": "«هَلْ أُمَيَّةُ رَجُلٌ طَيِّبٌ يَا جَدِّي؟»، يَسْأَلُ يُوسُفُ.\n\n«لَا يَا يُوسُفُ»، يَقُولُ الْجَدُّ. «هُوَ غَيْرُ رَحِيمٍ بِبِلَالٍ. فِي مَكَّةَ، يَعْبُدُ كَثِيرٌ مِنَ النَّاسِ الْأَصْنَامَ. أُمَيَّةُ يُحِبُّ أَصْنَامَهُ أَيْضًا. الْحَيَاةُ فِي مَكَّةَ غَيْرُ عَادِلَةٍ. بَعْضُ النَّاسِ أَغْنِيَاءُ جِدًّا. عِنْدَهُمْ ذَهَبٌ كَثِيرٌ. يَأْكُلُونَ فِي صُحُونٍ مِنْ ذَهَبٍ. لَكِنْ كَثِيرٌ مِنَ النَّاسِ فُقَرَاءُ. هُمْ جَائِعُونَ. يَقُولُ بَعْضُ النَّاسِ: “بِلَالٌ عَبْدٌ. هُوَ غَيْرُ مُهِمٍّ.” بِلَالٌ حَزِينٌ جِدًّا.»",
     "vocabulary": [
      {
-      "word": "idols",
-      "definition": "Things of stone or wood. Some people pray to them."
+      "word": "الْأَصْنَامَ",
+      "definition": "أَشْيَاءُ مِنْ حَجَرٍ أَوْ خَشَبٍ، يَعْبُدُهَا النَّاسُ."
      },
      {
-      "word": "fair",
-      "definition": "Good and right for everybody."
+      "word": "عَادِلَةٍ",
+      "definition": "يُعْطِي كُلَّ إِنْسَانٍ حَقَّهُ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "mecca-pre-a1-quick-2",
+      "id": "mecca-pre-a1-ar-quick-2",
       "type": "drag-drop",
-      "title": "Life in Old Mecca",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "الْحَيَاةُ فِي مَكَّةَ الْقَدِيمَةِ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Many people in Mecca pray to idols.",
-         "Many people are poor."
+         "يَعْبُدُ كَثِيرٌ مِنَ النَّاسِ فِي مَكَّةَ الْأَصْنَامَ.",
+         "كَثِيرٌ مِنَ النَّاسِ فُقَرَاءُ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Life in Mecca is fair."
+         "الْحَيَاةُ فِي مَكَّةَ عَادِلَةٌ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Many people in Mecca pray to idols.",
-        "Many people are poor."
+       "صَحِيحٌ": [
+        "يَعْبُدُ كَثِيرٌ مِنَ النَّاسِ فِي مَكَّةَ الْأَصْنَامَ.",
+        "كَثِيرٌ مِنَ النَّاسِ فُقَرَاءُ."
        ],
-       "False": [
-        "Life in Mecca is fair."
+       "خَطَأٌ": [
+        "الْحَيَاةُ فِي مَكَّةَ عَادِلَةٌ."
        ]
       },
-      "explanation": "The answer is in Chapter 2.",
+      "explanation": "الجواب في الفصل ٢.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: Is Umayya kind to Bilal?",
+     "question": "خَمِّنْ: هَلْ أُمَيَّةُ رَحِيمٌ بِبِلَالٍ؟",
      "options": [
-      "No, he isn’t.",
-      "Yes, he is.",
-      "He is his brother."
+      "لَا، هُوَ غَيْرُ رَحِيمٍ.",
+      "نَعَمْ، هُوَ رَحِيمٌ.",
+      "هُوَ أَخُوهُ."
      ],
      "answer": 0,
-     "quote": "He is not kind to Bilal."
+     "quote": "هُوَ غَيْرُ رَحِيمٍ بِبِلَالٍ."
     },
     "iCan": [
-     "I can say: Life in Mecca is not fair."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: الْحَيَاةُ فِي مَكَّةَ غَيْرُ عَادِلَةٍ."
     ]
    },
    {
     "id": 3,
     "type": "story",
-    "title": "Allah Is One",
+    "title": "اللهُ وَاحِدٌ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/mecca%2Fa2%2Fimages%2Fmecca_a2_ch7.png?alt=media&token=80500b12-4498-4ad9-aaec-b93667802336",
-    "content": "Yusuf is sad, too. “Poor Bilal!” he says.\n\n“But one day, Bilal hears some news,” Grandpa says. “There is a new Prophet in Mecca. His name is Muhammad (pbuh). He tells people about Allah. Allah is One. Do not pray to idols. All people are equal. Bilal thinks about this for many days. One night, he goes to Abu Bakr’s house. Abu Bakr is a friend of the Prophet (pbuh). He tells Bilal about Islam. Bilal believes in Allah. He is a Muslim now!”",
+    "content": "يُوسُفُ حَزِينٌ أَيْضًا. «مِسْكِينٌ بِلَالٌ!»، يَقُولُ.\n\n«لَكِنْ فِي يَوْمٍ، يَسْمَعُ بِلَالٌ أَخْبَارًا»، يَقُولُ الْجَدُّ. «فِي مَكَّةَ نَبِيٌّ جَدِيدٌ. اسْمُهُ مُحَمَّدٌ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ). يُحَدِّثُ النَّاسَ عَنِ اللهِ. اللهُ وَاحِدٌ. لَا تَعْبُدُوا الْأَصْنَامَ. كُلُّ النَّاسِ مُتَسَاوُونَ. يُفَكِّرُ بِلَالٌ فِي هَذَا أَيَّامًا كَثِيرَةً. فِي لَيْلَةٍ، يَذْهَبُ إِلَى بَيْتِ أَبِي بَكْرٍ. أَبُو بَكْرٍ صَدِيقٌ لِلنَّبِيِّ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ). يُحَدِّثُ بِلَالًا عَنِ الْإِسْلَامِ. بِلَالٌ يُؤْمِنُ بِاللهِ. هُوَ الْآنَ مُسْلِمٌ!»",
     "vocabulary": [
      {
-      "word": "equal",
-      "definition": "The same; nobody is better."
+      "word": "مُتَسَاوُونَ",
+      "definition": "بَعْضُهُمْ مِثْلُ بَعْضٍ."
      },
      {
-      "word": "believes",
-      "definition": "Thinks something is true."
+      "word": "يُؤْمِنُ",
+      "definition": "يَقْبَلُ الْحَقَّ بِقَلْبِهِ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "mecca-pre-a1-quick-3",
+      "id": "mecca-pre-a1-ar-quick-3",
       "type": "drag-drop",
-      "title": "Allah Is One",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "اللهُ وَاحِدٌ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "The Prophet (pbuh) says all people are equal.",
-         "Bilal is a Muslim now."
+         "يَقُولُ النَّبِيُّ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ): كُلُّ النَّاسِ مُتَسَاوُونَ.",
+         "بِلَالٌ الْآنَ مُسْلِمٌ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Abu Bakr prays to idols."
+         "أَبُو بَكْرٍ يَعْبُدُ الْأَصْنَامَ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "The Prophet (pbuh) says all people are equal.",
-        "Bilal is a Muslim now."
+       "صَحِيحٌ": [
+        "يَقُولُ النَّبِيُّ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ): كُلُّ النَّاسِ مُتَسَاوُونَ.",
+        "بِلَالٌ الْآنَ مُسْلِمٌ."
        ],
-       "False": [
-        "Abu Bakr prays to idols."
+       "خَطَأٌ": [
+        "أَبُو بَكْرٍ يَعْبُدُ الْأَصْنَامَ."
        ]
       },
-      "explanation": "The answer is in Chapter 3.",
+      "explanation": "الجواب في الفصل ٣.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: Where does Bilal go one night?",
+     "question": "خَمِّنْ: إِلَى أَيْنَ يَذْهَبُ بِلَالٌ فِي لَيْلَةٍ؟",
      "options": [
-      "to Abu Bakr’s house",
-      "to the sea",
-      "to Medina"
+      "إِلَى بَيْتِ أَبِي بَكْرٍ",
+      "إِلَى الْبَحْرِ",
+      "إِلَى الْمَدِينَةِ"
      ],
      "answer": 0,
-     "quote": "One night, he goes to Abu Bakr’s house."
+     "quote": "فِي لَيْلَةٍ، يَذْهَبُ إِلَى بَيْتِ أَبِي بَكْرٍ."
     },
     "iCan": [
-     "I can say: Bilal believes in Allah."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: بِلَالٌ يُؤْمِنُ بِاللهِ."
     ]
    },
    {
     "id": 4,
     "type": "story",
-    "title": "A Hot Rock",
+    "title": "صَخْرَةٌ سَاخِنَةٌ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/mecca%2Fa2%2Fimages%2Fmecca_a2_ch9.png?alt=media&token=de7d6436-0cd2-4eed-af16-d0b9e83b84bc",
-    "content": "“Is Umayya happy, Grandpa?” Yusuf asks.\n\n“No, he is very angry,” Grandpa says. “He takes Bilal out in the hot sun. He puts a big, hot rock on Bilal. ‘Pray to our idols!’ he shouts. But Bilal only says, ‘One, One. Allah is One.’ Bilal is in a lot of pain, but his heart is very strong. Then Abu Bakr comes. He gives Umayya some gold. He takes the rock off Bilal. ‘You are free now, Bilal,’ he says. Bilal is very happy. He thanks Allah.”",
+    "content": "«هَلْ أُمَيَّةُ سَعِيدٌ يَا جَدِّي؟»، يَسْأَلُ يُوسُفُ.\n\n«لَا، هُوَ غَاضِبٌ جِدًّا»، يَقُولُ الْجَدُّ. «يُخْرِجُ بِلَالًا إِلَى الشَّمْسِ الْحَارَّةِ. يَضَعُ صَخْرَةً كَبِيرَةً سَاخِنَةً عَلَى بِلَالٍ. “اعْبُدْ أَصْنَامَنَا!”، يَصْرُخُ. لَكِنْ بِلَالٌ يَقُولُ فَقَطْ: “أَحَدٌ، أَحَدٌ. اللهُ أَحَدٌ.” بِلَالٌ فِي أَلَمٍ شَدِيدٍ، لَكِنْ قَلْبُهُ قَوِيٌّ جِدًّا. ثُمَّ يَأْتِي أَبُو بَكْرٍ. يُعْطِي أُمَيَّةَ ذَهَبًا. يَرْفَعُ الصَّخْرَةَ عَنْ بِلَالٍ. “أَنْتَ الْآنَ حُرٌّ يَا بِلَالُ”، يَقُولُ. بِلَالٌ سَعِيدٌ جِدًّا. يَشْكُرُ اللهَ.»",
     "vocabulary": [
      {
-      "word": "rock",
-      "definition": "A big, hard stone."
+      "word": "صَخْرَةً",
+      "definition": "حَجَرٌ كَبِيرٌ جِدًّا."
      },
      {
-      "word": "free",
-      "definition": "Not a slave any more."
+      "word": "حُرٌّ",
+      "definition": "غَيْرُ عَبْدٍ، يَعْمَلُ لِنَفْسِهِ."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
-      "id": "mecca-pre-a1-quick-4",
+      "id": "mecca-pre-a1-ar-quick-4",
       "type": "drag-drop",
-      "title": "A Hot Rock",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "صَخْرَةٌ سَاخِنَةٌ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Bilal says, ‘Allah is One.’",
-         "Abu Bakr gives Umayya some gold."
+         "يَقُولُ بِلَالٌ: اللهُ أَحَدٌ.",
+         "يُعْطِي أَبُو بَكْرٍ أُمَيَّةَ ذَهَبًا."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Bilal prays to the idols."
+         "يَعْبُدُ بِلَالٌ الْأَصْنَامَ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Bilal says, ‘Allah is One.’",
-        "Abu Bakr gives Umayya some gold."
+       "صَحِيحٌ": [
+        "يَقُولُ بِلَالٌ: اللهُ أَحَدٌ.",
+        "يُعْطِي أَبُو بَكْرٍ أُمَيَّةَ ذَهَبًا."
        ],
-       "False": [
-        "Bilal prays to the idols."
+       "خَطَأٌ": [
+        "يَعْبُدُ بِلَالٌ الْأَصْنَامَ."
        ]
       },
-      "explanation": "The answer is in Chapter 4.",
+      "explanation": "الجواب في الفصل ٤.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What is on Bilal?",
+     "question": "خَمِّنْ: مَاذَا يَضَعُ أُمَيَّةُ عَلَى بِلَالٍ؟",
      "options": [
-      "a hot rock",
-      "a blanket",
-      "a basket"
+      "صَخْرَةً سَاخِنَةً",
+      "بَطَّانِيَّةً",
+      "سَلَّةً"
      ],
      "answer": 0,
-     "quote": "He puts a big, hot rock on Bilal."
+     "quote": "يَضَعُ صَخْرَةً كَبِيرَةً سَاخِنَةً عَلَى بِلَالٍ."
     },
     "iCan": [
-     "I can say: Bilal is free now."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: بِلَالٌ الْآنَ حُرٌّ."
     ]
    },
    {
     "id": 5,
     "type": "story",
-    "title": "A New City",
+    "title": "مَدِينَةٌ جَدِيدَةٌ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/mecca%2Fa2%2Fimages%2Fmecca_a2_ch10.png?alt=media&token=43996fc5-3581-49f6-99f8-dc3ffd9e01d0",
-    "content": "Yusuf smiles. “Bilal is free!” he says. “Where does he go?”\n\n“Later, the Muslims go to a new city,” Grandpa says. “Its name is Medina. They build a mosque there. It is time to pray. The Prophet (pbuh) wants a man for the adhan. Who is it? It is Bilal! His voice is very beautiful. And he is never afraid. Bilal goes up on a high roof. People are quiet. Everybody waits.”",
+    "content": "يَبْتَسِمُ يُوسُفُ. «بِلَالٌ حُرٌّ!»، يَقُولُ. «إِلَى أَيْنَ يَذْهَبُ؟»\n\n«بَعْدَ ذَلِكَ، يَذْهَبُ الْمُسْلِمُونَ إِلَى مَدِينَةٍ جَدِيدَةٍ»، يَقُولُ الْجَدُّ. «اسْمُهَا الْمَدِينَةُ. يَبْنُونَ هُنَاكَ مَسْجِدًا. حَانَ وَقْتُ الصَّلَاةِ. يُرِيدُ النَّبِيُّ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ) رَجُلًا لِلْأَذَانِ. مَنْ هُوَ؟ هُوَ بِلَالٌ! صَوْتُهُ جَمِيلٌ جِدًّا. وَهُوَ لَا يَخَافُ أَبَدًا. يَصْعَدُ بِلَالٌ عَلَى سَطْحٍ عَالٍ. النَّاسُ سَاكِتُونَ. الْجَمِيعُ يَنْتَظِرُ.»",
     "vocabulary": [],
     "hotspots": [],
     "exercises": [
      {
-      "id": "mecca-pre-a1-quick-5",
+      "id": "mecca-pre-a1-ar-quick-5",
       "type": "drag-drop",
-      "title": "A New City",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "مَدِينَةٌ جَدِيدَةٌ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "The Muslims build a mosque in Medina.",
-         "Bilal goes up on a high roof."
+         "يَبْنِي الْمُسْلِمُونَ مَسْجِدًا فِي الْمَدِينَةِ.",
+         "يَصْعَدُ بِلَالٌ عَلَى سَطْحٍ عَالٍ."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Bilal is afraid."
+         "بِلَالٌ يَخَافُ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "The Muslims build a mosque in Medina.",
-        "Bilal goes up on a high roof."
+       "صَحِيحٌ": [
+        "يَبْنِي الْمُسْلِمُونَ مَسْجِدًا فِي الْمَدِينَةِ.",
+        "يَصْعَدُ بِلَالٌ عَلَى سَطْحٍ عَالٍ."
        ],
-       "False": [
-        "Bilal is afraid."
+       "خَطَأٌ": [
+        "بِلَالٌ يَخَافُ."
        ]
       },
-      "explanation": "The answer is in Chapter 5.",
+      "explanation": "الجواب في الفصل ٥.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What is the name of the new city?",
+     "question": "خَمِّنْ: مَا اسْمُ الْمَدِينَةِ الْجَدِيدَةِ؟",
      "options": [
-      "Medina",
-      "Mecca",
-      "Cairo"
+      "الْمَدِينَةُ",
+      "مَكَّةُ",
+      "الْقَاهِرَةُ"
      ],
      "answer": 0,
-     "quote": "Its name is Medina."
+     "quote": "اسْمُهَا الْمَدِينَةُ."
     },
     "iCan": [
-     "I can say: The Muslims go to Medina."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: يَذْهَبُ الْمُسْلِمُونَ إِلَى الْمَدِينَةِ."
     ]
    },
    {
     "id": 6,
     "type": "story",
-    "title": "The First Adhan",
+    "title": "الْأَذَانُ الْأَوَّلُ",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/mecca%2Fa2%2Fimages%2Fmecca_a2_ch11.png?alt=media&token=2a892d1b-9ec9-4806-b178-d9e9f60c8f9d",
-    "content": "Yusuf sits up. “What does Bilal say?” he asks.\n\n“Bilal says, ‘Allahu akbar! Allah is the greatest!’” Grandpa says. “People hear his voice. They come to the mosque. They pray together. Rich people and poor people stand side by side. Bilal is not a slave now. He is a friend of the Prophet (pbuh). All people are equal. Only a good heart makes a person better.”\n\nThen they hear the adhan again. Yusuf stands up. “Grandpa, let’s go to the mosque!” he says. Grandpa takes his hand. They walk to the mosque together.",
+    "content": "يَعْتَدِلُ يُوسُفُ فِي جِلْسَتِهِ. «مَاذَا يَقُولُ بِلَالٌ؟»، يَسْأَلُ.\n\n«يَقُولُ بِلَالٌ: “اللهُ أَكْبَرُ! اللهُ أَكْبَرُ!”»، يَقُولُ الْجَدُّ. «يَسْمَعُ النَّاسُ صَوْتَهُ. يَأْتُونَ إِلَى الْمَسْجِدِ. يُصَلُّونَ مَعًا. يَقِفُ الْأَغْنِيَاءُ وَالْفُقَرَاءُ جَنْبًا إِلَى جَنْبٍ. بِلَالٌ الْآنَ لَيْسَ عَبْدًا. هُوَ صَدِيقٌ لِلنَّبِيِّ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ). كُلُّ النَّاسِ مُتَسَاوُونَ. الْقَلْبُ الطَّيِّبُ فَقَطْ يَجْعَلُ الْإِنْسَانَ أَفْضَلَ.»\n\nثُمَّ يَسْمَعَانِ الْأَذَانَ مَرَّةً أُخْرَى. يَقُومُ يُوسُفُ. «يَا جَدِّي، هَيَّا نَذْهَبْ إِلَى الْمَسْجِدِ!»، يَقُولُ. يَأْخُذُ الْجَدُّ بِيَدِهِ. يَمْشِيَانِ إِلَى الْمَسْجِدِ مَعًا.",
     "vocabulary": [],
     "hotspots": [],
     "exercises": [
      {
-      "id": "mecca-pre-a1-quick-6",
+      "id": "mecca-pre-a1-ar-quick-6",
       "type": "drag-drop",
-      "title": "The First Adhan",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
+      "title": "الْأَذَانُ الْأَوَّلُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اقْرَأْ. ضَعْ كُلَّ جُمْلَةٍ فِي مَكَانِهَا.",
       "dragDropGroups": [
        {
-        "group": "True",
+        "group": "صَحِيحٌ",
         "items": [
-         "Rich people and poor people pray together.",
-         "Bilal is a friend of the Prophet (pbuh)."
+         "يُصَلِّي الْأَغْنِيَاءُ وَالْفُقَرَاءُ مَعًا.",
+         "بِلَالٌ صَدِيقٌ لِلنَّبِيِّ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ)."
         ]
        },
        {
-        "group": "False",
+        "group": "خَطَأٌ",
         "items": [
-         "Bilal is a slave now."
+         "بِلَالٌ الْآنَ عَبْدٌ."
         ]
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Rich people and poor people pray together.",
-        "Bilal is a friend of the Prophet (pbuh)."
+       "صَحِيحٌ": [
+        "يُصَلِّي الْأَغْنِيَاءُ وَالْفُقَرَاءُ مَعًا.",
+        "بِلَالٌ صَدِيقٌ لِلنَّبِيِّ (صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ)."
        ],
-       "False": [
-        "Bilal is a slave now."
+       "خَطَأٌ": [
+        "بِلَالٌ الْآنَ عَبْدٌ."
        ]
       },
-      "explanation": "The answer is in Chapter 6.",
+      "explanation": "الجواب في الفصل ٦.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Read the chapter again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "اقْرَأِ الْفَصْلَ مَرَّةً أُخْرَى."
       }
      }
     ],
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What does Bilal say first?",
+     "question": "خَمِّنْ: مَاذَا يَقُولُ بِلَالٌ أَوَّلًا؟",
      "options": [
-      "Allahu akbar!",
-      "Good night!",
-      "Hello!"
+      "اللهُ أَكْبَرُ!",
+      "تُصْبِحُونَ عَلَى خَيْرٍ!",
+      "مَرْحَبًا!"
      ],
      "answer": 0,
-     "quote": "Bilal says, ‘Allahu akbar! Allah is the greatest!’"
+     "quote": "يَقُولُ بِلَالٌ: “اللهُ أَكْبَرُ! اللهُ أَكْبَرُ!”"
     },
     "iCan": [
-     "I can say: All people are equal."
+     "أَسْتَطِيعُ أَنْ أَقُولَ: كُلُّ النَّاسِ مُتَسَاوُونَ."
     ]
    },
    {
     "id": 7,
     "type": "glossary",
-    "title": "Master Glossary",
-    "content": "All the words of the story in one place.",
+    "title": "المعجم الرئيسي",
+    "content": "كَلِمَاتُ الْقِصَّةِ فِي مَكَانٍ وَاحِدٍ.",
     "image": "",
     "vocabulary": [
      {
-      "word": "adhan",
-      "definition": "The call to prayer from the mosque.",
+      "word": "الْأَذَانَ",
+      "definition": "نِدَاءٌ لِلصَّلَاةِ مِنَ الْمَسْجِدِ.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "A Beautiful Voice",
-      "storyExample": "Then they hear the adhan from the mosque."
+      "chapterTitle": "صَوْتٌ جَمِيلٌ",
+      "storyExample": "ثُمَّ يَسْمَعَانِ الْأَذَانَ مِنَ الْمَسْجِدِ."
      },
      {
-      "word": "voice",
-      "definition": "The sound of a person when they talk or sing.",
+      "word": "صَوْتٌ",
+      "definition": "نَسْمَعُهُ بِالْأُذُنِ.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "A Beautiful Voice",
-      "storyExample": "He has got a very beautiful voice."
+      "chapterTitle": "صَوْتٌ جَمِيلٌ",
+      "storyExample": "عِنْدَهُ صَوْتٌ جَمِيلٌ جِدًّا."
      },
      {
-      "word": "slave",
-      "definition": "A person who works for another person and is not free.",
+      "word": "عَبْدٌ",
+      "definition": "إِنْسَانٌ يَمْلِكُهُ إِنْسَانٌ آخَرُ.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "A Beautiful Voice",
-      "storyExample": "“He is a slave."
+      "chapterTitle": "صَوْتٌ جَمِيلٌ",
+      "storyExample": "«هُوَ عَبْدٌ."
      },
      {
-      "word": "idols",
-      "definition": "Things of stone or wood. Some people pray to them.",
+      "word": "الْأَصْنَامَ",
+      "definition": "أَشْيَاءُ مِنْ حَجَرٍ أَوْ خَشَبٍ، يَعْبُدُهَا النَّاسُ.",
       "level": "Pre-A1",
       "chapter": 2,
-      "chapterTitle": "Life in Old Mecca",
-      "storyExample": "In Mecca, many people pray to idols."
+      "chapterTitle": "الْحَيَاةُ فِي مَكَّةَ الْقَدِيمَةِ",
+      "storyExample": "فِي مَكَّةَ، يَعْبُدُ كَثِيرٌ مِنَ النَّاسِ الْأَصْنَامَ."
      },
      {
-      "word": "fair",
-      "definition": "Good and right for everybody.",
+      "word": "عَادِلَةٍ",
+      "definition": "يُعْطِي كُلَّ إِنْسَانٍ حَقَّهُ.",
       "level": "Pre-A1",
       "chapter": 2,
-      "chapterTitle": "Life in Old Mecca",
-      "storyExample": "Life in Mecca is not fair."
+      "chapterTitle": "الْحَيَاةُ فِي مَكَّةَ الْقَدِيمَةِ",
+      "storyExample": "الْحَيَاةُ فِي مَكَّةَ غَيْرُ عَادِلَةٍ."
      },
      {
-      "word": "equal",
-      "definition": "The same; nobody is better.",
+      "word": "مُتَسَاوُونَ",
+      "definition": "بَعْضُهُمْ مِثْلُ بَعْضٍ.",
       "level": "Pre-A1",
       "chapter": 3,
-      "chapterTitle": "Allah Is One",
-      "storyExample": "All people are equal."
+      "chapterTitle": "اللهُ وَاحِدٌ",
+      "storyExample": "كُلُّ النَّاسِ مُتَسَاوُونَ."
      },
      {
-      "word": "believes",
-      "definition": "Thinks something is true.",
+      "word": "يُؤْمِنُ",
+      "definition": "يَقْبَلُ الْحَقَّ بِقَلْبِهِ.",
       "level": "Pre-A1",
       "chapter": 3,
-      "chapterTitle": "Allah Is One",
-      "storyExample": "Bilal believes in Allah."
+      "chapterTitle": "اللهُ وَاحِدٌ",
+      "storyExample": "بِلَالٌ يُؤْمِنُ بِاللهِ."
      },
      {
-      "word": "rock",
-      "definition": "A big, hard stone.",
+      "word": "صَخْرَةً",
+      "definition": "حَجَرٌ كَبِيرٌ جِدًّا.",
       "level": "Pre-A1",
       "chapter": 4,
-      "chapterTitle": "A Hot Rock",
-      "storyExample": "He puts a big, hot rock on Bilal."
+      "chapterTitle": "صَخْرَةٌ سَاخِنَةٌ",
+      "storyExample": "يَضَعُ صَخْرَةً كَبِيرَةً سَاخِنَةً عَلَى بِلَالٍ."
      },
      {
-      "word": "free",
-      "definition": "Not a slave any more.",
+      "word": "حُرٌّ",
+      "definition": "غَيْرُ عَبْدٍ، يَعْمَلُ لِنَفْسِهِ.",
       "level": "Pre-A1",
       "chapter": 4,
-      "chapterTitle": "A Hot Rock",
-      "storyExample": "‘You are free now, Bilal,’ he says."
+      "chapterTitle": "صَخْرَةٌ سَاخِنَةٌ",
+      "storyExample": "“أَنْتَ الْآنَ حُرٌّ يَا بِلَالُ”، يَقُولُ."
      }
     ]
    },
    {
     "id": 8,
     "type": "final-challenge",
-    "title": "Final Challenge",
-    "content": "Answer the questions.",
+    "title": "التحدي النهائي",
+    "content": "أَجِبْ عَنِ الْأَسْئِلَةِ.",
     "image": "",
     "exercises": [
      {
-      "id": "mecca-pre-a1-final-1",
+      "id": "mecca-pre-a1-ar-final-1",
       "type": "multiple-choice",
-      "title": "Who tells Yusuf the story?",
-      "instructions": "Choose the answer.",
-      "question": "Who tells Yusuf the story?",
+      "title": "مَنْ يَحْكِي الْقِصَّةَ لِيُوسُفَ؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "مَنْ يَحْكِي الْقِصَّةَ لِيُوسُفَ؟",
       "options": [
-       "his grandpa",
-       "his dad",
-       "his mom"
+       "جَدُّهُ",
+       "أَبُوهُ",
+       "أُمُّهُ"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: his grandpa.",
+      "explanation": "الجواب: جده.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "mecca-pre-a1-final-2",
+      "id": "mecca-pre-a1-ar-final-2",
       "type": "multiple-choice",
-      "title": "Who is Bilal’s master?",
-      "instructions": "Choose the answer.",
-      "question": "Who is Bilal’s master?",
+      "title": "لِمَنْ يَعْمَلُ بِلَالٌ؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "لِمَنْ يَعْمَلُ بِلَالٌ؟",
       "options": [
-       "Umayya",
-       "Abu Bakr",
-       "Yusuf"
+       "لِأُمَيَّةَ",
+       "لِأَبِي بَكْرٍ",
+       "لِيُوسُفَ"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: Umayya.",
+      "explanation": "الجواب: لأمية.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "mecca-pre-a1-final-3",
+      "id": "mecca-pre-a1-ar-final-3",
       "type": "multiple-choice",
-      "title": "Who makes Bilal free?",
-      "instructions": "Choose the answer.",
-      "question": "Who makes Bilal free?",
+      "title": "مَنْ يَجْعَلُ بِلَالًا حُرًّا؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "مَنْ يَجْعَلُ بِلَالًا حُرًّا؟",
       "options": [
-       "Abu Bakr",
-       "Umayya",
-       "Grandpa"
+       "أَبُو بَكْرٍ",
+       "أُمَيَّةُ",
+       "الْجَدُّ"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: Abu Bakr.",
+      "explanation": "الجواب: أبو بكر.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "mecca-pre-a1-final-4",
+      "id": "mecca-pre-a1-ar-final-4",
       "type": "multiple-choice",
-      "title": "What does Bilal give in Medina?",
-      "instructions": "Choose the answer.",
-      "question": "What does Bilal give in Medina?",
+      "title": "مَاذَا يَرْفَعُ بِلَالٌ فِي الْمَدِينَةِ؟",
+      "instructions": "اخْتَرِ الْجَوَابَ.",
+      "question": "مَاذَا يَرْفَعُ بِلَالٌ فِي الْمَدِينَةِ؟",
       "options": [
-       "the first adhan",
-       "some gold",
-       "a hot rock"
+       "الْأَذَانَ الْأَوَّلَ",
+       "ذَهَبًا",
+       "صَخْرَةً سَاخِنَةً"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: the first adhan.",
+      "explanation": "الجواب: الأذان الأول.",
       "feedback": {
-       "correct": "Yes!",
-       "incorrect": "Read the story again."
+       "correct": "نَعَمْ!",
+       "incorrect": "اقْرَأِ الْقِصَّةَ مَرَّةً أُخْرَى."
       }
      },
      {
-      "id": "mecca-pre-a1-final-words",
+      "id": "mecca-pre-a1-ar-final-words",
       "type": "matching",
-      "title": "Words",
-      "instructions": "Match the word and the meaning.",
-      "question": "What does it mean?",
+      "title": "الْكَلِمَاتُ",
+      "instructions": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا.",
+      "question": "مَا الْمَعْنَى؟",
       "matchingHeadings": {
-       "left": "Word",
-       "right": "Meaning"
+       "left": "الْكَلِمَةُ",
+       "right": "الْمَعْنَى"
       },
       "matchingPairs": [
        {
-        "left": "adhan",
-        "right": "The call to prayer from the mosque."
+        "left": "الْأَذَانَ",
+        "right": "نِدَاءٌ لِلصَّلَاةِ مِنَ الْمَسْجِدِ."
        },
        {
-        "left": "idols",
-        "right": "Things of stone or wood. Some people pray to them."
+        "left": "الْأَصْنَامَ",
+        "right": "أَشْيَاءُ مِنْ حَجَرٍ أَوْ خَشَبٍ، يَعْبُدُهَا النَّاسُ."
        },
        {
-        "left": "equal",
-        "right": "The same; nobody is better."
+        "left": "مُتَسَاوُونَ",
+        "right": "بَعْضُهُمْ مِثْلُ بَعْضٍ."
        },
        {
-        "left": "rock",
-        "right": "A big, hard stone."
+        "left": "صَخْرَةً",
+        "right": "حَجَرٌ كَبِيرٌ جِدًّا."
        }
       ],
       "correctAnswer": {
-       "adhan": "The call to prayer from the mosque.",
-       "idols": "Things of stone or wood. Some people pray to them.",
-       "equal": "The same; nobody is better.",
-       "rock": "A big, hard stone."
+       "الْأَذَانَ": "نِدَاءٌ لِلصَّلَاةِ مِنَ الْمَسْجِدِ.",
+       "الْأَصْنَامَ": "أَشْيَاءُ مِنْ حَجَرٍ أَوْ خَشَبٍ، يَعْبُدُهَا النَّاسُ.",
+       "مُتَسَاوُونَ": "بَعْضُهُمْ مِثْلُ بَعْضٍ.",
+       "صَخْرَةً": "حَجَرٌ كَبِيرٌ جِدًّا."
       },
-      "explanation": "The meanings are in the Word Notes.",
+      "explanation": "المعاني في ملاحظات الكلمات.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Look at the Master Glossary."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "انْظُرْ إِلَى الْمُعْجَمِ الرَّئِيسِيِّ."
       }
      },
      {
-      "id": "mecca-pre-a1-final-order",
+      "id": "mecca-pre-a1-ar-final-order",
       "type": "sequencing",
-      "title": "The Story",
-      "instructions": "Put the story in order.",
-      "question": "What happens first?",
+      "title": "الْقِصَّةُ",
+      "instructions": "رَتِّبِ الْقِصَّةَ.",
+      "question": "مَاذَا يَحْدُثُ أَوَّلًا؟",
       "sequencingItems": [
        {
         "id": "1",
-        "text": "Bilal looks after camels in the hot sun."
+        "text": "يَرْعَى بِلَالٌ الْجِمَالَ تَحْتَ الشَّمْسِ الْحَارَّةِ."
        },
        {
         "id": "2",
-        "text": "Umayya prays to idols."
+        "text": "أُمَيَّةُ يَعْبُدُ الْأَصْنَامَ."
        },
        {
         "id": "3",
-        "text": "Bilal believes in Allah."
+        "text": "بِلَالٌ يُؤْمِنُ بِاللهِ."
        },
        {
         "id": "4",
-        "text": "Abu Bakr makes Bilal free."
+        "text": "أَبُو بَكْرٍ يَجْعَلُ بِلَالًا حُرًّا."
        },
        {
         "id": "5",
-        "text": "The Muslims go to Medina."
+        "text": "يَذْهَبُ الْمُسْلِمُونَ إِلَى الْمَدِينَةِ."
        },
        {
         "id": "6",
-        "text": "Bilal gives the first adhan."
+        "text": "يَرْفَعُ بِلَالٌ الْأَذَانَ الْأَوَّلَ."
        }
       ],
       "correctAnswer": [
@@ -662,10 +662,10 @@
        "5",
        "6"
       ],
-      "explanation": "This is the order of the chapters.",
+      "explanation": "هذا ترتيب الفصول.",
       "feedback": {
-       "correct": "Well done!",
-       "incorrect": "Look at the chapters again."
+       "correct": "أَحْسَنْتَ!",
+       "incorrect": "انْظُرْ إِلَى الْفُصُولِ مَرَّةً أُخْرَى."
       }
      }
     ]
