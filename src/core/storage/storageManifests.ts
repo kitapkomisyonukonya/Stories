@@ -207,6 +207,13 @@ export const storageManifests: Record<string, BookAssetManifest> = {
   [manifestKey('yunusEmre', 'A1')]: media([], ['yunusEmre/a1/audio'], ['yunusEmre/a1/audio/arabic_audio']),
   [manifestKey('gevherNesibe', 'A1')]: media([], ['gevherNesibe/a1/audio'], ['gevherNesibe/a1/audio/arabic_audio']),
   [manifestKey('zeroWaste', 'A1')]: media([], ['zeroWaste/a1/audio'], ['zeroWaste/a1/audio/arabic_audio']),
+  [manifestKey('adam', 'Pre-A1')]: media([], ['adam/pre-a1/audio'], ['adam/pre-a1/audio/arabic_audio']),
+  [manifestKey('ibrahim', 'Pre-A1')]: media([], ['ibrahim/pre-a1/audio'], ['ibrahim/pre-a1/audio/arabic_audio']),
+  [manifestKey('musa', 'Pre-A1')]: media([], ['musa/pre-a1/audio'], ['musa/pre-a1/audio/arabic_audio']),
+  [manifestKey('mecca', 'Pre-A1')]: media([], ['mecca/pre-a1/audio'], ['mecca/pre-a1/audio/arabic_audio']),
+  [manifestKey('ibnJubayr', 'Pre-A1')]: media([], ['ibnJubayr/pre-a1/audio'], ['ibnJubayr/pre-a1/audio/arabic_audio']),
+  [manifestKey('yunusEmre', 'Pre-A1')]: media([], ['yunusEmre/pre-a1/audio'], ['yunusEmre/pre-a1/audio/arabic_audio']),
+  [manifestKey('zeroWaste', 'Pre-A1')]: media([], ['zeroWaste/pre-a1/audio'], ['zeroWaste/pre-a1/audio/arabic_audio']),
 
 };
 
