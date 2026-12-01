@@ -34,8 +34,8 @@
     "exercises": [
      {
       "id": "adam-pre-a1-quick-1",
-      "type": "drag-drop",
       "title": "A Question Under the Moon",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -101,34 +101,16 @@
     "exercises": [
      {
       "id": "adam-pre-a1-quick-2",
-      "type": "drag-drop",
       "title": "The First Man",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Allah teaches Adam the names of many things.",
-         "Iblis does not listen to Allah."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Iblis is sorry."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What is Adam from?",
+      "options": [
+       "soil",
+       "fire",
+       "water"
       ],
-      "correctAnswer": {
-       "True": [
-        "Allah teaches Adam the names of many things.",
-        "Iblis does not listen to Allah."
-       ],
-       "False": [
-        "Iblis is sorry."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 2.",
       "feedback": {
        "correct": "Well done!",
@@ -163,33 +145,32 @@
     "exercises": [
      {
       "id": "adam-pre-a1-quick-3",
-      "type": "drag-drop",
       "title": "A Garden in Paradise",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who or what?",
+       "right": "What do you know?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "Paradise is a very beautiful garden.",
-         "Hawwa is Adam’s wife."
-        ]
+        "left": "Hawwa",
+        "right": "Adam’s wife"
        },
        {
-        "group": "False",
-        "items": [
-         "Iblis is Adam’s friend."
-        ]
+        "left": "Paradise",
+        "right": "a very beautiful garden"
+       },
+       {
+        "left": "Iblis",
+        "right": "not Adam’s friend"
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Paradise is a very beautiful garden.",
-        "Hawwa is Adam’s wife."
-       ],
-       "False": [
-        "Iblis is Adam’s friend."
-       ]
+       "Hawwa": "Adam’s wife",
+       "Paradise": "a very beautiful garden",
+       "Iblis": "not Adam’s friend"
       },
       "explanation": "The answer is in Chapter 3.",
       "feedback": {
@@ -238,34 +219,29 @@
     "exercises": [
      {
       "id": "adam-pre-a1-quick-4",
-      "type": "drag-drop",
       "title": "A Big Lie",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
        {
-        "group": "True",
-        "items": [
-         "Adam and Hawwa eat from the tree.",
-         "Adam and Hawwa say sorry to Allah."
-        ]
+        "id": "1",
+        "text": "Iblis tells a big lie."
        },
        {
-        "group": "False",
-        "items": [
-         "Iblis says sorry."
-        ]
+        "id": "2",
+        "text": "Adam and Hawwa eat from the tree."
+       },
+       {
+        "id": "3",
+        "text": "Adam and Hawwa say sorry to Allah."
        }
       ],
-      "correctAnswer": {
-       "True": [
-        "Adam and Hawwa eat from the tree.",
-        "Adam and Hawwa say sorry to Allah."
-       ],
-       "False": [
-        "Iblis says sorry."
-       ]
-      },
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
       "explanation": "The answer is in Chapter 4.",
       "feedback": {
        "correct": "Well done!",
@@ -305,8 +281,8 @@
     "exercises": [
      {
       "id": "adam-pre-a1-quick-5",
-      "type": "drag-drop",
       "title": "Life on Earth",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -372,34 +348,16 @@
     "exercises": [
      {
       "id": "adam-pre-a1-quick-6",
-      "type": "drag-drop",
       "title": "Two Brothers",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Qabil shouts at Habil.",
-         "Habil is Yusuf’s hero."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Habil fights his brother."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "Who is Yusuf’s hero?",
+      "options": [
+       "Habil",
+       "Qabil",
+       "Grandpa"
       ],
-      "correctAnswer": {
-       "True": [
-        "Qabil shouts at Habil.",
-        "Habil is Yusuf’s hero."
-       ],
-       "False": [
-        "Habil fights his brother."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 6.",
       "feedback": {
        "correct": "Well done!",

@@ -34,33 +34,32 @@
     "exercises": [
      {
       "id": "mecca-pre-a1-quick-1",
-      "type": "drag-drop",
       "title": "A Beautiful Voice",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who?",
+       "right": "What?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "Bilal has got a beautiful voice.",
-         "Bilal looks after the camels."
-        ]
+        "left": "Bilal",
+        "right": "looks after the camels."
        },
        {
-        "group": "False",
-        "items": [
-         "Bilal is a rich man."
-        ]
+        "left": "Umayya",
+        "right": "is a rich man."
+       },
+       {
+        "left": "Yusuf",
+        "right": "loves stories."
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Bilal has got a beautiful voice.",
-        "Bilal looks after the camels."
-       ],
-       "False": [
-        "Bilal is a rich man."
-       ]
+       "Bilal": "looks after the camels.",
+       "Umayya": "is a rich man.",
+       "Yusuf": "loves stories."
       },
       "explanation": "The answer is in Chapter 1.",
       "feedback": {
@@ -105,8 +104,8 @@
     "exercises": [
      {
       "id": "mecca-pre-a1-quick-2",
-      "type": "drag-drop",
       "title": "Life in Old Mecca",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -176,34 +175,16 @@
     "exercises": [
      {
       "id": "mecca-pre-a1-quick-3",
-      "type": "drag-drop",
       "title": "Allah Is One",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "The Prophet (pbuh) says all people are equal.",
-         "Bilal is a Muslim now."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Abu Bakr prays to idols."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "Where does Bilal go one night?",
+      "options": [
+       "to Abu Bakr’s house",
+       "to the mosque",
+       "to Medina"
       ],
-      "correctAnswer": {
-       "True": [
-        "The Prophet (pbuh) says all people are equal.",
-        "Bilal is a Muslim now."
-       ],
-       "False": [
-        "Abu Bakr prays to idols."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 3.",
       "feedback": {
        "correct": "Well done!",
@@ -247,34 +228,29 @@
     "exercises": [
      {
       "id": "mecca-pre-a1-quick-4",
-      "type": "drag-drop",
       "title": "A Hot Rock",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
        {
-        "group": "True",
-        "items": [
-         "Bilal says, ‘Allah is One.’",
-         "Abu Bakr gives Umayya some gold."
-        ]
+        "id": "1",
+        "text": "Umayya puts a hot rock on Bilal."
        },
        {
-        "group": "False",
-        "items": [
-         "Bilal prays to the idols."
-        ]
+        "id": "2",
+        "text": "Abu Bakr gives Umayya some gold."
+       },
+       {
+        "id": "3",
+        "text": "Bilal is free."
        }
       ],
-      "correctAnswer": {
-       "True": [
-        "Bilal says, ‘Allah is One.’",
-        "Abu Bakr gives Umayya some gold."
-       ],
-       "False": [
-        "Bilal prays to the idols."
-       ]
-      },
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
       "explanation": "The answer is in Chapter 4.",
       "feedback": {
        "correct": "Well done!",
@@ -309,34 +285,16 @@
     "exercises": [
      {
       "id": "mecca-pre-a1-quick-5",
-      "type": "drag-drop",
       "title": "A New City",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "The Muslims build a mosque in Medina.",
-         "Bilal goes up on a high roof."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Bilal is afraid."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What do the Muslims build in Medina?",
+      "options": [
+       "a mosque",
+       "a house",
+       "a school"
       ],
-      "correctAnswer": {
-       "True": [
-        "The Muslims build a mosque in Medina.",
-        "Bilal goes up on a high roof."
-       ],
-       "False": [
-        "Bilal is afraid."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 5.",
       "feedback": {
        "correct": "Well done!",
@@ -371,8 +329,8 @@
     "exercises": [
      {
       "id": "mecca-pre-a1-quick-6",
-      "type": "drag-drop",
       "title": "The First Adhan",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [

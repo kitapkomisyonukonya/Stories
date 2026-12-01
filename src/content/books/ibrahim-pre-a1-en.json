@@ -46,34 +46,29 @@
     "exercises": [
      {
       "id": "ibrahim-pre-a1-quick-1",
-      "type": "drag-drop",
       "title": "Stars in the Sky",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
        {
-        "group": "True",
-        "items": [
-         "Yusuf and his dad are camping.",
-         "Abraham lives in Babylon."
-        ]
+        "id": "1",
+        "text": "Abraham sees a bright star."
        },
        {
-        "group": "False",
-        "items": [
-         "The stars never go away."
-        ]
+        "id": "2",
+        "text": "Abraham sees the moon."
+       },
+       {
+        "id": "3",
+        "text": "Abraham sees the sun."
        }
       ],
-      "correctAnswer": {
-       "True": [
-        "Yusuf and his dad are camping.",
-        "Abraham lives in Babylon."
-       ],
-       "False": [
-        "The stars never go away."
-       ]
-      },
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
       "explanation": "The answer is in Chapter 1.",
       "feedback": {
        "correct": "Well done!",
@@ -121,8 +116,8 @@
     "exercises": [
      {
       "id": "ibrahim-pre-a1-quick-2",
-      "type": "drag-drop",
       "title": "Stones in a Big House",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -188,34 +183,16 @@
     "exercises": [
      {
       "id": "ibrahim-pre-a1-quick-3",
-      "type": "drag-drop",
       "title": "Abraham’s Plan",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Abraham leaves the biggest idol.",
-         "The people are very angry."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "The big idol talks."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "Which idol does Abraham leave?",
+      "options": [
+       "the biggest idol",
+       "the smallest idol",
+       "all the idols"
       ],
-      "correctAnswer": {
-       "True": [
-        "Abraham leaves the biggest idol.",
-        "The people are very angry."
-       ],
-       "False": [
-        "The big idol talks."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 3.",
       "feedback": {
        "correct": "Well done!",
@@ -263,8 +240,8 @@
     "exercises": [
      {
       "id": "ibrahim-pre-a1-quick-4",
-      "type": "drag-drop",
       "title": "The Fire",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -334,33 +311,32 @@
     "exercises": [
      {
       "id": "ibrahim-pre-a1-quick-5",
-      "type": "drag-drop",
       "title": "Water in the Desert",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who?",
+       "right": "What?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "Hagar runs between two hills.",
-         "Baby Ishmael is very thirsty."
-        ]
+        "left": "Hagar",
+        "right": "runs between the two hills."
        },
        {
-        "group": "False",
-        "items": [
-         "There is a lot of water there."
-        ]
+        "left": "Ishmael",
+        "right": "is very thirsty."
+       },
+       {
+        "left": "Abraham",
+        "right": "prays for his family."
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Hagar runs between two hills.",
-        "Baby Ishmael is very thirsty."
-       ],
-       "False": [
-        "There is a lot of water there."
-       ]
+       "Hagar": "runs between the two hills.",
+       "Ishmael": "is very thirsty.",
+       "Abraham": "prays for his family."
       },
       "explanation": "The answer is in Chapter 5.",
       "feedback": {
@@ -401,34 +377,16 @@
     "exercises": [
      {
       "id": "ibrahim-pre-a1-quick-6",
-      "type": "drag-drop",
       "title": "The House of Allah",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Ishmael brings stones.",
-         "The Ka’ba is the House of Allah."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Abraham builds the Ka’ba alone."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What do Abraham and Ishmael build?",
+      "options": [
+       "the Ka’ba",
+       "a tent",
+       "a ship"
       ],
-      "correctAnswer": {
-       "True": [
-        "Ishmael brings stones.",
-        "The Ka’ba is the House of Allah."
-       ],
-       "False": [
-        "Abraham builds the Ka’ba alone."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 6.",
       "feedback": {
        "correct": "Well done!",

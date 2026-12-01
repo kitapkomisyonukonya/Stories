@@ -30,34 +30,16 @@
     "exercises": [
      {
       "id": "musa-pre-a1-quick-1",
-      "type": "drag-drop",
       "title": "A Baby on the River",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Pharaoh is the king of Egypt.",
-         "Moses’s mother puts the basket on the River Nile."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Pharaoh is a kind king."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "Where does Moses’s mother put the basket?",
+      "options": [
+       "on the River Nile",
+       "under a big tree",
+       "in the palace"
       ],
-      "correctAnswer": {
-       "True": [
-        "Pharaoh is the king of Egypt.",
-        "Moses’s mother puts the basket on the River Nile."
-       ],
-       "False": [
-        "Pharaoh is a kind king."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 1.",
       "feedback": {
        "correct": "Well done!",
@@ -97,34 +79,29 @@
     "exercises": [
      {
       "id": "musa-pre-a1-quick-2",
-      "type": "drag-drop",
       "title": "Back to His Mother",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
        {
-        "group": "True",
-        "items": [
-         "Asiya loves the baby.",
-         "Moses’s sister brings her mother."
-        ]
+        "id": "1",
+        "text": "Asiya sees the baby."
        },
        {
-        "group": "False",
-        "items": [
-         "The baby drinks milk from every woman."
-        ]
+        "id": "2",
+        "text": "Moses’s sister comes to the palace."
+       },
+       {
+        "id": "3",
+        "text": "Baby Moses is with his mother again."
        }
       ],
-      "correctAnswer": {
-       "True": [
-        "Asiya loves the baby.",
-        "Moses’s sister brings her mother."
-       ],
-       "False": [
-        "The baby drinks milk from every woman."
-       ]
-      },
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
       "explanation": "The answer is in Chapter 2.",
       "feedback": {
        "correct": "Well done!",
@@ -172,8 +149,8 @@
     "exercises": [
      {
       "id": "musa-pre-a1-quick-3",
-      "type": "drag-drop",
       "title": "Two Sisters at the Well",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -259,33 +236,32 @@
     "exercises": [
      {
       "id": "musa-pre-a1-quick-4",
-      "type": "drag-drop",
       "title": "A Fire on the Mountain",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who or what?",
+       "right": "What happens?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "Moses’s stick is a big snake now.",
-         "Aaron goes with Moses."
-        ]
+        "left": "Moses",
+        "right": "sees a fire on a mountain."
        },
        {
-        "group": "False",
-        "items": [
-         "Moses is not afraid of the snake."
-        ]
+        "left": "The stick",
+        "right": "is a big snake now."
+       },
+       {
+        "left": "Aaron",
+        "right": "goes with Moses."
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Moses’s stick is a big snake now.",
-        "Aaron goes with Moses."
-       ],
-       "False": [
-        "Moses is not afraid of the snake."
-       ]
+       "Moses": "sees a fire on a mountain.",
+       "The stick": "is a big snake now.",
+       "Aaron": "goes with Moses."
       },
       "explanation": "The answer is in Chapter 4.",
       "feedback": {
@@ -326,34 +302,16 @@
     "exercises": [
      {
       "id": "musa-pre-a1-quick-5",
-      "type": "drag-drop",
       "title": "The Magicians",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Moses’s snake eats the magicians’ snakes.",
-         "The magicians believe in Allah."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Pharaoh believes in Allah."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "Who believes in Allah?",
+      "options": [
+       "the magicians",
+       "Pharaoh",
+       "nobody"
       ],
-      "correctAnswer": {
-       "True": [
-        "Moses’s snake eats the magicians’ snakes.",
-        "The magicians believe in Allah."
-       ],
-       "False": [
-        "Pharaoh believes in Allah."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 5.",
       "feedback": {
        "correct": "Well done!",
@@ -393,8 +351,8 @@
     "exercises": [
      {
       "id": "musa-pre-a1-quick-6",
-      "type": "drag-drop",
       "title": "The Sea Opens",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [

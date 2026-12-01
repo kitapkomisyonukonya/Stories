@@ -30,34 +30,16 @@
     "exercises": [
      {
       "id": "zeroWaste-pre-a1-quick-1",
-      "type": "drag-drop",
       "title": "What Is Waste?",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Yusuf and his mother are in the kitchen.",
-         "Yusuf and his mother can make bread soup."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "The bins in the city are empty."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What can they make with the hard bread?",
+      "options": [
+       "bread soup",
+       "a cake",
+       "a box"
       ],
-      "correctAnswer": {
-       "True": [
-        "Yusuf and his mother are in the kitchen.",
-        "Yusuf and his mother can make bread soup."
-       ],
-       "False": [
-        "The bins in the city are empty."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 1.",
       "feedback": {
        "correct": "Well done!",
@@ -105,33 +87,32 @@
     "exercises": [
      {
       "id": "zeroWaste-pre-a1-quick-2",
-      "type": "drag-drop",
       "title": "Paper and Glass",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "What?",
+       "right": "What do you know?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "We can use the jar again.",
-         "Yusuf puts the box in the paper bin."
-        ]
+        "left": "Paper",
+        "right": "comes from trees."
        },
        {
-        "group": "False",
-        "items": [
-         "People can’t make new paper."
-        ]
+        "left": "The jar",
+        "right": "is glass."
+       },
+       {
+        "left": "The box",
+        "right": "goes in the paper bin."
        }
       ],
       "correctAnswer": {
-       "True": [
-        "We can use the jar again.",
-        "Yusuf puts the box in the paper bin."
-       ],
-       "False": [
-        "People can’t make new paper."
-       ]
+       "Paper": "comes from trees.",
+       "The jar": "is glass.",
+       "The box": "goes in the paper bin."
       },
       "explanation": "The answer is in Chapter 2.",
       "feedback": {
@@ -172,8 +153,8 @@
     "exercises": [
      {
       "id": "zeroWaste-pre-a1-quick-3",
-      "type": "drag-drop",
       "title": "Plastic and the Sea",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -239,34 +220,16 @@
     "exercises": [
      {
       "id": "zeroWaste-pre-a1-quick-4",
-      "type": "drag-drop",
       "title": "Old Bread",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "A lot of food goes in the bin.",
-         "Yusuf’s family eats yesterday’s bread first."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Yusuf doesn’t like bread soup."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "Where is the biggest food problem?",
+      "options": [
+       "at home",
+       "at school",
+       "at the shop"
       ],
-      "correctAnswer": {
-       "True": [
-        "A lot of food goes in the bin.",
-        "Yusuf’s family eats yesterday’s bread first."
-       ],
-       "False": [
-        "Yusuf doesn’t like bread soup."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 4.",
       "feedback": {
        "correct": "Well done!",
@@ -310,8 +273,8 @@
     "exercises": [
      {
       "id": "zeroWaste-pre-a1-quick-5",
-      "type": "drag-drop",
       "title": "Old Batteries",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -381,34 +344,29 @@
     "exercises": [
      {
       "id": "zeroWaste-pre-a1-quick-6",
-      "type": "drag-drop",
       "title": "The Three Rs",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
        {
-        "group": "True",
-        "items": [
-         "Zero Waste means less waste.",
-         "Yusuf takes his own bag to the shop."
-        ]
+        "id": "1",
+        "text": "Mom tells Yusuf about the three Rs."
        },
        {
-        "group": "False",
-        "items": [
-         "Zero Waste means no waste."
-        ]
+        "id": "2",
+        "text": "Yusuf shows three fingers."
+       },
+       {
+        "id": "3",
+        "text": "Yusuf takes his own bag to the shop."
        }
       ],
-      "correctAnswer": {
-       "True": [
-        "Zero Waste means less waste.",
-        "Yusuf takes his own bag to the shop."
-       ],
-       "False": [
-        "Zero Waste means no waste."
-       ]
-      },
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
       "explanation": "The answer is in Chapter 6.",
       "feedback": {
        "correct": "Well done!",

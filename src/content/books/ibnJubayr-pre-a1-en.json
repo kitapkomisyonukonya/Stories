@@ -34,8 +34,8 @@
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-1",
-      "type": "drag-drop",
       "title": "A Big Dream",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -105,34 +105,16 @@
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-2",
-      "type": "drag-drop",
       "title": "A Storm at Sea",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "There is a big storm.",
-         "The people on the ship pray to Allah."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "There are planes."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "How does Ibn Jubayr go?",
+      "options": [
+       "by ship",
+       "by plane",
+       "by car"
       ],
-      "correctAnswer": {
-       "True": [
-        "There is a big storm.",
-        "The people on the ship pray to Allah."
-       ],
-       "False": [
-        "There are planes."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 2.",
       "feedback": {
        "correct": "Well done!",
@@ -180,33 +162,32 @@
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-3",
-      "type": "drag-drop",
       "title": "A Free Hospital",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who or what?",
+       "right": "What do you know?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "Saladin is a kind and fair man.",
-         "Cairo is a very big city."
-        ]
+        "left": "Saladin",
+        "right": "a kind and fair man"
        },
        {
-        "group": "False",
-        "items": [
-         "The hospital is only for rich people."
-        ]
+        "left": "The hospital",
+        "right": "free for everybody"
+       },
+       {
+        "left": "Cairo",
+        "right": "a very big city"
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Saladin is a kind and fair man.",
-        "Cairo is a very big city."
-       ],
-       "False": [
-        "The hospital is only for rich people."
-       ]
+       "Saladin": "a kind and fair man",
+       "The hospital": "free for everybody",
+       "Cairo": "a very big city"
       },
       "explanation": "The answer is in Chapter 3.",
       "feedback": {
@@ -247,34 +228,16 @@
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-4",
-      "type": "drag-drop",
       "title": "Eight Months in Mecca",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "The trip across the desert is very hard.",
-         "People from many countries are in Mecca."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "There is a lot of water in the desert."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "How long does Ibn Jubayr stay in Mecca?",
+      "options": [
+       "eight months",
+       "eight days",
+       "two years"
       ],
-      "correctAnswer": {
-       "True": [
-        "The trip across the desert is very hard.",
-        "People from many countries are in Mecca."
-       ],
-       "False": [
-        "There is a lot of water in the desert."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 4.",
       "feedback": {
        "correct": "Well done!",
@@ -314,34 +277,29 @@
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-5",
-      "type": "drag-drop",
       "title": "Big Cities",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
        {
-        "group": "True",
-        "items": [
-         "Ibn Jubayr goes to Baghdad.",
-         "Ibn Jubayr likes Damascus very much."
-        ]
+        "id": "1",
+        "text": "Ibn Jubayr goes to Medina."
        },
        {
-        "group": "False",
-        "items": [
-         "Ibn Jubayr goes home after Mecca."
-        ]
+        "id": "2",
+        "text": "Ibn Jubayr goes to Baghdad."
+       },
+       {
+        "id": "3",
+        "text": "Ibn Jubayr goes to Damascus."
        }
       ],
-      "correctAnswer": {
-       "True": [
-        "Ibn Jubayr goes to Baghdad.",
-        "Ibn Jubayr likes Damascus very much."
-       ],
-       "False": [
-        "Ibn Jubayr goes home after Mecca."
-       ]
-      },
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
       "explanation": "The answer is in Chapter 5.",
       "feedback": {
        "correct": "Well done!",
@@ -376,8 +334,8 @@
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-6",
-      "type": "drag-drop",
       "title": "Home Again",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [

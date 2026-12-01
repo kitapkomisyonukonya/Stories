@@ -34,34 +34,16 @@
     "exercises": [
      {
       "id": "yunusEmre-pre-a1-quick-1",
-      "type": "drag-drop",
       "title": "A Poem in a Book",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Yunus Emre is a famous poet.",
-         "Yunus writes poems in Turkish."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Yunus’s poems are very difficult."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What are Yunus’s poems about?",
+      "options": [
+       "love",
+       "the sea",
+       "food"
       ],
-      "correctAnswer": {
-       "True": [
-        "Yunus Emre is a famous poet.",
-        "Yunus writes poems in Turkish."
-       ],
-       "False": [
-        "Yunus’s poems are very difficult."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 1.",
       "feedback": {
        "correct": "Well done!",
@@ -101,33 +83,32 @@
     "exercises": [
      {
       "id": "yunusEmre-pre-a1-quick-2",
-      "type": "drag-drop",
       "title": "A Good Teacher",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who or what?",
+       "right": "What do you know?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "A dervish house is like a school.",
-         "Yunus works there every day."
-        ]
+        "left": "Taptuk Emre",
+        "right": "Yunus’s teacher"
        },
        {
-        "group": "False",
-        "items": [
-         "Taptuk Emre is not kind."
-        ]
+        "left": "A dervish house",
+        "right": "like a school"
+       },
+       {
+        "left": "Yunus",
+        "right": "works at the dervish house every day"
        }
       ],
       "correctAnswer": {
-       "True": [
-        "A dervish house is like a school.",
-        "Yunus works there every day."
-       ],
-       "False": [
-        "Taptuk Emre is not kind."
-       ]
+       "Taptuk Emre": "Yunus’s teacher",
+       "A dervish house": "like a school",
+       "Yunus": "works at the dervish house every day"
       },
       "explanation": "The answer is in Chapter 2.",
       "feedback": {
@@ -176,8 +157,8 @@
     "exercises": [
      {
       "id": "yunusEmre-pre-a1-quick-3",
-      "type": "drag-drop",
       "title": "Straight Wood",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
@@ -238,34 +219,16 @@
     "exercises": [
      {
       "id": "yunusEmre-pre-a1-quick-4",
-      "type": "drag-drop",
       "title": "Forty Years",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "Taptuk Emre asks Yunus a question.",
-         "Yunus thinks about Allah all the time."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "Yunus brings wood for four years."
-        ]
-       }
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "For how many years does Yunus bring wood?",
+      "options": [
+       "forty",
+       "four",
+       "fourteen"
       ],
-      "correctAnswer": {
-       "True": [
-        "Taptuk Emre asks Yunus a question.",
-        "Yunus thinks about Allah all the time."
-       ],
-       "False": [
-        "Yunus brings wood for four years."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 4.",
       "feedback": {
        "correct": "Well done!",
@@ -309,34 +272,29 @@
     "exercises": [
      {
       "id": "yunusEmre-pre-a1-quick-5",
-      "type": "drag-drop",
       "title": "Flowers for the Teacher",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
        {
-        "group": "True",
-        "items": [
-         "The students take a lot of flowers.",
-         "Yunus comes back very late."
-        ]
+        "id": "1",
+        "text": "Taptuk Emre asks for beautiful flowers."
        },
        {
-        "group": "False",
-        "items": [
-         "Yunus has got a lot of flowers."
-        ]
+        "id": "2",
+        "text": "The students run back quickly."
+       },
+       {
+        "id": "3",
+        "text": "Yunus comes back very late."
        }
       ],
-      "correctAnswer": {
-       "True": [
-        "The students take a lot of flowers.",
-        "Yunus comes back very late."
-       ],
-       "False": [
-        "Yunus has got a lot of flowers."
-       ]
-      },
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
       "explanation": "The answer is in Chapter 5.",
       "feedback": {
        "correct": "Well done!",
@@ -371,8 +329,8 @@
     "exercises": [
      {
       "id": "yunusEmre-pre-a1-quick-6",
-      "type": "drag-drop",
       "title": "One Small Flower",
+      "type": "drag-drop",
       "instructions": "True or false?",
       "question": "Read. Put each sentence in place.",
       "dragDropGroups": [
