@@ -276,13 +276,17 @@ const sendMediaImage = async (req, res) => {
 const previewKey = process.env.PREVIEW_KEY || '';
 const pdfBaseUrl = (process.env.PDF_BASE_URL || '').replace(/\/+$/, '');
 const PREVIEW_COOKIE = 'stories_preview';
+// The reviewers' link (?gizli=hoca) opens hidden books too, so teachers who check them need no key.
+// The book files are in the public repository anyway; the key only keeps casual visitors out.
+const REVIEWER_LINK_VALUE = 'hoca';
 const hasPreviewCookie = (req) => String(req.headers.cookie || '')
   .split(';')
   .some(part => part.trim() === `${PREVIEW_COOKIE}=${encodeURIComponent(previewKey)}`);
 const previewCookieFor = (req) => {
   if (!previewKey) return null;
   const query = new URL(req.url || '/', 'http://local').searchParams;
-  if (query.get('gizli') !== previewKey && !hasPreviewCookie(req)) return null;
+  const value = query.get('gizli');
+  if (value !== previewKey && value !== REVIEWER_LINK_VALUE && !hasPreviewCookie(req)) return null;
   return `${PREVIEW_COOKIE}=${encodeURIComponent(previewKey)}; Path=/; Max-Age=2592000; HttpOnly; Secure; SameSite=Lax`;
 };
 

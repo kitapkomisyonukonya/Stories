@@ -28,7 +28,7 @@ Check the preview trigger's branch filter is `^preview$`. Even if it is not, `cl
 ## Unpublished books
 Books in `hiddenStoryCatalog` (`src/core/content/storyCatalog.ts`) are built into `assets/hidden-*.js`.
 - Without `PREVIEW_KEY`: those files are served like any other (the books are only hidden from menus). Preview link: `?gizli=1#/<storyId>/<level>/1`.
-- With `PREVIEW_KEY` set on the Cloud Run service (Edit & deploy new revision → Variables): the files are sent only to a browser that opened `?gizli=<PREVIEW_KEY>#/<storyId>/<level>/1` once (it keeps a cookie for 30 days, renewed on every visit). Anyone else gets a 404, so unpublished texts cannot be downloaded.
+- With `PREVIEW_KEY` set on the Cloud Run service (Edit & deploy new revision → Variables): the files are sent only to a browser that opened `?gizli=<PREVIEW_KEY>#/<storyId>/<level>/1` once (it keeps a cookie for 30 days, renewed on every visit). Anyone else gets a 404. The reviewers' link `?gizli=hoca` sets the same cookie without the key (for the teachers who check hidden books; the texts are in the public repository anyway).
 - Reviewer (preview) mode: opening the app once with `?gizli=<PREVIEW_KEY>` (or `?gizli=1` without a key) makes the browser remember it (`src/lib/previewMode.ts`). The library then shows every hidden book and every hidden level (all levels with a book file, e.g. Pre-A1) like published ones, with a small "Preview mode" badge and an Exit button; `?gizli=0` also turns it off. Result codes and certificates keep numbering only the published books.
 - Places & People cards of hidden books are still in the shared files; only the story, exercises and guides are protected.
 

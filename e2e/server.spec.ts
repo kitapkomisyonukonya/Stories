@@ -35,6 +35,12 @@ test.describe('server', () => {
     expect((await page.request.get(`/assets/${hidden}`)).status()).toBe(200);
   });
 
+  test('the reviewers link opens hidden books without the key', async ({ page }) => {
+    await enterLibrary(page);
+    await page.goto('/?gizli=hoca#/');
+    expect((await page.context().cookies()).find(c => c.name === 'stories_preview')).toBeDefined();
+  });
+
   test('a wrong preview key sets no cookie', async ({ page }) => {
     await enterLibrary(page);
     await page.goto('/?gizli=wrong#/');
