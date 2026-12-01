@@ -1,6 +1,7 @@
 import type { Level } from '../types';
 import { isRegisteredStoryId } from '../core/content/bookRegistry';
 import { isHiddenEdition, isHiddenStory } from '../core/content/storyCatalog';
+import { previewMode } from './previewMode';
 
 /** Where the reader is, as carried in the URL hash: `#/` for the library, `#/mecca/a2/5` for page 5 of a book. */
 export interface HashRoute {
@@ -23,12 +24,12 @@ export const parseHashRoute = (hash: string): HashRoute | null => {
   if (parts.length < 2) return null;
   const [storyId, rawLevel, rawPage] = parts;
   if (!isRegisteredStoryId(storyId)) return null;
-  // Hidden books open only from a preview link that carries ?gizli=1.
-  if (isHiddenStory(storyId) && (typeof window === 'undefined' || !new URLSearchParams(window.location.search).has('gizli'))) return null;
+  // Hidden books open only in preview mode (a ?gizli=1 link, see previewMode).
+  if (isHiddenStory(storyId) && !previewMode) return null;
   const level = LEVELS.find(candidate => candidate.toLowerCase() === rawLevel.toLowerCase());
   if (!level) return null;
   // Levels that are not on the shelf yet open the same way.
-  if (isHiddenEdition(storyId, level) && (typeof window === 'undefined' || !new URLSearchParams(window.location.search).has('gizli'))) return null;
+  if (isHiddenEdition(storyId, level) && !previewMode) return null;
   const page = rawPage === undefined ? 1 : Number.parseInt(rawPage, 10);
   if (!Number.isInteger(page) || page < 1) return null;
   return { storyId, level, pageIndex: page - 1 };

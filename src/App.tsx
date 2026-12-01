@@ -69,6 +69,7 @@ import { BOOK_PDF_LABELS, STORY_PDF_KINDS, bookPdfUrl, hasBookPdfs } from './lib
 import { StoryPage, StoryFlow, ExercisePage, MasterGlossary } from './components/book/readerChunks';
 import { RolePicker } from './components/layout/RolePicker';
 import { AccessGate, hasAccessCode } from './components/layout/AccessGate';
+import { PreviewBadge } from './components/layout/PreviewBadge';
 import { MyWordsPanel } from './components/book/MyWordsPanel';
 import { SeyahatnamePanel, type OpenBookTarget } from './components/seyahatname/SeyahatnamePanel';
 import { StampMoment } from './components/seyahatname/StampMoment';
@@ -740,7 +741,12 @@ const AppContent = () => {
   }
 
   if (!selectedProphetId || !currentLevel) {
-    return <HomePage onStart={handleStartJourney} onOpenTeacherGuide={isTeacher ? handleOpenTeacherGuideFromHome : undefined} />;
+    return (
+      <>
+        <HomePage onStart={handleStartJourney} onOpenTeacherGuide={isTeacher ? handleOpenTeacherGuideFromHome : undefined} />
+        <PreviewBadge />
+      </>
+    );
   }
 
   if (bookLoadError) {

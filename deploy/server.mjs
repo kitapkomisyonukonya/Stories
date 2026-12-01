@@ -272,7 +272,7 @@ const sendMediaImage = async (req, res) => {
 
 // Unpublished books are built into assets/hidden-*.js (vite.config.ts). When PREVIEW_KEY is set,
 // those files are sent only to a browser that opened the app with ?gizli=<PREVIEW_KEY> (it then
-// keeps a cookie for 30 days). Without PREVIEW_KEY everything is served as before.
+// keeps a cookie for 30 days, renewed whenever the page loads again). Without PREVIEW_KEY everything is served as before.
 const previewKey = process.env.PREVIEW_KEY || '';
 const pdfBaseUrl = (process.env.PDF_BASE_URL || '').replace(/\/+$/, '');
 const PREVIEW_COOKIE = 'stories_preview';
@@ -282,7 +282,7 @@ const hasPreviewCookie = (req) => String(req.headers.cookie || '')
 const previewCookieFor = (req) => {
   if (!previewKey) return null;
   const query = new URL(req.url || '/', 'http://local').searchParams;
-  if (query.get('gizli') !== previewKey) return null;
+  if (query.get('gizli') !== previewKey && !hasPreviewCookie(req)) return null;
   return `${PREVIEW_COOKIE}=${encodeURIComponent(previewKey)}; Path=/; Max-Age=2592000; HttpOnly; Secure; SameSite=Lax`;
 };
 

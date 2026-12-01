@@ -1,5 +1,5 @@
 import type { Level } from '../types';
-import { storyCatalog } from '../core/content/storyCatalog';
+import { publicStoryCatalog as storyCatalog } from '../core/content/storyCatalog';
 
 /**
  * The result card's 8-character code. It carries the book, the level and six rounded scores,

@@ -1,6 +1,8 @@
 import type { Level, ProphetStory } from '../../types';
 import storyFile from '../../content/stories.json';
 import { ARABIC_ONLY_LEVELS, isArabicOnlyLevel } from '../../content/arabicOnlyLevels';
+import bookCatalogFile from '../../content/bookCatalog.json';
+import { previewMode } from '../../lib/previewMode';
 
 interface StoryFile {
   id: string;
@@ -163,10 +165,20 @@ const covers: Record<string, { image: string; imageSmall?: string }> = {
 export const storyCover = (storyId: string): { image: string; imageSmall?: string; placeholder: boolean } =>
   covers[storyId] && covers[storyId].image !== scholarsIcon ? { ...covers[storyId], placeholder: false } : { image: scholarsIcon, placeholder: true };
 
-// A preview link (?gizli=…) also puts the hidden Our World Today books on the shelf, so the new
-// collection can be seen as readers will see it. Other hidden books stay off the shelf.
-// It also opens the Arabic of a book marked arabicHidden.
-const previewShelf = typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('gizli');
+// Preview mode (a ?gizli=1 link, see lib/previewMode) puts every hidden book and every hidden
+// level on the shelf, so the teachers who check them see them as readers will. It also opens the
+// Arabic of a book marked arabicHidden. Readers without it see none of this.
+const previewShelf = previewMode;
+
+const LEVEL_ORDER: Level[] = ['Pre-A1', 'A1', 'A2', 'B1', 'B2'];
+/** Every level that has a book file, in level order: the shelf's levels in preview mode. */
+const editionLevels = (story: StoryFile): string[] => {
+  const levels = new Set<string>(story.availableLevels);
+  bookCatalogFile.editions.forEach(edition => {
+    if (edition.storyId === story.id) levels.add(edition.level);
+  });
+  return LEVEL_ORDER.filter(level => levels.has(level));
+};
 
 // A book whose Arabic is not shown yet stays English only, except for its Arabic-only (Pre-A1)
 // editions: the Arabic side then offers just those, and its other levels open in English.
@@ -193,15 +205,22 @@ const toCatalogItem = (story: StoryFile): StoryCatalogItem => ({
   descriptionAr: story.text.ar.description,
   image: covers[story.id]?.image ?? scholarsIcon,
   imageSmall: covers[story.id]?.imageSmall,
-  availableLevels: story.availableLevels as Level[],
+  availableLevels: (previewShelf ? editionLevels(story) : story.availableLevels) as Level[],
   collection: story.collection as StoryCollectionId,
   ...arabicSide(story),
   hidden: story.hidden,
 });
 
-export const storyCatalog: StoryCatalogItem[] = storyFile.stories
-  .filter(story => !story.hidden || (previewShelf && story.collection === 'today'))
-  .map(toCatalogItem);
+/**
+ * The books on the shelf for everyone, in stories.json order. Result codes and certificates
+ * number books by their place in this list, so it never changes with preview mode.
+ */
+export const publicStoryCatalog: StoryCatalogItem[] = storyFile.stories.filter(story => !story.hidden).map(toCatalogItem);
+
+/** The books on the shelf; in preview mode the hidden books follow the shown ones. */
+export const storyCatalog: StoryCatalogItem[] = previewShelf
+  ? [...publicStoryCatalog, ...storyFile.stories.filter(story => story.hidden).map(toCatalogItem)]
+  : publicStoryCatalog;
 
 /**
  * Books that are loaded in the app but not shown to anyone yet: they are kept out of

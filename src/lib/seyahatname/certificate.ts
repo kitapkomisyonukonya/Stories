@@ -1,5 +1,5 @@
 import type { Level } from '../../types';
-import { storyCatalog } from '../../core/content/storyCatalog';
+import { publicStoryCatalog as storyCatalog } from '../../core/content/storyCatalog';
 
 /**
  * The certificate's check code: 8 characters carrying the level, the language, the books, the day and
