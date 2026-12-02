@@ -5,7 +5,7 @@ import type { Level } from '../types';
  * Latin digits on purpose: an Arabic-Indic one after أ reads like a second alif.
  */
 const ARABIC_LEVEL_LABELS: Record<Level, string> = {
-  'Pre-A1': 'ما قبل أ1',
+  'Pre-A1': 'مَا قَبْلَ أ1',
   A1: 'أ1',
   A2: 'أ2',
   B1: 'ب1',
