@@ -1,3 +1,4 @@
+import { FEEDBACK_SEEN_KEY } from './Home';
 import { useEffect, useMemo, useState } from 'react';
 import { api, type FeedbackItem } from '../api';
 import { IconDown, IconRefresh, IconTrash } from '../icons';
@@ -72,7 +73,16 @@ export const Feedback = () => {
     setItems(null);
     api
       .feedback()
-      .then(result => setItems(result.entries))
+      .then(result => {
+        setItems(result.entries);
+        // What is read here no longer counts as new on Bugün and in the menu.
+        const newest = result.entries.reduce((latest, item) => (item.at > latest ? item.at : latest), '');
+        try {
+          if (newest) window.localStorage.setItem(FEEDBACK_SEEN_KEY, newest);
+        } catch {
+          /* private window: nothing remembered */
+        }
+      })
       .catch(error => {
         setItems([]);
         toast((error as Error).message, 'bad');

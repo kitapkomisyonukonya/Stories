@@ -19,6 +19,8 @@ export interface EditionSummary {
   language: 'en' | 'ar';
   collection: string;
   title: string;
+  /** Whether the Teacher's Guide and the Self-Study Guide are written (older summaries leave it out). */
+  guides?: { teacher: boolean; selfStudy: boolean };
   pages: {
     id: number;
     type: string;
@@ -33,7 +35,9 @@ export interface EditionSummary {
     beforeYouRead: boolean;
     iCan: number;
     image: string;
-    audio: 'current' | 'stale' | 'unknown' | 'none';
+    audio: 'current' | 'stale' | 'minor' | 'unknown' | 'none';
+    /** For a stale or minor recording: the differing words, as recorded and as now on screen. */
+    audioDiff?: { recorded: string; shown: string };
     audioPath: string | null;
   }[];
 }
@@ -46,6 +50,8 @@ export interface StoryEntry {
   hidden?: boolean;
   englishOnly?: boolean;
   arabicHidden?: boolean;
+  /** Levels shown in English only (their Arabic is not on the shelf). */
+  englishOnlyLevels?: string[];
 }
 
 export interface Draft {

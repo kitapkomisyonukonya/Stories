@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
+import type { FeedbackItem } from './api';
 import { api, signIn, signOutOfPanel, setDemoMode, watchUser, PanelError, type Role } from './api';
 import { Editor } from './Editor';
 import {
@@ -17,6 +18,7 @@ import {
   IconRocket,
   IconSearch,
   IconSparkDoc,
+  IconTable,
   IconUsers,
 } from './icons';
 import { Palette } from './Palette';
@@ -28,6 +30,8 @@ import { BookDetail, Books } from './views/Books';
 import { Cards } from './views/Cards';
 import { Feedback } from './views/Feedback';
 import { Stats } from './views/Stats';
+import { Status } from './views/Status';
+import { FEEDBACK_SEEN_KEY } from './views/Home';
 import { Notices } from './views/Notices';
 import { Help } from './views/Help';
 import { History } from './views/History';
@@ -175,6 +179,7 @@ const Shell = () => {
   const waiting = (baskets ?? []).filter(item => item.owner !== member?.id && (item.files.length > 0 || item.media.length > 0)).length;
   const mine = (basket?.files.length ?? 0) + (basket?.media.length ?? 0);
   const admin = Boolean(member?.approve);
+  const newFeedback = useNewFeedback(Boolean(config), route.parts[0]);
 
   // Ctrl+K: search everything. Ctrl+S: save.
   useEffect(() => {
@@ -205,20 +210,42 @@ const Shell = () => {
 
   useEffect(() => setMenu(false), [route]);
 
-  const nav: NavItem[] = [
-    { to: '/', label: 'Ana sayfa', icon: <IconHome size={18} /> },
-    { to: '/kitaplar', label: 'Kitaplar', icon: <IconBooks size={18} /> },
-    { to: '/kartlar', label: 'Places & People', icon: <IconCard size={18} /> },
-    { to: '/medya', label: 'Resim ve ses', icon: <IconImage size={18} /> },
-    { to: '/yeni-kitap', label: 'Yeni kitap', icon: <IconSparkDoc size={18} />, show: member?.role !== 'viewer' },
-    { to: '/onay', label: admin ? 'Onay bekleyenler' : 'Sepetim', icon: <IconInbox size={18} />, count: admin ? waiting + (mine ? 1 : 0) : mine },
-    { to: '/gecmis', label: 'Geçmiş', icon: <IconClock size={18} /> },
-    { to: '/istatistik', label: 'İstatistikler', icon: <IconChart size={18} /> },
-    { to: '/geri-bildirim', label: 'Geri bildirimler', icon: <IconSend size={18} /> },
-    { to: '/bildirim', label: 'Bildirimler', icon: <IconBell size={18} />, show: admin },
-    { to: '/ekip', label: 'Ekip', icon: <IconUsers size={18} /> },
-    { to: '/ayarlar', label: 'Yayın ve ayarlar', icon: <IconRocket size={18} />, show: admin },
-    { to: '/yardim', label: 'Yardım', icon: <IconHelp size={18} /> },
+  // Four groups, in the order of a working day: the books, getting changes out, what readers say, the team.
+  const nav: { label: string; items: NavItem[] }[] = [
+    {
+      label: 'Çalışma',
+      items: [
+        { to: '/', label: 'Bugün', icon: <IconHome size={18} /> },
+        { to: '/kitaplar', label: 'Kitaplar', icon: <IconBooks size={18} /> },
+        { to: '/durum', label: 'Durum tablosu', icon: <IconTable size={18} /> },
+        { to: '/kartlar', label: 'Places & People', icon: <IconCard size={18} /> },
+        { to: '/medya', label: 'Toplu resim ve ses', icon: <IconImage size={18} /> },
+        { to: '/yeni-kitap', label: 'Yeni kitap', icon: <IconSparkDoc size={18} />, show: member?.role !== 'viewer' },
+      ],
+    },
+    {
+      label: 'Yayın',
+      items: [
+        { to: '/onay', label: admin ? 'Onay ve yayın' : 'Sepetim', icon: <IconInbox size={18} />, count: admin ? waiting + (mine ? 1 : 0) : mine },
+        { to: '/gecmis', label: 'Geçmiş', icon: <IconClock size={18} /> },
+        { to: '/ayarlar', label: 'Canlı site', icon: <IconRocket size={18} />, show: admin },
+      ],
+    },
+    {
+      label: 'Okurlar',
+      items: [
+        { to: '/istatistik', label: 'Kullanım', icon: <IconChart size={18} /> },
+        { to: '/geri-bildirim', label: 'Geri bildirimler', icon: <IconSend size={18} />, count: newFeedback },
+        { to: '/bildirim', label: 'Telefona bildirim', icon: <IconBell size={18} />, show: admin },
+      ],
+    },
+    {
+      label: 'Ekip',
+      items: [
+        { to: '/ekip', label: 'Ekip', icon: <IconUsers size={18} /> },
+        { to: '/yardim', label: 'Yardım', icon: <IconHelp size={18} /> },
+      ],
+    },
   ];
   const [first] = route.parts;
   const current = `/${first ?? ''}`;
@@ -233,7 +260,10 @@ const Shell = () => {
       page = <Books />;
       break;
     case 'kitap':
-      page = <BookDetail storyId={route.parts[1]} />;
+      page = <BookDetail key={route.parts[1]} storyId={route.parts[1]} startLevel={route.query.get('seviye') ?? undefined} />;
+      break;
+    case 'durum':
+      page = <Status />;
       break;
     case 'duzenle': {
       const [, storyId, level, number] = route.parts;
@@ -304,15 +334,20 @@ const Shell = () => {
           </span>
         </div>
         <nav>
-          {nav
-            .filter(item => item.show !== false)
-            .map(item => (
-              <a key={item.to} href={`#${item.to}`} aria-current={active(item.to) ? 'page' : undefined}>
-                {item.icon}
-                <span className="grow">{item.label}</span>
-                {item.count ? <span className="count">{item.count}</span> : null}
-              </a>
-            ))}
+          {nav.map(group => (
+            <div key={group.label} className="nav-group">
+              <span className="section-label">{group.label}</span>
+              {group.items
+                .filter(item => item.show !== false)
+                .map(item => (
+                  <a key={item.to} href={`#${item.to}`} aria-current={active(item.to) ? 'page' : undefined}>
+                    {item.icon}
+                    <span className="grow">{item.label}</span>
+                    {item.count ? <span className="count">{item.count}</span> : null}
+                  </a>
+                ))}
+            </div>
+          ))}
         </nav>
         <div className="me">
           <span className="avatar" aria-hidden="true">
@@ -372,4 +407,33 @@ const Shell = () => {
       <ConfirmHost />
     </div>
   );
+};
+
+/** Feedback that came in since it was last read (looked at again when the page changes, and every 5 minutes). */
+const useNewFeedback = (enabled: boolean, page: string | undefined) => {
+  const [count, setCount] = useState(0);
+  useEffect(() => {
+    if (!enabled) return;
+    let live = true;
+    const look = () =>
+      api
+        .feedback()
+        .then(({ entries }: { entries: FeedbackItem[] }) => {
+          let seen = '';
+          try {
+            seen = window.localStorage.getItem(FEEDBACK_SEEN_KEY) ?? '';
+          } catch {
+            /* nothing remembered */
+          }
+          if (live) setCount(entries.filter(item => item.at > seen).length);
+        })
+        .catch(() => undefined);
+    void look();
+    const timer = window.setInterval(look, 5 * 60_000);
+    return () => {
+      live = false;
+      window.clearInterval(timer);
+    };
+  }, [enabled, page]);
+  return count;
 };

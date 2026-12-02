@@ -7,7 +7,7 @@ import { chapterFiles, forgetChapterFiles, newChapterPath, storagePathOf, thumb,
 import { getState, mayEditPath, refreshBasket, setState, toast, updateDraft, useStore } from './store';
 import { confirm } from './ui';
 import { bookPath, editionOf, getIn, setIn, TTS_PATH } from './util';
-import { sameNarratedText } from '../lib/narratedText';
+import { narrationDifference, narrationInput } from '../lib/narratedText';
 
 /**
  * The picture and the two recordings of one chapter.
@@ -399,15 +399,18 @@ const Recording = ({
   const latest = requests[requests.length - 1];
   const text = page ? `${page.title}\n\n${page.content ?? ''}` : '';
   const queued = latest && !published.some(item => item.id === latest.id);
-  const state: 'none' | 'unknown' | 'current' | 'stale' | 'queued' = !target
+  const difference = latest ? narrationDifference(latest.bookText ?? latest.narrationText, text) : null;
+  const state: 'none' | 'unknown' | 'current' | 'stale' | 'minor' | 'queued' = !target
     ? 'none'
     : queued
       ? 'queued'
-      : !latest
+      : !difference
         ? 'unknown'
-        : sameNarratedText(latest.bookText ?? latest.narrationText, text)
+        : difference.kind === 'same'
           ? 'current'
-          : 'stale';
+          : difference.kind === 'minor'
+            ? 'minor'
+            : 'stale';
   const name = language === 'ar' ? 'Arapça ses' : 'İngilizce ses';
   const readOnly = !mayEditPath(ttsFile);
 
@@ -420,7 +423,9 @@ const Recording = ({
       allowOverwrite: true,
       chapterNumber: chapter,
       storagePath: target,
-      narrationText: text,
+      // Read by the project's rules (round brackets not read, verses joined); the screen text stays as it is.
+      narrationText: narrationInput(text),
+      bookText: text,
     };
     updateDraft(ttsFile, value => {
       const current = value as { version: number; requests: NarrationRequest[] };
@@ -430,6 +435,16 @@ const Recording = ({
       const requestsNext = at < 0 ? [...rest, entry] : [...rest.slice(0, at), entry, ...rest.slice(at)];
       return { ...current, requests: requestsNext };
     });
+  };
+
+  /** The recording is right as it is: it now stands for the text on screen, and the warning goes. */
+  const acceptRecording = () => {
+    if (!latest) return;
+    updateDraft(ttsFile, value => {
+      const current = value as { version: number; requests: NarrationRequest[] };
+      return { ...current, requests: current.requests.map(item => (item.id === latest.id ? { ...item, bookText: text } : item)) };
+    });
+    toast('Uyarı kalktı. Kaydedince kalıcı olur.', 'good');
   };
 
   const choose = async (files: FileList | null) => {
@@ -453,7 +468,7 @@ const Recording = ({
       <div className="box-head">
         <IconSound size={16} />
         <b>{name}</b>
-        <span className={`chip ${state === 'current' ? 'good' : state === 'stale' ? 'bad' : state === 'queued' ? 'warn' : ''}`}>
+        <span className={`chip ${state === 'current' ? 'good' : state === 'stale' ? 'bad' : state === 'queued' || state === 'minor' ? 'warn' : ''}`}>
           {found === undefined && !target
             ? lookFailed
               ? 'bakılamadı'
@@ -463,6 +478,7 @@ const Recording = ({
                 unknown: 'Kayıt var',
                 current: 'Metinle aynı',
                 stale: 'Metin değişti, ses eski',
+                minor: 'Küçük yazım farkı',
                 queued: 'Yeniden seslendirilecek',
               }[state]}
         </span>
@@ -473,10 +489,26 @@ const Recording = ({
         (waiting?.url || found?.url) && <audio controls preload="none" src={waiting?.url ?? found?.url} style={{ width: '100%' }} />
       )}
       {waiting && <p className="small">Yüklediğiniz kayıt onay bekliyor; önizlemede o çalıyor.</p>}
-      {state === 'stale' && (
-        <p className="small">
-          <IconWarn size={14} /> Bu bölümün başlığı veya metni seslendirildikten sonra değişti. Okunan ses ekrandaki metinle uyuşmuyor.
-        </p>
+      {(state === 'stale' || state === 'minor') && difference && (
+        <div className="audio-diff small">
+          <p>
+            <IconWarn size={14} />{' '}
+            {state === 'minor'
+              ? 'Kayıtla ekran arasında bir iki harflik fark var. Çoğu zaman kulağa aynı gelir; dinleyip karar verin.'
+              : 'Bu bölümün metni seslendirildikten sonra değişti.'}
+          </p>
+          <dl>
+            <dt>Kayıtta</dt>
+            <dd dir="auto">{difference.recorded || '—'}</dd>
+            <dt>Ekranda</dt>
+            <dd dir="auto">{difference.shown || '—'}</dd>
+          </dl>
+          {!readOnly && (
+            <button type="button" className="btn small ghost" onClick={acceptRecording}>
+              Fark duyulmuyor, kayıt doğru
+            </button>
+          )}
+        </div>
       )}
       {state === 'unknown' && (
         <p className="small muted">Bu kayıt seslendirme listesinden önce yapılmış; hangi metinden okunduğu bilinmiyor.</p>

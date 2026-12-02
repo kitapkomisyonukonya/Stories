@@ -23,10 +23,12 @@ interface Props {
   selection: Selection | null;
   onSelect: (selection: Selection | null) => void;
   dirtyCount: number;
+  /** The tab to open first ("ses" in the address opens Resim ve ses). */
+  startTab?: Tab;
 }
 
-export const Inspector = ({ storyId, level, language, pageIndex, page, selection, onSelect, dirtyCount }: Props) => {
-  const [tab, setTab] = useState<Tab>('page');
+export const Inspector = ({ storyId, level, language, pageIndex, page, selection, onSelect, dirtyCount, startTab }: Props) => {
+  const [tab, setTab] = useState<Tab>(startTab ?? 'page');
   const [shownSelection, setShownSelection] = useState<Selection | null>(null);
   const drafts = useStore(state => state.drafts);
   const saving = useStore(state => state.saving);

@@ -114,7 +114,7 @@ export const Editor = ({ storyId, level, pageNumber, language: initialLanguage, 
 
   // A place given in the address (from search or from a check) is opened once the file is in.
   useEffect(() => {
-    if (!focus || !book) return;
+    if (!focus || focus === 'ses' || !book) return;
     const path = focus.split('.').map(part => (/^\d+$/.test(part) ? Number(part) : part));
     setSelection({ file: filePath, unit: unitOf(path), focus: path });
   }, [focus, book, filePath]);
@@ -323,6 +323,7 @@ export const Editor = ({ storyId, level, pageNumber, language: initialLanguage, 
         selection={selection}
         onSelect={setSelection}
         dirtyCount={dirtyDrafts(drafts).length}
+        startTab={focus === 'ses' ? 'media' : undefined}
       />
     </div>
   );

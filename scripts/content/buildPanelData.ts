@@ -6,7 +6,7 @@ import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } f
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { PageData } from '../../src/types';
-import { sameNarratedText } from '../../src/lib/narratedText';
+import { narrationDifference } from '../../src/lib/narratedText';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const out = `${root}/dist/content`;
@@ -65,16 +65,26 @@ const isEntity = (definition?: string) => String(definition ?? '').startsWith('_
 /**
  * Whether a chapter's recording was made from its current text: the newest narration request for
  * the same Storage file holds the text it was made from. Older recordings made before the queue
- * existed are "unknown", not wrong.
+ * existed are "unknown", not wrong. A difference of a letter or two (Marwa / Marwah) is "minor":
+ * someone listens and decides. The differing words go with it, so nobody has to hunt for them.
  */
-const audioState = (page: PageData, language: 'en' | 'ar'): 'current' | 'stale' | 'unknown' | 'none' => {
+const audioState = (
+  page: PageData,
+  language: 'en' | 'ar',
+): { audio: 'current' | 'stale' | 'minor' | 'unknown' | 'none'; audioDiff?: { recorded: string; shown: string } } => {
   const path = storagePath(page.audioUrl);
-  if (!path) return 'none';
+  if (!path) return { audio: 'none' };
   const requests = narration.filter(item => item.language === language && item.storagePath === path);
   const latest = requests[requests.length - 1];
-  if (!latest) return 'unknown';
-  return sameNarratedText(latest.bookText ?? latest.narrationText, `${page.title}\n\n${page.content}`) ? 'current' : 'stale';
+  if (!latest) return { audio: 'unknown' };
+  const difference = narrationDifference(latest.bookText ?? latest.narrationText, `${page.title}\n\n${page.content}`);
+  if (difference.kind === 'same') return { audio: 'current' };
+  return { audio: difference.kind === 'minor' ? 'minor' : 'stale', audioDiff: { recorded: difference.recorded, shown: difference.shown } };
 };
+
+/** Whether a guide part holds any text (a string, or sections with strings in them). */
+const written = (value: unknown): boolean =>
+  typeof value === 'string' ? value.trim().length > 0 : Array.isArray(value) ? value.some(written) : value && typeof value === 'object' ? Object.values(value).some(written) : false;
 
 const editions = [];
 const search: [number, number, string, string][] = [];
@@ -118,12 +128,21 @@ for (const name of files) {
       beforeYouRead: Boolean(page.beforeYouRead),
       iCan: page.iCan?.length ?? 0,
       image: page.image ?? '',
-      audio: page.type === 'story' ? audioState(page, file.language) : 'none',
+      ...(page.type === 'story' ? audioState(page, file.language) : { audio: 'none' as const }),
       audioPath: storagePath(page.audioUrl),
     };
   });
+  // The Teacher's Guide and the Self-Study Guide of this edition, when written.
+  const guide = (() => {
+    try {
+      return readJson<{ teacherGuide?: { content?: unknown }; selfStudyGuide?: { content?: unknown } }>(`${root}/src/content/guides/${name}`);
+    } catch {
+      return null;
+    }
+  })();
   editions.push({
     edition,
+    guides: { teacher: written(guide?.teacherGuide?.content), selfStudy: written(guide?.selfStudyGuide?.content) },
     storyId: file.storyId,
     level: file.level,
     language: file.language,

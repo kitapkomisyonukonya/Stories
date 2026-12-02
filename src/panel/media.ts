@@ -79,6 +79,15 @@ const listFolders = (folders: string[]): Promise<(FolderFile[] | null)[]> => {
   return Promise.all(folders.map(folder => folderCache.get(folder)!));
 };
 
+/** Lists many books' folders in a few requests (the server takes 60 at a time) before they are read one by one. */
+export const prefetchChapterFiles = async (pairs: { storyId: string; level: string }[]) => {
+  const kinds: MediaKind[] = ['image', 'englishAudio', 'arabicAudio'];
+  const folders = [...new Set(pairs.flatMap(pair => kinds.flatMap(kind => manifestFolders(pair.storyId, pair.level, kind))))].filter(folder => !folderCache.has(folder));
+  const chunks: string[][] = [];
+  for (let at = 0; at < folders.length; at += 60) chunks.push(folders.slice(at, at + 60));
+  await Promise.all(chunks.map(chunk => listFolders(chunk).catch(() => null)));
+};
+
 export const chapterFiles = (storyId: string, level: string, kind: MediaKind): Promise<Record<number, ChapterFile>> => {
   const key = `${storyId}:${level}:${kind}`;
   const cached = cache.get(key);
