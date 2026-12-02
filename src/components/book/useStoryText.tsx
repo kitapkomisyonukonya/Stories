@@ -52,6 +52,9 @@ export const useStoryTextRenderer = ({
   const highlightVocabulary = showHighlights ? page.vocabulary : undefined;
   const highlightAnimatedWords = showHighlights ? page.animatedWords : undefined;
   const highlightLanguage = language === 'ar' ? 'ar' : 'en';
+  // Qur'an verses: italic in English; Arabic has no italic face (the browser only slants it, hard to read),
+  // so Arabic verses use Arakom's real Bold face inside their ﴿ ﴾ (hoca + user, 2026-12-02).
+  const verseClass = language === 'ar' ? 'quran-verse font-bold' : 'quran-verse italic';
 
   const vocabStyle = "border-b-2 border-brand-600/40 hover:border-brand-700 font-bold text-brand-900 transition-colors cursor-help";
 
@@ -242,7 +245,7 @@ export const useStoryTextRenderer = ({
     
     let globalWordCounter = 0;
     const seenOnCurrentPage = new Set<string>();
-    // Qur'an verses are printed in italics; a verse can run over several paragraphs.
+    // Qur'an verses are printed in italics (bold in Arabic); a verse can run over several paragraphs.
     let inVerse = false;
 
     const renderInlineHighlights = (text: string, keyPrefix: string): React.ReactNode[] => {
@@ -474,7 +477,7 @@ export const useStoryTextRenderer = ({
             renderedElements.push(
               <motion.span
                 key={`${partIdx}-${pIdx}-${wIdx}`}
-                className={cn('inline-block rounded px-0.5', verseWords.has(wIdx) && 'quran-verse italic')}
+                className={cn('inline-block rounded px-0.5', verseWords.has(wIdx) && verseClass)}
               >
                 {element}
               </motion.span>
@@ -528,7 +531,7 @@ export const useStoryTextRenderer = ({
             renderedElements.push(
               <motion.span
                 key={`${partIdx}-${pIdx}-${wIdx}`}
-                className={cn('inline-block rounded px-0.5', verseWords.has(wIdx) && 'quran-verse italic')}
+                className={cn('inline-block rounded px-0.5', verseWords.has(wIdx) && verseClass)}
               >
                 {element}
               </motion.span>

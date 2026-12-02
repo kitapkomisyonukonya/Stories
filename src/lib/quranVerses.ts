@@ -1,5 +1,5 @@
 /**
- * Qur'an verse quotations inside story text, shown in italics (user's request, 2026-10-05).
+ * Qur'an verse quotations inside story text, shown in italics (user's request, 2026-10-05); Arabic verses in bold instead (2026-12-02).
  * The story text itself is never changed; this only finds where verses start and end.
  *
  * English: a quotation counts as a verse when a Surah reference follows it, or when the
