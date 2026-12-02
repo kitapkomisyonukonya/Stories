@@ -16,15 +16,35 @@ self.addEventListener('install', event => {
   );
 });
 
+// Earlier workers also stored Storage folder listings; drop them so every chapter shows up again.
+const removeStoredStorageApiCalls = async () => {
+  const cache = await caches.open(MEDIA_CACHE);
+  const requests = await cache.keys();
+  await Promise.all(requests.filter(request => isStorageApiCall(new URL(request.url))).map(request => cache.delete(request)));
+};
+
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys => Promise.all(
       keys.filter(key => key.startsWith('stories-') && ![SHELL_CACHE, ASSET_CACHE, MEDIA_CACHE].includes(key)).map(key => caches.delete(key)),
-    )).then(() => self.clients.claim()),
+    ))
+      .then(removeStoredStorageApiCalls)
+      .then(() => self.clients.claim()),
   );
 });
 
 const isMediaRequest = url => MEDIA_HOSTS.includes(url.hostname);
+// Firebase Storage also answers folder listings and file details on the same host. Those say which
+// chapters have a recording and must always come fresh: a stored listing hid chapters voiced later.
+const isStorageApiCall = url => url.hostname === 'firebasestorage.googleapis.com' && url.searchParams.get('alt') !== 'media';
+const AUDIO_PATH = /\.(?:mp3|m4a|aac|wav|ogg|opus)$/i;
+const isAudioUrl = url => {
+  try {
+    return AUDIO_PATH.test(decodeURIComponent(url.pathname));
+  } catch {
+    return AUDIO_PATH.test(url.pathname);
+  }
+};
 
 // Navigations: the network first, so a deploy shows up; the cached shell when offline.
 const handleNavigation = async request => {
@@ -53,6 +73,19 @@ const handleAsset = async request => {
 
 // Story images and audio: serve what "Save this book offline" stored, or what was seen before;
 // otherwise the network, remembering complete responses for next time.
+// Recordings: the network first, because a re-narrated chapter keeps its address; the stored copy
+// is used only offline (books saved with "Save this book offline").
+const handleAudio = async request => {
+  try {
+    return await fetch(request);
+  } catch (error) {
+    const cache = await caches.open(MEDIA_CACHE);
+    const cached = await cache.match(request.url, { ignoreVary: true });
+    if (cached) return cached;
+    throw error;
+  }
+};
+
 const handleMedia = async request => {
   const cache = await caches.open(MEDIA_CACHE);
   const cached = await cache.match(request.url, { ignoreVary: true });
@@ -86,7 +119,8 @@ self.addEventListener('fetch', event => {
     return;
   }
   if (isMediaRequest(url)) {
-    event.respondWith(handleMedia(request));
+    if (isStorageApiCall(url)) return;
+    event.respondWith(isAudioUrl(url) ? handleAudio(request) : handleMedia(request));
   }
 });
 
