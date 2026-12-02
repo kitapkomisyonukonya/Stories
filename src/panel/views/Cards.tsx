@@ -40,10 +40,16 @@ const BOOKS: Record<string, string> = {
   mecca: 'Mecca',
   abraham: 'Prophet Abraham',
   moses: 'Prophet Moses',
+  nuh: 'Prophet Noah',
   yunus: 'Yunus Emre',
   ibnjubayr: 'Ibn Jubayr',
   gevher: 'Gevher Nesibe',
+  ahilik: 'Ahilik',
+  kasgarli: 'Kaşgarlı',
+  yesevi: 'Yesevî',
+  andalus: 'Endülüs',
 };
+const bookOf = (id: string) => id.split('-')[0];
 
 const WORD_FIELDS: [keyof CardWords, string, boolean][] = [
   ['title', 'Adı', false],
@@ -74,6 +80,11 @@ export const Cards = ({ focus }: { focus?: string }) => {
     });
   }, [cards, book, query]);
   const readOnly = !mayEditPath(ENTITY_CARDS_PATH);
+  const books = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const id of Object.keys(cards ?? {})) counts.set(bookOf(id), (counts.get(bookOf(id)) ?? 0) + 1);
+    return [...counts.entries()].map(([key, count]) => [key, BOOKS[key] ?? key, count] as const).sort((a, b) => a[1].localeCompare(b[1], 'tr'));
+  }, [cards]);
 
   if (!draft) return <div className="content muted">Kartlar yükleniyor…</div>;
   const change = (id: string, next: Card) => updateDraft(ENTITY_CARDS_PATH, value => ({ ...(value as object), cards: { ...(value as { cards: Record<string, Card> }).cards, [id]: next } }));
@@ -103,23 +114,26 @@ export const Cards = ({ focus }: { focus?: string }) => {
           <IconSearch size={16} />
           <input value={query} onChange={event => setQuery(event.target.value)} placeholder="Kart ara (Mekke, Nil, Konya…)" aria-label="Kart ara" />
         </label>
-        <select value={book} onChange={event => setBook(event.target.value)} aria-label="Kitap" style={{ width: 'auto' }}>
-          <option value="all">Bütün kitaplar</option>
-          {Object.entries(BOOKS).map(([key, label]) => (
-            <option key={key} value={key}>
-              {label}
-            </option>
-          ))}
-        </select>
         <span className="small muted">{list.length} kart</span>
+      </div>
+      <div className="filter-chips" role="tablist" aria-label="Kitap">
+        {[['all', 'Hepsi', Object.keys(cards ?? {}).length] as const, ...books].map(([key, label, count]) => (
+          <button key={key} type="button" role="tab" aria-selected={book === key} onClick={() => setBook(key)}>
+            {label} <span>{count}</span>
+          </button>
+        ))}
       </div>
       <div className="split">
         <nav className="card list-pane" aria-label="Kartlar">
           {list.map(([id, card]) => (
             <button key={id} type="button" aria-current={open === id ? 'true' : undefined} onClick={() => setOpen(id)}>
-              <b>{card.en.title}</b>
+              <b>
+                {card.en.title}
+                {card.tr && card.tr !== card.en.title && <span className="muted"> · {card.tr}</span>}
+              </b>
               <span className="small muted">
-                {card.en.kindLabel} · {BOOKS[id.split('-')[0]] ?? ''}
+                {card.en.kindLabel}
+                {book === 'all' && ` · ${BOOKS[bookOf(id)] ?? bookOf(id)}`}
               </span>
             </button>
           ))}
@@ -140,11 +154,8 @@ export const Cards = ({ focus }: { focus?: string }) => {
 };
 
 const CardEditor = ({ id, card, cards, readOnly, onChange }: { id: string; card: Card; cards: Cards; readOnly: boolean; onChange: (card: Card) => void }) => {
-  const [language, setLanguage] = useState('en');
-  const ctx: EditContext = { language: language === 'ar' ? 'ar' : 'en', level: 'A2', readOnly };
-  const words = wordsIn(card, language);
   const english = card.en;
-  const setWords = (key: keyof CardWords, text: string, extra?: { language: string; key: keyof CardWords; text: string }) => {
+  const setWords = (language: string, key: keyof CardWords, text: string, extra?: { language: string; key: keyof CardWords; text: string }) => {
     const next = { ...card } as unknown as Record<string, unknown>;
     const put = (lang: string, field: keyof CardWords, value: string) => {
       const base = (next[lang] as CardWords | undefined) ?? { ...english, more: undefined };
@@ -157,7 +168,6 @@ const CardEditor = ({ id, card, cards, readOnly, onChange }: { id: string; card:
     if (extra && wordsIn(card, extra.language)) put(extra.language, extra.key, extra.text);
     onChange(next as unknown as Card);
   };
-  const other = LANGUAGES.find(item => item.code !== language && item.code === 'en');
   return (
     <div>
       <div className="card-top">
@@ -171,54 +181,46 @@ const CardEditor = ({ id, card, cards, readOnly, onChange }: { id: string; card:
               </span>
             </p>
           )}
-          <TextField label="Türkçe adı (kartta parantez içinde)" value={card.tr ?? ''} onChange={text => onChange({ ...card, tr: text || undefined })} path={`${id}.tr`} ctx={{ ...ctx, language: 'en' }} checks={false} />
+          <TextField label="Türkçe adı (kartta parantez içinde)" value={card.tr ?? ''} onChange={text => onChange({ ...card, tr: text || undefined })} path={`${id}.tr`} ctx={{ language: 'en', level: 'A2', readOnly }} checks={false} />
         </div>
       </div>
-      <div className="tabs" role="tablist" aria-label="Kartın dili">
-        {LANGUAGES.map(item => (
-          <button key={item.code} type="button" role="tab" aria-selected={language === item.code} onClick={() => setLanguage(item.code)}>
-            {TURKISH_NAME[item.code] ?? item.name}
-            {!wordsIn(card, item.code) && <span className="small muted"> · yazılmadı</span>}
-          </button>
-        ))}
+      <div className="lang-columns">
+        {LANGUAGES.map(item => {
+          const language = item.code;
+          const words = wordsIn(card, language);
+          const ctx: EditContext = { language: language === 'ar' ? 'ar' : 'en', level: 'A2', readOnly };
+          return (
+            <section key={language} className="lang-column" aria-label={TURKISH_NAME[language] ?? item.name}>
+              <h3>
+                {TURKISH_NAME[language] ?? item.name}
+                {!words && language !== 'en' && <span className="chip warn">yazılmadı</span>}
+              </h3>
+              <KindField cards={cards} language={language} value={words?.kindLabel ?? ''} readOnly={readOnly} onChange={(text, paired) => setWords(language, 'kindLabel', text, paired)} />
+              {WORD_FIELDS.map(([key, label, long]) => (
+                <TextField
+                  key={key}
+                  label={label}
+                  value={String(words?.[key] ?? '')}
+                  onChange={text => setWords(language, key, text)}
+                  path={`${id}.${language}.${key}`}
+                  ctx={ctx}
+                  long={long}
+                  checks={key === 'summary' || key === 'more'}
+                />
+              ))}
+              <StringList
+                label="Hikâyedeki adları"
+                help="Hikâyede bu yazılardan biri geçince altı çizilir ve kartı açar."
+                value={card.aliases?.[language] ?? []}
+                onChange={next => onChange({ ...card, aliases: { ...card.aliases, [language]: next as string[] } })}
+                path={`${id}.aliases.${language}`}
+                ctx={ctx}
+                addLabel="Ad ekle"
+              />
+            </section>
+          );
+        })}
       </div>
-      {!words && language !== 'en' && (
-        <p className="small muted">
-          Bu dilde henüz yazılmadı; uygulama İngilizcesini gösterir. Aşağıya yazdığınız anda bu dil kaydedilmeye hazır olur.
-        </p>
-      )}
-      <div>
-        <KindField
-          cards={cards}
-          language={language}
-          value={words?.kindLabel ?? ''}
-          readOnly={readOnly}
-          onChange={(text, paired) => setWords('kindLabel', text, paired)}
-        />
-        {WORD_FIELDS.map(([key, label, long]) => (
-          <TextField
-            key={key}
-            label={label}
-            value={String(words?.[key] ?? '')}
-            onChange={text => setWords(key, text)}
-            path={`${id}.${language}.${key}`}
-            ctx={ctx}
-            long={long}
-            checks={key === 'summary' || key === 'more'}
-            help={other && english[key] ? `İngilizcesi: ${english[key]}` : undefined}
-          />
-        ))}
-        <StringList
-          label="Hikâyedeki adları"
-          help="Hikâyede bu yazılardan biri geçince altı çizilir ve kartı açar. Yazıldığı gibi girin."
-          value={card.aliases?.[language] ?? []}
-          onChange={next => onChange({ ...card, aliases: { ...card.aliases, [language]: next as string[] } })}
-          path={`${id}.aliases.${language}`}
-          ctx={ctx}
-          addLabel="Ad ekle"
-        />
-      </div>
-      <p className="small muted">Kartın haritası ve hangi bölümde çıktığı kodda durur; değiştirmek için Claude’a yazın.</p>
     </div>
   );
 };
@@ -291,7 +293,6 @@ const KindField = ({
           <option value="__new__">Listede yok, yeni tür yaz…</option>
         </select>
       )}
-      {language === 'en' && <small>İngilizce tür seçilince Arapçası da diğer kartlardaki gibi seçilir.</small>}
     </div>
   );
 };
@@ -392,7 +393,6 @@ const PictureBox = ({ id, title, readOnly }: { id: string; title: string; readOn
               if (file) void replace(file);
             }}
           />
-          <span className="small muted">Kare kesilir, 480 px yapılır. Peygamberler ve yakınları asla çizilmez; parıltı, yıldız, haç kullanılmaz.</span>
         </>
       )}
     </div>

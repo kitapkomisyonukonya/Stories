@@ -4,6 +4,7 @@ import { IconImage, IconSound, IconUpload } from '../icons';
 import { chapterFiles, forgetChapterFiles, newChapterPath, thumb, type ChapterFile, type MediaKind } from '../media';
 import { getState, mayEditPath, refreshBasket, storyName, toast, useStore } from '../store';
 import { bookPath, editionOf } from '../util';
+import { sortLevels } from '../visibility';
 
 /**
  * Pictures and recordings of a whole book at once. Drop a folder's files: each file goes to the
@@ -31,6 +32,7 @@ export const MediaPage = () => {
   const config = useStore(state => state.config);
   const editions = (summary ?? []).filter(item => item.language === 'en');
   const [choice, setChoice] = useState<string>('');
+  const stories = useStore(state => state.stories);
   const [audioLanguage, setAudioLanguage] = useState<'en' | 'ar'>('en');
   const [files, setFiles] = useState<Record<MediaKind, Record<number, ChapterFile>>>({ image: {}, englishAudio: {}, arabicAudio: {} });
   const [planned, setPlanned] = useState<Planned[]>([]);
@@ -121,17 +123,57 @@ export const MediaPage = () => {
     <div className="content">
       <div className="page-head">
         <div>
-          <h1>Resim ve ses</h1>
-          <p className="small muted">Dosya adında bölüm numarası olmalı: 3.png, chapter 3.mp3</p>
+          <h1>Toplu resim ve ses</h1>
         </div>
-        <div className="actions">
-          <select aria-label="Kitap" value={current?.edition ?? ''} onChange={event => (setChoice(event.target.value), setPlanned([]))}>
-            {editions.map(item => (
-              <option key={item.edition} value={item.edition}>
-                {storyName(item.storyId)} · {item.level}
+      </div>
+
+      <div className="picker-bar">
+        <label className="field inline">
+          <span className="field-label">Kitap</span>
+          <select
+            aria-label="Kitap"
+            value={storyId}
+            onChange={event => {
+              const first = sortLevels(editions.filter(item => item.storyId === event.target.value).map(item => item.level))[0];
+              setChoice(editions.find(item => item.storyId === event.target.value && item.level === first)?.edition ?? '');
+              setPlanned([]);
+            }}
+          >
+            {(stories ?? []).filter(story => editions.some(item => item.storyId === story.id)).map(story => (
+              <option key={story.id} value={story.id}>
+                {storyName(story.id)}
               </option>
             ))}
           </select>
+        </label>
+        <div className="field inline">
+          <span className="field-label">Seviye</span>
+          <div className="segmented" role="tablist" aria-label="Seviye">
+            {sortLevels(editions.filter(item => item.storyId === storyId).map(item => item.level)).map(item => (
+              <button
+                key={item}
+                type="button"
+                role="tab"
+                aria-selected={item === level}
+                onClick={() => (setChoice(editions.find(edition => edition.storyId === storyId && edition.level === item)?.edition ?? ''), setPlanned([]))}
+              >
+                {item}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="media-totals">
+          {(
+            [
+              ['Resim', chapters.filter(page => files.image[page.id] || /^https?:/.test(page.image)).length],
+              ['EN ses', chapters.filter(page => files.englishAudio[page.id]).length],
+              ['AR ses', chapters.filter(page => files.arabicAudio[page.id]).length],
+            ] as [string, number][]
+          ).map(([label, have]) => (
+            <span key={label} className={`st ${unknown ? 'none' : have >= chapters.length ? 'good' : have === 0 ? 'bad' : 'warn'}`}>
+              {label} {unknown ? '…' : `${have}/${chapters.length}`}
+            </span>
+          ))}
         </div>
       </div>
 
@@ -145,7 +187,8 @@ export const MediaPage = () => {
           }}
         >
           <IconUpload size={22} />
-          <b>Dosyaları buraya bırakın</b>
+          <b>Resim ve ses dosyalarını buraya bırakın</b>
+          <span className="small muted">Dosya adındaki sayı bölümü belirler: 3.png, chapter 3.mp3</span>
           <span className="small">
             ya da{' '}
             <label className="linkish">
@@ -235,12 +278,9 @@ export const MediaPage = () => {
       )}
 
       <section className="card" style={{ marginTop: 14 }}>
-        <h2>
-          {storyName(storyId)} · {level}
-        </h2>
         <div className="media-grid">
           {chapters.map(page => {
-            const picture = waitingFor(page.id, 'image')?.url ?? files.image[page.id]?.url;
+            const picture = waitingFor(page.id, 'image')?.url ?? files.image[page.id]?.url ?? (/^https?:/.test(page.image) ? page.image : undefined);
             const enWaiting = waitingFor(page.id, 'englishAudio');
             const arWaiting = waitingFor(page.id, 'arabicAudio');
             return (
@@ -261,11 +301,11 @@ export const MediaPage = () => {
                 </b>
                 <span className="row wrap small">
                   {waitingFor(page.id, 'image') && <span className="chip warn">yeni resim bekliyor</span>}
-                  <span className={`chip ${files.englishAudio[page.id] || enWaiting || unknown ? '' : 'bad'}`}>
+                  <span className={`chip ${enWaiting ? 'warn' : files.englishAudio[page.id] ? (page.audio === 'stale' ? 'warn' : 'good') : unknown ? '' : 'bad'}`}>
                     EN ses{' '}
                     {enWaiting ? 'bekliyor' : files.englishAudio[page.id] ? (page.audio === 'stale' ? 'eski' : 'var') : (unknown ?? 'yok')}
                   </span>
-                  <span className={`chip ${files.arabicAudio[page.id] || arWaiting || unknown ? '' : 'bad'}`}>
+                  <span className={`chip ${arWaiting ? 'warn' : files.arabicAudio[page.id] ? 'good' : unknown ? '' : 'bad'}`}>
                     AR ses {arWaiting ? 'bekliyor' : files.arabicAudio[page.id] ? 'var' : (unknown ?? 'yok')}
                   </span>
                 </span>

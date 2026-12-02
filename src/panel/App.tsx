@@ -339,7 +339,7 @@ const Shell = () => {
               {group.items
                 .filter(item => item.show !== false)
                 .map(item => (
-                  <a key={item.to} href={`#${item.to}`} aria-current={active(item.to) ? 'page' : undefined}>
+                  <a key={item.to} href={`#${item.to}`} title={item.label} aria-current={active(item.to) ? 'page' : undefined}>
                     {item.icon}
                     <span className="grow">{item.label}</span>
                     {item.count ? <span className="count">{item.count}</span> : null}

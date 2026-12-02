@@ -1,10 +1,10 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { BeforeYouRead, Exercise, Level, PageData, VocabularyItem } from '../types';
 import { pageFindings } from './checks';
 import { describePath } from './diff';
 import type { Selection } from './Editor';
 import { EXERCISE_TEMPLATES, ExerciseEditor, ObjectFields, StringList, TextField, ValueEditor, newExercise, type EditContext } from './FieldEditor';
-import { IconCard, IconPlus, IconTeacher, IconUndo, IconWarn } from './icons';
+import { IconBack, IconCard, IconChevron, IconPlus, IconTeacher, IconUndo, IconWarn } from './icons';
 import { BEFORE_KINDS, EXERCISE_TYPES, GROUP_TYPES, PAGE_TYPES } from './labels';
 import { PageMedia } from './PageMedia';
 import { navigate } from './router';
@@ -12,7 +12,7 @@ import { dirtyDrafts, getState, isDirty, mayEditPath, revertDraft, saveAll, upda
 import { Findings, confirm } from './ui';
 import { bookPath, editionOf, getIn, guidePath, paragraphs, pathText, plain, setIn, type Path } from './util';
 
-type Tab = 'selected' | 'page' | 'guide' | 'media' | 'checks';
+type Tab = 'page' | 'guide' | 'media' | 'checks';
 
 interface Props {
   storyId: string;
@@ -40,7 +40,7 @@ export const Inspector = ({ storyId, level, language, pageIndex, page, selection
   // A new click always shows its form.
   if (selection !== shownSelection) {
     setShownSelection(selection);
-    if (selection) setTab('selected');
+    if (selection) setTab('page');
   }
 
   const ctx: EditContext = {
@@ -58,6 +58,12 @@ export const Inspector = ({ storyId, level, language, pageIndex, page, selection
   const otherDraft = drafts[otherPath];
   const otherChanged = otherDraft && isDirty(otherDraft) && JSON.stringify(getIn(otherDraft.value, ['book', 'pages', pageIndex])) !== JSON.stringify(getIn(otherDraft.original, ['book', 'pages', pageIndex]));
 
+  // A new form or the outline starts at its top.
+  const body = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    body.current?.scrollTo({ top: 0 });
+  }, [selection, tab]);
+
   const bookDirty = dirtyDrafts(drafts).filter(draft => draft.path.includes(`/${storyId}-${level.toLowerCase()}-`));
 
   return (
@@ -66,36 +72,46 @@ export const Inspector = ({ storyId, level, language, pageIndex, page, selection
         <div className="tabs" role="tablist">
           {(
             [
-              ['selected', 'Seçili'],
-              ['page', 'Bu sayfa'],
-              ['guide', 'Öğretmen'],
+              ['page', page?.type === 'story' ? 'Bölüm' : 'Sayfa'],
+              ['guide', 'Öğretmen kitabı'],
               ['media', 'Resim ve ses'],
-              ['checks', blockers ? `Kontroller (${blockers})` : 'Kontroller'],
+              ['checks', 'Kontrol'],
             ] as [Tab, string][]
           ).map(([key, label]) => (
-            <button key={key} type="button" role="tab" aria-selected={tab === key} onClick={() => setTab(key)}>
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              aria-selected={tab === key}
+              onClick={() => {
+                setTab(key);
+                if (key === 'page' && tab === 'page' && selection) onSelect(null);
+              }}
+            >
               {label}
+              {key === 'checks' && findings.length > 0 && <span className={`tab-count${blockers ? ' bad' : ''}`}>{findings.length}</span>}
             </button>
           ))}
         </div>
       </div>
-      <div className="inspector-body">
+      <div className="inspector-body" ref={body}>
         {otherChanged && (
           <div className="notice warn" style={{ marginBottom: 12 }}>
             <IconWarn size={16} />
             <span>{language === 'ar' ? 'Bu sayfanın İngilizcesi değişti; Arapçasını kontrol edin.' : 'Bu sayfanın Arapçası değişti; İngilizcesiyle uyumunu kontrol edin.'}</span>
           </div>
         )}
-        {tab === 'selected' &&
+        {tab === 'page' &&
           (selection ? (
-            <UnitEditor selection={selection} ctx={ctx} onSelect={onSelect} />
+            <>
+              <button type="button" className="back-link" onClick={() => onSelect(null)}>
+                <IconBack size={15} /> {page?.type === 'story' ? 'Bölümün içindekiler' : 'Sayfanın içindekiler'}
+              </button>
+              <UnitEditor selection={selection} ctx={ctx} onSelect={onSelect} />
+            </>
           ) : (
-            <div className="empty">
-              <b>Uygulamada bir şeye tıklayın</b>
-              Başlık, paragraf, kelime, resim, soru, seçenek… Tıkladığınız şey burada düzenlenmek üzere açılır. Ya da “Bu sayfa” sekmesinden seçin.
-            </div>
+            page && <PageOutline page={page} pageIndex={pageIndex} filePath={filePath} ctx={ctx} onSelect={onSelect} />
           ))}
-        {tab === 'page' && page && <PageOutline page={page} pageIndex={pageIndex} filePath={filePath} ctx={ctx} onSelect={next => (onSelect(next), setTab('selected'))} />}
         {tab === 'guide' && <GuideTab storyId={storyId} level={level} language={language} page={page} pageIndex={pageIndex} ctx={ctx} />}
         {tab === 'media' && page && <PageMedia storyId={storyId} level={level} language={language} page={page} pageIndex={pageIndex} />}
         {tab === 'checks' && (
@@ -315,8 +331,17 @@ const UnitEditor = ({ selection, ctx, onSelect }: { selection: Selection; ctx: E
 
   return (
     <div>
-      <div className="crumbs small muted" style={{ marginBottom: 8 }}>
-        {(file.includes('/guides/') ? ['Öğretmen ve öğrenci rehberi', ...words] : words).join(' › ')}
+      <div className="unit-head">
+        {(() => {
+          const trail = file.includes('/guides/') ? ['Öğretmen ve öğrenci rehberi', ...words] : words.slice(1);
+          const title = trail[trail.length - 1] ?? words[0];
+          return (
+            <>
+              {trail.length > 1 && <span className="unit-trail">{trail.slice(0, -1).join(' › ')}</span>}
+              <h3>{title}</h3>
+            </>
+          );
+        })()}
       </div>
       {body}
     </div>
@@ -410,98 +435,124 @@ const PageOutline = ({ page, pageIndex, filePath, ctx, onSelect }: { page: PageD
   const [adding, setAdding] = useState<'exercises' | 'languageFocusExercises' | null>(null);
   const base: Path = ['book', 'pages', pageIndex];
   const open = (unit: Path) => onSelect({ file: filePath, unit });
-  const item = (label: string, unit: Path, extra?: string) => (
-    <button key={pathText(unit)} type="button" onClick={() => open(unit)}>
-      <span className="grow">{label}</span>
-      {extra && <span className="chip">{extra}</span>}
+  const row = (unit: Path, label: ReactNode, options: { number?: number | string; tag?: string; missing?: boolean; icon?: ReactNode } = {}) => (
+    <button key={pathText(unit)} type="button" className={`ol-row${options.missing ? ' missing' : ''}`} onClick={() => open(unit)}>
+      {options.number !== undefined && <span className="ol-num">{options.number}</span>}
+      {options.icon}
+      <span className="ol-text">{label}</span>
+      {options.tag && <span className="ol-tag">{options.tag}</span>}
+      <IconChevron size={14} className="ol-go" />
     </button>
+  );
+  const section = (title: string, count: number | null, children: ReactNode, add?: ReactNode) => (
+    <section className="ol-section" key={title}>
+      <header>
+        <h3>{title}</h3>
+        {count !== null && <span className="ol-count">{count}</span>}
+        {add && <span className="ol-add">{add}</span>}
+      </header>
+      <div className="ol-body">{children}</div>
+    </section>
   );
   const exercises = (key: 'exercises' | 'languageFocusExercises', title: string) => {
     const list = (page[key] ?? []) as Exercise[];
     if (!list.length && page.type !== 'story') return null;
-    return (
+    return section(
+      title,
+      list.length,
       <>
-        <div className="group">{title}</div>
-        {list.map((exercise, index) => item(`${index + 1}. ${exercise.title || exercise.question || EXERCISE_TYPES[exercise.type]?.name}`, [...base, key, index], EXERCISE_TYPES[exercise.type]?.name))}
-        {!ctx.readOnly &&
-          (adding === key ? (
-            <div className="box nested" style={{ marginTop: 6 }}>
-              <div className="small muted" style={{ marginBottom: 6 }}>
-                Hangi tür etkinlik?
-              </div>
-              <div className="row wrap">
-                {Object.keys(EXERCISE_TEMPLATES).map(type => (
-                  <button
-                    key={type}
-                    type="button"
-                    className="btn small"
-                    onClick={() => {
-                      const prefix = list[0]?.id?.replace(/-[^-]+$/, '') ?? `${page.id}`;
-                      updateDraft(filePath, value => setIn(value, [...base, key], [...((getIn(value, [...base, key]) as Exercise[]) ?? []), newExercise(type, prefix)]));
-                      setAdding(null);
-                      open([...base, key, list.length]);
-                    }}
-                  >
-                    {EXERCISE_TYPES[type]?.name ?? type}
-                  </button>
-                ))}
-              </div>
-            </div>
-          ) : (
-            <button type="button" onClick={() => setAdding(key)}>
-              <IconPlus size={15} /> <span className="grow">Etkinlik ekle</span>
-            </button>
-          ))}
-      </>
+        {list.length === 0 && <p className="ol-empty">Henüz etkinlik yok.</p>}
+        {list.map((exercise, index) =>
+          row([...base, key, index], exercise.title || exercise.question || EXERCISE_TYPES[exercise.type]?.name, { number: index + 1, tag: EXERCISE_TYPES[exercise.type]?.name }),
+        )}
+        {adding === key && (
+          <div className="ol-picker">
+            {Object.keys(EXERCISE_TEMPLATES).map(type => (
+              <button
+                key={type}
+                type="button"
+                className="btn small"
+                onClick={() => {
+                  const prefix = list[0]?.id?.replace(/-[^-]+$/, '') ?? `${page.id}`;
+                  updateDraft(filePath, value => setIn(value, [...base, key], [...((getIn(value, [...base, key]) as Exercise[]) ?? []), newExercise(type, prefix)]));
+                  setAdding(null);
+                  open([...base, key, list.length]);
+                }}
+              >
+                {EXERCISE_TYPES[type]?.name ?? type}
+              </button>
+            ))}
+          </div>
+        )}
+      </>,
+      !ctx.readOnly && (
+        <button type="button" className="btn small ghost" onClick={() => setAdding(value => (value === key ? null : key))}>
+          {adding === key ? 'Vazgeç' : (<><IconPlus size={14} /> Ekle</>)}
+        </button>
+      ),
     );
   };
   const notes = (page.vocabulary ?? []).map((note, index) => ({ note, index }));
+  const story = page.type === 'story';
+  const texts = page.content !== undefined ? (story ? paragraphs(page.content) : null) : undefined;
   return (
     <nav className="outline" aria-label="Bu sayfadaki her şey">
-      <div className="group">{page.type === 'story' ? 'Bölüm' : PAGE_TYPES[page.type] ?? 'Sayfa'}</div>
-      {item(`Başlık: ${page.title}`, [...base, 'title'])}
-      {page.type === 'story' && item('Resim ve resimdeki noktalar', [...base, 'hotspots'], String(page.hotspots?.length ?? 0))}
-      {page.type === 'story' && item('Önce oku (Before you read)', [...base, 'beforeYouRead'], page.beforeYouRead ? undefined : 'yok')}
-      {page.content !== undefined &&
-        (page.type === 'story'
-          ? paragraphs(page.content).map((paragraph, index) => item(`${index + 1}. paragraf: ${plain(paragraph).slice(0, 60)}…`, [...base, 'content', `#${index}`]))
-          : item('Sayfa metni', [...base, 'content']))}
-      {notes.length > 0 && (
+      {section(
+        story ? 'Bölümün başı' : PAGE_TYPES[page.type] ?? 'Sayfa',
+        null,
         <>
-          <div className="group">Kelime notları ve kartlar</div>
-          {notes.map(({ note, index }) => item(note.word, [...base, 'vocabulary', index], String(note.definition).startsWith('__historical_entity__') ? 'kart' : undefined))}
-          {!ctx.readOnly && page.type === 'story' && (
-            <button
-              type="button"
-              onClick={() => {
-                // The English and Arabic notes of a chapter are pairs in the same order: add to both.
-                for (const path of pairedBooks(filePath)) updateDraft(path, value => setIn(value, [...base, 'vocabulary'], [...((getIn(value, [...base, 'vocabulary']) as VocabularyItem[]) ?? []), { word: '', definition: '' }]));
-                open([...base, 'vocabulary', notes.length]);
-              }}
-            >
-              <IconPlus size={15} /> <span className="grow">Kelime notu ekle</span>
-            </button>
-          )}
-        </>
+          {row([...base, 'title'], <><span className="ol-label">Başlık</span> {page.title}</>)}
+          {story && row([...base, 'hotspots'], <><span className="ol-label">Resim</span> {page.hotspots?.length ? `${page.hotspots.length} nokta` : 'nokta yok'}</>)}
+          {story && row([...base, 'beforeYouRead'], <><span className="ol-label">Önce oku</span> {page.beforeYouRead?.question ?? 'yok'}</>, { missing: !page.beforeYouRead })}
+          {texts === null && row([...base, 'content'], 'Sayfa metni')}
+        </>,
       )}
-      {page.vocabularyPairs && (
-        <>
-          <div className="group">Kelime çiftleri</div>
-          {item('Bütün çiftler', [...base, 'vocabularyPairs'], String(page.vocabularyPairs.length))}
-        </>
-      )}
-      {exercises('exercises', page.type === 'story' ? 'Quick' : 'Etkinlikler')}
-      {page.type === 'story' && exercises('languageFocusExercises', 'Focus (Language Focus)')}
-      {page.type === 'story' && (
-        <>
-          <div className="group">Bölüm sonu</div>
-          {item('Grup çalışması', [...base, 'groupTask'], page.groupTask ? undefined : 'yok')}
-          {item('I can maddeleri', [...base, 'iCan'], String(page.iCan?.length ?? 0))}
-        </>
-      )}
+      {texts &&
+        section(
+          'Metin',
+          texts.length,
+          texts.map((paragraph, index) => row([...base, 'content', `#${index}`], <span className="ol-clamp">{plain(paragraph)}</span>, { number: index + 1 })),
+        )}
+      {(notes.length > 0 || story) &&
+        section(
+          'Kelime notları',
+          notes.length,
+          <div className="ol-chips">
+            {notes.map(({ note, index }) => (
+              <button key={index} type="button" className={`ol-chip${String(note.definition).startsWith('__historical_entity__') ? ' entity' : ''}`} onClick={() => open([...base, 'vocabulary', index])}>
+                {note.word || '(boş)'}
+              </button>
+            ))}
+            {!ctx.readOnly && story && (
+              <button
+                type="button"
+                className="ol-chip add"
+                onClick={() => {
+                  // The English and Arabic notes of a chapter are pairs in the same order: add to both.
+                  for (const path of pairedBooks(filePath)) updateDraft(path, value => setIn(value, [...base, 'vocabulary'], [...((getIn(value, [...base, 'vocabulary']) as VocabularyItem[]) ?? []), { word: '', definition: '' }]));
+                  open([...base, 'vocabulary', notes.length]);
+                }}
+              >
+                <IconPlus size={13} /> Ekle
+              </button>
+            )}
+          </div>,
+        )}
+      {page.vocabularyPairs && section('Kelime çiftleri', page.vocabularyPairs.length, row([...base, 'vocabularyPairs'], 'Bütün çiftler'))}
+      {exercises('exercises', story ? 'Quick Challenge' : 'Etkinlikler')}
+      {story && exercises('languageFocusExercises', 'Language Focus')}
+      {story &&
+        section(
+          'Bölüm sonu',
+          null,
+          <>
+            {row([...base, 'groupTask'], <><span className="ol-label">Grup çalışması</span> {page.groupTask?.title || (page.groupTask ? '' : 'yok')}</>, { missing: !page.groupTask })}
+            {row([...base, 'iCan'], <><span className="ol-label">I can</span> {page.iCan?.length ?? 0} madde</>, { missing: !page.iCan?.length })}
+          </>,
+        )}
       {page.type === 'places' && (
-        <button type="button" onClick={() => navigate('/kartlar')}>
-          <IconCard size={15} /> <span className="grow">Places &amp; People kartlarını düzenle</span>
+        <button type="button" className="btn" onClick={() => navigate('/kartlar')}>
+          <IconCard size={15} /> Places &amp; People kartlarını düzenle
         </button>
       )}
     </nav>

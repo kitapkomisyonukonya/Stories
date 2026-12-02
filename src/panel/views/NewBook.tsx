@@ -108,19 +108,17 @@ export const NewBook = () => {
         </div>
       )}
 
-      <div className="grid two">
+      <div className={draft ? 'grid two' : 'single'}>
         <section className="card">
           <ol className="steps-list">
             <li>
               <h3>Kitap</h3>
               <div className="choices" role="group" aria-label="Kitap türü">
                 <button type="button" aria-pressed={mode === 'existing'} onClick={() => setMode('existing')}>
-                  <b>Mevcut kitaba yeni seviye</b>
-                  <span>Kütüphanedeki bir kitaba A2, B1 veya B2 seviyesi eklenir.</span>
+                  <b>Var olan kitaba seviye</b>
                 </button>
                 <button type="button" aria-pressed={mode === 'new'} onClick={() => setMode('new')}>
                   <b>Yeni kitap</b>
-                  <span>Kütüphaneye yeni bir kitap eklenir.</span>
                 </button>
               </div>
               {mode === 'existing' ? (
@@ -191,7 +189,7 @@ export const NewBook = () => {
                     }
                   }}
                 />
-                <span className="small muted">Bölüm başlıkları Word’de “Başlık” stiliyle veya “Chapter 1: …” biçiminde yazılmalıdır. Kalın ya da renkli işaretlenen kelimeler kelime notu adayı sayılır.</span>
+                <span className="small muted">Bölüm başlıkları: “Başlık 1” stili ya da “Chapter 1: …”. Kalın/renkli kelimeler kelime notu adayı olur.</span>
               </label>
             </li>
             <li>
@@ -199,11 +197,10 @@ export const NewBook = () => {
               <div className="choices" role="group" aria-label="Hazırlık">
                 <button type="button" aria-pressed={writer === 'claude'} onClick={() => setWriter('claude')}>
                   <b>Claude hazırlasın</b>
-                  <span>Kelime notları, alıştırmalar ve rehber hazırlanır; sonuç “Onay bekleyenler” sayfasına gelir.</span>
+                  <span>Kelime notları, alıştırmalar, rehberler</span>
                 </button>
                 <button type="button" aria-pressed={writer === 'manual'} onClick={() => setWriter('manual')}>
-                  <b>Yalnızca metni kaydet</b>
-                  <span>Metin saklanır; hazırlık daha sonra istenir.</span>
+                  <b>Sadece metni kaydet</b>
                 </button>
               </div>
               {writer === 'claude' && <WriterChoice model={model} effort={effort} onModel={setModel} onEffort={setEffort} />}
@@ -213,18 +210,20 @@ export const NewBook = () => {
               </label>
             </li>
           </ol>
+          <div className="send-summary small">
+            {mode === 'existing' ? (story?.text.en?.name ?? 'Kitap seçilmedi') : nameEn || 'Ad yazılmadı'} · {level} · {draft ? `${draft.chapters.length} bölüm` : 'dosya yok'}
+          </div>
           <button type="button" className="btn primary" disabled={!ready || busy || !config?.proposals} onClick={() => void send()}>
             <IconSend size={16} /> {busy ? 'Gönderiliyor…' : writer === 'claude' ? 'Hazırlamaya gönder' : 'Metni kaydet'}
           </button>
         </section>
 
+        {draft && (
         <section className="card">
           <h2>
-            <IconSparkDoc size={18} /> Dosya önizlemesi
+            <IconSparkDoc size={18} /> {fileName}
           </h2>
-          {!draft ? (
-            <p className="muted">Dosya seçildiğinde bölümler burada listelenir.</p>
-          ) : (
+          {(
             <>
               <p>
                 <b>{draft.title || 'Başlıksız'}</b> · {draft.chapters.length} bölüm · {wordCount(draft.markdown)} kelime
@@ -250,6 +249,7 @@ export const NewBook = () => {
             </>
           )}
         </section>
+        )}
       </div>
 
       {(open.length > 0 || runs.length > 0) && (
