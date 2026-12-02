@@ -33,7 +33,6 @@ export const Settings = () => {
       <div className="page-head">
         <div>
           <h1>Yayın ve ayarlar</h1>
-          <p>Panelin bağlantıları ve canlı siteye geçiş.</p>
         </div>
       </div>
       <div className="grid two">

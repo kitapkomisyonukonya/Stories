@@ -62,7 +62,6 @@ export const Baskets = () => {
       <div className="page-head">
         <div>
           <h1>{member?.approve ? 'Onay bekleyenler ve sepetim' : 'Sepetim'}</h1>
-          <p>Kaydettiğiniz değişiklikler sepetinizde durur; uygulamaya henüz geçmemiştir. {member?.approve ? 'Yayınladığınızda hepsi birlikte önizleme sitesine geçer (tek derleme).' : 'Yönetici onaylayınca hepsi birlikte uygulamaya geçer.'}</p>
         </div>
         <div className="actions">
           <button type="button" className="btn" onClick={() => void refresh()} disabled={busy}>
@@ -125,7 +124,7 @@ const BasketCard = ({ basket, own, ownerName, open }: { basket: Basket; own?: bo
   if (empty && own) {
     return (
       <div className="card">
-        <p className="muted">Sepetiniz boş. Bir kitabı açıp değiştirin ve “Kaydet”e basın.</p>
+        <p className="muted">Sepetiniz boş.</p>
         {basket.rejected && (
           <div className="notice bad">
             <IconX size={16} />

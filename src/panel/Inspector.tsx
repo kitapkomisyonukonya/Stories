@@ -100,7 +100,6 @@ export const Inspector = ({ storyId, level, language, pageIndex, page, selection
         {tab === 'media' && page && <PageMedia storyId={storyId} level={level} language={language} page={page} pageIndex={pageIndex} />}
         {tab === 'checks' && (
           <div>
-            <p className="small muted">Kırmızılar yayından önce düzeltilmeli; turuncular öneridir, karar sizin.</p>
             {findings.length === 0 ? (
               <Findings findings={[]} empty="Bu sayfada bir sorun bulunmadı." />
             ) : (
@@ -500,7 +499,6 @@ const PageOutline = ({ page, pageIndex, filePath, ctx, onSelect }: { page: PageD
           {item('I can maddeleri', [...base, 'iCan'], String(page.iCan?.length ?? 0))}
         </>
       )}
-      {page.type === 'map' && <p className="small muted">Haritanın yerleri ve çizgileri kodda durur; başlığı ve metni buradan değişir.</p>}
       {page.type === 'places' && (
         <button type="button" onClick={() => navigate('/kartlar')}>
           <IconCard size={15} /> <span className="grow">Places &amp; People kartlarını düzenle</span>
@@ -535,9 +533,6 @@ const GuideTab = ({ storyId, level, language, page, pageIndex, ctx }: { storyId:
           Kendi kendine çalışma
         </button>
       </div>
-      <p className="small muted">
-        {index >= 0 ? `Bu bölümün (${chapter}. bölüm) ${which === 'teacherGuide' ? 'ders planı' : 'çalışma rehberi'}. Her bölümün kendine özgü planı vardır; başka bölümden kopyalamayın.` : 'Bu sayfa bir bölüm değil; rehberin genel bilgileri gösteriliyor.'}
-      </p>
       {value && typeof value === 'object' ? (
         <ObjectFields value={value as Record<string, unknown>} onChange={next => updateDraft(file, current => setIn(current, unit, next))} path={pathText(unit)} ctx={{ ...ctx, readOnly, page: undefined }} />
       ) : (

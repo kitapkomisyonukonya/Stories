@@ -154,10 +154,6 @@ export const Stats = () => {
       <div className="page-head">
         <div>
           <h1>İstatistikler</h1>
-          <p>
-            Uygulamanın kaç cihazda açıldığı, ana ekrana kaç kez eklendiği ve en çok okunan kitaplar. Yalnızca günlük toplam sayılar tutulur: kişi, cihaz kimliği, IP adresi ya da çerez
-            kaydedilmez.
-          </p>
         </div>
         <div className="actions">
           <button type="button" className="btn" onClick={() => load()}>

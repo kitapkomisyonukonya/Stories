@@ -84,7 +84,6 @@ export const Cards = ({ focus }: { focus?: string }) => {
       <div className="page-head">
         <div>
           <h1>Places &amp; People kartları</h1>
-          <p>Hikâyede altı çizili yer ve kişilerin kartları. Bir kart kitabın bütün seviyelerinde ortaktır.</p>
         </div>
         <div className="actions">
           {isDirty(draft) && (

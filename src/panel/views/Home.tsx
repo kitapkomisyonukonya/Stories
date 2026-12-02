@@ -92,7 +92,6 @@ export const Home = () => {
       icon: <IconWarn size={18} />,
       tone: 'bad',
       title: `${unsaved} dosyada kaydedilmemiş değişiklik var`,
-      detail: 'Kaydetmeden sekmeyi kapatırsanız kaybolur.',
       action: { label: 'Kaydet', run: () => void saveAll() },
     });
   if (basket?.rejected)
@@ -119,7 +118,7 @@ export const Home = () => {
       icon: <IconInbox size={18} />,
       tone: 'info',
       title: `Sepetinizde ${mine} değişiklik var`,
-      detail: admin ? 'Yayınlayınca hepsi tek seferde önizleme sitesine geçer.' : basket?.submitted ? 'Onaya gönderildi, yönetici bakacak.' : 'Bakıp onaya gönderin.',
+      detail: !admin && basket?.submitted ? 'Onaya gönderildi.' : undefined,
       action: { label: admin ? 'Yayınla' : 'Sepete git', run: () => navigate('/onay') },
     });
   if (newFeedback.length > 0)
@@ -142,7 +141,6 @@ export const Home = () => {
       icon: <IconSound size={18} />,
       tone: 'warn',
       title: `${audio.stale.length} bölümün metni seslendirildikten sonra değişti`,
-      detail: 'Kayıtta ne var, ekranda ne var: aşağıda yan yana.',
       action: { label: openAudio === 'stale' ? 'Gizle' : 'Göster', run: () => setOpenAudio(value => (value === 'stale' ? null : 'stale')) },
     });
   if (audio.minor.length > 0)
@@ -151,7 +149,7 @@ export const Home = () => {
       icon: <IconSound size={18} />,
       tone: 'info',
       title: `${audio.minor.length} kayıtta bir iki harflik yazım farkı var`,
-      detail: 'Marwa / Marwah gibi. Çoğu kulağa aynı gelir; dinleyip “kayıt doğru” deyin ya da yeniden seslendirin.',
+      detail: 'Marwa / Marwah gibi.',
       action: { label: openAudio === 'minor' ? 'Gizle' : 'Göster', run: () => setOpenAudio(value => (value === 'minor' ? null : 'minor')) },
     });
 
@@ -179,7 +177,6 @@ export const Home = () => {
       <div className="page-head">
         <div>
           <h1>Bugün</h1>
-          <p>{member?.name ? `Merhaba ${member.name.split(' ')[0]}. ` : ''}Sırası gelen işler en üstte; her birinin yanında onu yapan düğme var.</p>
         </div>
         <div className="actions">
           <button type="button" className="btn primary" onClick={() => navigate('/kitaplar')}>
@@ -209,7 +206,6 @@ export const Home = () => {
             <IconCheck size={20} />
             <div>
               <b>Bekleyen iş yok.</b>
-              <p className="small muted">Onay bekleyen sepet, yeni geri bildirim ya da sesi eski kalan bölüm yok.</p>
             </div>
           </div>
         ) : (
@@ -246,7 +242,7 @@ export const Home = () => {
           {!week ? (
             <p className="muted">Yükleniyor…</p>
           ) : !week.any ? (
-            <p className="muted">Henüz sayı yok. Sayaç 27 Kasım 2026&apos;da başladı; ilk ziyaretlerle burada görünür.</p>
+            <p className="muted">Henüz sayı yok.</p>
           ) : (
             <>
               <div className="pulse">
@@ -306,7 +302,6 @@ export const Home = () => {
             <IconEyeOff size={16} />
             <span className="grow">
               <b>{hiddenCount} baskı rafta değil</b>
-              <span className="small muted">Yazılmış ama gizli seviye ve diller. Hangisi açılmaya hazır, Durum tablosunda görünür.</span>
             </span>
             <IconChevron size={14} />
           </a>

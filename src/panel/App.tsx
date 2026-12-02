@@ -118,7 +118,6 @@ const SignIn = ({ error }: { error?: string }) => {
       <div className="dialog" role="main">
         <div className="brand-mark" aria-hidden="true" />
         <h1>Lisandan Kültüre · Yönetim</h1>
-        <p className="muted">Kitapların her yazısı, alıştırması, resmi ve sesi buradan değişir. Kod bilmek gerekmez.</p>
         {error && <div className="notice bad">{error}</div>}
         {config?.demo ? (
           <>

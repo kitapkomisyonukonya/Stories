@@ -20,7 +20,6 @@ export const Books = () => {
       <div className="page-head">
         <div>
           <h1>Kitaplar</h1>
-          <p>Bir kitabı açın: seviyeleri, bölümleri, adı ve görünürlüğü orada. Bir bölüme tıklayınca uygulama açılır ve tıkladığınız her şeyi değiştirebilirsiniz.</p>
         </div>
       </div>
       {Object.entries(COLLECTIONS).map(([collection, title]) => {
@@ -170,10 +169,6 @@ export const BookDetail = ({ storyId, startLevel }: { storyId: string; startLeve
         <div className="row" style={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
           <div>
             <h2>Kimler görür</h2>
-            <p className="small muted">
-              “Rafta” olan herkese görünür. “Gizli” olan sadece önizleme ve hoca bağlantısıyla (<code>?gizli=hoca</code>) açılır. Değişiklik yayınlanınca
-              geçerli olur.
-            </p>
           </div>
           {!readOnly && (
             <div className="row wrap">
@@ -269,15 +264,10 @@ export const BookDetail = ({ storyId, startLevel }: { storyId: string; startLeve
 
         <section className="card">
           <h2>Adı ve açıklaması</h2>
-          <p className="small muted">Kitap rafında ve kapakta görünür; bütün seviyeler için ortaktır.</p>
           <TextField label="Adı (İngilizce)" value={story.text.en?.name ?? ''} onChange={text => setText('en', 'name', text)} path="en.name" ctx={{ language: 'en', level: 'B1', readOnly }} checks={false} />
           <TextField label="Kısa açıklama (İngilizce)" value={story.text.en?.description ?? ''} onChange={text => setText('en', 'description', text)} path="en.description" ctx={{ language: 'en', level: 'B1', readOnly }} long />
           <TextField label="Adı (Arapça)" value={story.text.ar?.name ?? ''} onChange={text => setText('ar', 'name', text)} path="ar.name" ctx={{ language: 'ar', level: 'B1', readOnly }} checks={false} />
           <TextField label="Kısa açıklama (Arapça)" value={story.text.ar?.description ?? ''} onChange={text => setText('ar', 'description', text)} path="ar.description" ctx={{ language: 'ar', level: 'B1', readOnly }} long />
-          <p className="small muted" style={{ marginTop: 12 }}>
-            Yeni seviye ya da yeni kitap “Yeni kitap” sayfasından Word dosyasıyla eklenir. Kapak resmi uygulamanın kodunda durur; değiştirmek için Claude’a
-            yazın.
-          </p>
         </section>
       </div>
     </div>

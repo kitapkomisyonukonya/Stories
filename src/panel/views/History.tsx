@@ -40,7 +40,6 @@ export const History = () => {
       <div className="page-head">
         <div>
           <h1>Geçmiş</h1>
-          <p>Önizleme sitesine geçen her değişiklik. Birini açıp ne değiştiğini görebilir, gerekirse geri alabilirsiniz.</p>
         </div>
       </div>
       {!commits ? (

@@ -49,10 +49,7 @@ export const Notices = ({ admin }: { admin: boolean }) => {
         <h1>Bildirimler</h1>
       </div>
       <section className="card">
-        <p className="muted">
-          Uygulamada bildirimleri açan okurların telefonuna, tabletine veya bilgisayarına kısa bir bildirim gider. Uygulama dili İngilizce olanlara İngilizce metin,
-          Arapça olanlara Arapça metin gider; boş bırakılan dil gönderilmez. iPhone ve iPad'de bildirim yalnızca ana ekrana eklenmiş uygulamaya gelir.
-        </p>
+        <p className="muted">iPhone ve iPad'de bildirim sadece ana ekrana eklenmiş uygulamaya gelir.</p>
         {!admin ? (
           <p className="bad">Bildirimi yalnızca yöneticiler gönderebilir.</p>
         ) : (

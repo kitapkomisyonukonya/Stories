@@ -116,7 +116,6 @@ export const Feedback = () => {
       <div className="page-head">
         <div>
           <h1>Geri bildirimler</h1>
-          <p>Uygulamadaki “Share your feedback” formundan gelenler. Formda ad, okul, e-posta gibi kişisel bilgi sorulmaz.</p>
         </div>
         <div className="actions">
           <button type="button" className="btn" onClick={load}>

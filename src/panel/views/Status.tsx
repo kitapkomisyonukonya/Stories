@@ -184,9 +184,6 @@ export const Status = () => {
       <div className="page-head">
         <div>
           <h1>Durum</h1>
-          <p>
-            Her kitabın her seviyesi tek tabloda: ne yazıldı, resmi ve sesi tamam mı, rafta mı. Bir satıra tıklayınca kitabın sayfası açılır.
-          </p>
         </div>
         <div className="actions">
           <button
@@ -312,10 +309,6 @@ export const Status = () => {
           </table>
         </div>
       </div>
-      <p className="small muted" style={{ marginTop: 10 }}>
-        Rehberler: Teacher&apos;s Guide ve Self-Study Guide, iki dil (4 dosya). Alıştırma: Quick Challenge&apos;ı olan bölüm. Ses ve resim, uygulamanın
-        baktığı klasörlerden sayılır. PDF&apos;ler ayrı depoda durduğu için burada sayılmıyor.
-      </p>
     </div>
   );
 };

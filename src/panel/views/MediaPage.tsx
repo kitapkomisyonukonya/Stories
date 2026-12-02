@@ -122,10 +122,7 @@ export const MediaPage = () => {
       <div className="page-head">
         <div>
           <h1>Resim ve ses</h1>
-          <p>
-            Bir kitabın bütün resimlerini ya da kayıtlarını tek seferde yükleyin. Dosya adındaki sayı bölümü belirler: “3.png”, “chapter
-            3.mp3”, “bolum_03.jpg”.
-          </p>
+          <p className="small muted">Dosya adında bölüm numarası olmalı: 3.png, chapter 3.mp3</p>
         </div>
         <div className="actions">
           <select aria-label="Kitap" value={current?.edition ?? ''} onChange={event => (setChoice(event.target.value), setPlanned([]))}>

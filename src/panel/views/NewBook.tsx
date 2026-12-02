@@ -100,7 +100,6 @@ export const NewBook = () => {
       <div className="page-head">
         <div>
           <h1>Yeni kitap veya seviye ekle</h1>
-          <p>Hikâye metnini Word dosyası olarak yükleyin. Kelime notları, alıştırmalar ve öğretmen rehberi metnin kendi olaylarından hazırlanır. Kitap, incelenip onaylanana kadar okurlara kapalı kalır.</p>
         </div>
       </div>
       {!config?.proposals && (
@@ -168,7 +167,6 @@ export const NewBook = () => {
                   </button>
                 ))}
               </div>
-              <p className="small muted">A1 ve C1 seviyeleri uygulamaya eklendiğinde burada da seçilebilecek.</p>
               {levelExists && <p className="small">Bu kitabın {level} seviyesi zaten var. Gönderilirse mevcut seviye bu metinle yeniden hazırlanır.</p>}
             </li>
             <li>

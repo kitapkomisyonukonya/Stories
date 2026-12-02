@@ -52,7 +52,6 @@ export const Team = () => {
       <div className="page-head">
         <div>
           <h1>Ekip</h1>
-          <p>Panele kimlerin girebileceği ve ne yapabileceği. Herkes kendi Google hesabıyla girer; şifre paylaşılmaz.</p>
         </div>
       </div>
 
