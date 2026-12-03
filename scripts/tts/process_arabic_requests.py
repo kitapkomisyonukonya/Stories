@@ -119,7 +119,11 @@ def validate_request(item: dict[str, Any]) -> tuple[str, str, str]:
 
 
 def elevenlabs_synthesize(
-    api_key: str, narration_text: str, stability: float | None = None, already_spoken: bool = False
+    api_key: str,
+    narration_text: str,
+    stability: float | None = None,
+    already_spoken: bool = False,
+    speed: float | None = None,
 ) -> bytes:
     cleaned = narration_text.strip() if already_spoken else narration_for_audio(narration_text)
     if not cleaned:
@@ -131,9 +135,11 @@ def elevenlabs_synthesize(
         f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}"
         "?output_format=mp3_44100_128"
     )
-    # Speed is always overridden. A request may also set "stability" (higher = steadier, less
-    # emotional delivery); otherwise the voice keeps its stored stability/similarity settings.
-    voice_settings: dict[str, float] = {"speed": SPEED}
+    # Speed is always overridden (SPEED, or the request's own "speed" when a listener asked for a
+    # slower reading). A request may also set "stability" (higher = steadier, less emotional
+    # delivery); otherwise the voice keeps its stored stability/similarity settings.
+    speed = SPEED if speed is None else speed
+    voice_settings: dict[str, float] = {"speed": speed}
     if stability is not None:
         voice_settings["stability"] = stability
     body = json.dumps(
@@ -163,7 +169,7 @@ def elevenlabs_synthesize(
 
     if len(audio) < 1024:
         raise TtsError("ElevenLabs returned an unexpectedly small audio payload.")
-    log(f"Generated {len(cleaned)} narration characters ({MODEL_ID}, speed {SPEED}).")
+    log(f"Generated {len(cleaned)} narration characters ({MODEL_ID}, speed {speed}).")
     return audio
 
 
@@ -236,11 +242,14 @@ def process_item(api_key: str, access_token: str, item: dict[str, Any]) -> str:
     stability = item.get("stability")
     if stability is not None and not (isinstance(stability, (int, float)) and 0 <= stability <= 1):
         raise TtsError(f"{request_id}: stability must be a number between 0 and 1.")
+    speed = item.get("speed")
+    if speed is not None and not (isinstance(speed, (int, float)) and 0.7 <= speed <= 1.2):
+        raise TtsError(f"{request_id}: speed must be a number between 0.7 and 1.2.")
     if item.get("patch") is not None:
         audio = patch_item(api_key, access_token, item, existing_custom, stability)
     else:
         log(f"{request_id}: generating Arabic narration -> {storage_path}")
-        audio = elevenlabs_synthesize(api_key, narration_text, stability)
+        audio = elevenlabs_synthesize(api_key, narration_text, stability, speed=speed)
     uploaded, firebase_url = multipart_upload(
         access_token, storage_path, audio, existing, request_id, voice_id=VOICE_ID
     )
