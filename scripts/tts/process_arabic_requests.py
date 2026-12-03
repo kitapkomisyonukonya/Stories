@@ -119,11 +119,7 @@ def validate_request(item: dict[str, Any]) -> tuple[str, str, str]:
 
 
 def elevenlabs_synthesize(
-    api_key: str,
-    narration_text: str,
-    stability: float | None = None,
-    already_spoken: bool = False,
-    speed: float | None = None,
+    api_key: str, narration_text: str, stability: float | None = None, already_spoken: bool = False
 ) -> bytes:
     cleaned = narration_text.strip() if already_spoken else narration_for_audio(narration_text)
     if not cleaned:
@@ -135,11 +131,9 @@ def elevenlabs_synthesize(
         f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}"
         "?output_format=mp3_44100_128"
     )
-    # Speed is always overridden (SPEED, or the request's own "speed" when a listener asked for a
-    # slower reading). A request may also set "stability" (higher = steadier, less emotional
-    # delivery); otherwise the voice keeps its stored stability/similarity settings.
-    speed = SPEED if speed is None else speed
-    voice_settings: dict[str, float] = {"speed": speed}
+    # Speed is always overridden. A request may also set "stability" (higher = steadier, less
+    # emotional delivery); otherwise the voice keeps its stored stability/similarity settings.
+    voice_settings: dict[str, float] = {"speed": SPEED}
     if stability is not None:
         voice_settings["stability"] = stability
     body = json.dumps(
@@ -169,7 +163,7 @@ def elevenlabs_synthesize(
 
     if len(audio) < 1024:
         raise TtsError("ElevenLabs returned an unexpectedly small audio payload.")
-    log(f"Generated {len(cleaned)} narration characters ({MODEL_ID}, speed {speed}).")
+    log(f"Generated {len(cleaned)} narration characters ({MODEL_ID}, speed {SPEED}).")
     return audio
 
 
@@ -227,6 +221,44 @@ def patch_item(
     return audio
 
 
+def tempo_item(access_token: str, item: dict[str, Any], existing_custom: dict[str, Any]) -> bytes:
+    """Slows (or speeds) the existing recording without voicing anything again, so no ElevenLabs
+    credits are spent and the approved reading stays as it is. Eleven v4 does not follow the
+    "speed" voice setting closely enough for a listener's "a little slower" (Zero Waste B1 AR,
+    2026-12-03: 0.90 came out as long as 0.96), so ffmpeg's atempo stretches the audio instead,
+    keeping the pitch."""
+    import subprocess
+    import tempfile
+
+    from align_audio import download  # lazy: align_audio imports this module
+    from patch_audio import ensure_ffmpeg
+
+    request_id, _, storage_path = validate_request(item)
+    tempo = item["tempo"]
+    base_id = tempo.get("baseRequestId") if isinstance(tempo, dict) else None
+    factor = tempo.get("factor") if isinstance(tempo, dict) else None
+    if not isinstance(base_id, str) or not base_id:
+        raise TtsError(f"{request_id}: tempo needs baseRequestId.")
+    if not (isinstance(factor, (int, float)) and 0.8 <= factor <= 1.2 and factor != 1):
+        raise TtsError(f"{request_id}: tempo factor must be between 0.8 and 1.2 (not 1).")
+    current_id = existing_custom.get("storiesTtsRequestId")
+    if current_id != base_id:
+        raise TtsError(f"{request_id}: recording is {current_id!r}, tempo expects {base_id!r}; not changing it.")
+    ffmpeg = ensure_ffmpeg()
+    with tempfile.TemporaryDirectory() as tmp:
+        source = Path(tmp) / "in.mp3"
+        out = Path(tmp) / "out.mp3"
+        source.write_bytes(download(access_token, storage_path))
+        subprocess.run(
+            [ffmpeg, "-v", "error", "-y", "-i", str(source), "-filter:a", f"atempo={factor}",
+             "-codec:a", "libmp3lame", "-b:a", "128k", str(out)],
+            check=True,
+        )
+        audio = out.read_bytes()
+    log(f"{request_id}: tempo {factor} applied to {base_id} ({len(audio)} bytes), no narration voiced.")
+    return audio
+
+
 def process_item(api_key: str, access_token: str, item: dict[str, Any]) -> str:
     """Returns "processed" or "skipped"; raises TtsError on failure."""
     request_id, narration_text, storage_path = validate_request(item)
@@ -242,14 +274,13 @@ def process_item(api_key: str, access_token: str, item: dict[str, Any]) -> str:
     stability = item.get("stability")
     if stability is not None and not (isinstance(stability, (int, float)) and 0 <= stability <= 1):
         raise TtsError(f"{request_id}: stability must be a number between 0 and 1.")
-    speed = item.get("speed")
-    if speed is not None and not (isinstance(speed, (int, float)) and 0.7 <= speed <= 1.2):
-        raise TtsError(f"{request_id}: speed must be a number between 0.7 and 1.2.")
-    if item.get("patch") is not None:
+    if item.get("tempo") is not None:
+        audio = tempo_item(access_token, item, existing_custom)
+    elif item.get("patch") is not None:
         audio = patch_item(api_key, access_token, item, existing_custom, stability)
     else:
         log(f"{request_id}: generating Arabic narration -> {storage_path}")
-        audio = elevenlabs_synthesize(api_key, narration_text, stability, speed=speed)
+        audio = elevenlabs_synthesize(api_key, narration_text, stability)
     uploaded, firebase_url = multipart_upload(
         access_token, storage_path, audio, existing, request_id, voice_id=VOICE_ID
     )
