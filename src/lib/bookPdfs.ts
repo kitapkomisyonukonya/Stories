@@ -14,16 +14,17 @@ export type BookPdfKind = 'story' | 'story-only' | 'story-activities' | 'teacher
 export const STORY_PDF_KINDS = ['story', 'story-only', 'story-activities'] as const;
 
 const SLUGS: Record<string, string> = { ibnJubayr: 'ibn-jubayr', yunusEmre: 'yunus-emre' };
+/** Shown in English only, except Ibn Jubayr Pre-A1, which has Arabic PDFs too. */
 const ENGLISH_ONLY = new Set(['ibnJubayr']);
 
 /** A1 PDFs are built for these books (2026-11-09); other A1 editions have none yet. */
 const A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', 'ibnJubayr', 'zeroWaste']);
 
-/** Books whose PDFs exist for some levels only (Zero Waste: A1 and A2, 2026-11-25). */
-const PDF_LEVELS: Record<string, readonly string[]> = { zeroWaste: ['A1', 'A2'] };
+/** Books whose PDFs exist for some levels only (Zero Waste: A1 and A2, 2026-11-25; Pre-A1, 2026-12-06). */
+const PDF_LEVELS: Record<string, readonly string[]> = { zeroWaste: ['Pre-A1', 'A1', 'A2'] };
 
-/** Pre-A1 has no PDFs: the old Arabic Pre-A1 editions were removed (2026-11-28) and the English ones are not printed yet. */
-const PRE_A1_PDF_BOOKS = new Set<string>();
+/** Pre-A1 PDFs, English and Arabic (2026-12-06). */
+const PRE_A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', 'ibnJubayr', 'zeroWaste']);
 
 /** Hidden books have no printable PDFs yet. */
 export const hasBookPdfs = (storyId: string, level: string) => !isHiddenStory(storyId)
@@ -33,7 +34,7 @@ export const hasBookPdfs = (storyId: string, level: string) => !isHiddenStory(st
 
 export const bookPdfUrl = (storyId: string, level: string, language: string, kind: BookPdfKind) => {
   // An edition that is English only (stories.json englishOnly / englishOnlyLevels) has English PDFs only.
-  const lang = (language === 'ar' && !ENGLISH_ONLY.has(storyId) && !isEnglishOnlyEdition(storyId, level as Level)) ? 'ar' : 'en';
+  const lang = (language === 'ar' && (!ENGLISH_ONLY.has(storyId) || level === 'Pre-A1') && !isEnglishOnlyEdition(storyId, level as Level)) ? 'ar' : 'en';
   return appFileUrl(`/pdfs/books/${SLUGS[storyId] ?? storyId}-${level.toLowerCase()}-${lang}-${kind}.pdf`);
 };
 
