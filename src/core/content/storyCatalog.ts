@@ -14,6 +14,8 @@ interface StoryFile {
   hidden?: boolean;
   /** The book has Arabic editions that are not shown yet: readers see it as English only; a preview link (?gizli=…) opens the Arabic. */
   arabicHidden?: boolean;
+  /** Levels of an arabicHidden book whose Arabic is shown anyway (e.g. Ibn Jubayr Pre-A1). */
+  arabicShownLevels?: string[];
 }
 
 import adamCover from '../../assets/images/adam_cover.webp';
@@ -180,16 +182,17 @@ const editionLevels = (story: StoryFile): string[] => {
   return LEVEL_ORDER.filter(level => levels.has(level));
 };
 
-// A book whose Arabic is not shown yet stays English only, except for its Arabic-only (Pre-A1)
-// editions: the Arabic side then offers just those, and its other levels open in English.
+// A book whose Arabic is not shown yet stays English only, except for its Arabic-only editions and
+// its arabicShownLevels: the Arabic side then offers just those, and its other levels open in English.
 const arabicSide = (story: StoryFile): { englishOnly?: boolean; englishOnlyLevels?: Level[] } => {
   const levels = story.availableLevels as Level[];
   const ownEnglishOnlyLevels = story.englishOnlyLevels as Level[] | undefined;
   if (story.englishOnly || !story.arabicHidden || previewShelf) {
     return { englishOnly: story.englishOnly, englishOnlyLevels: ownEnglishOnlyLevels };
   }
-  if (!levels.some(isArabicOnlyLevel)) return { englishOnly: true, englishOnlyLevels: ownEnglishOnlyLevels };
-  return { englishOnly: false, englishOnlyLevels: levels.filter(level => !isArabicOnlyLevel(level)) };
+  const arabicShown = (level: Level) => isArabicOnlyLevel(level) || Boolean(story.arabicShownLevels?.includes(level));
+  if (!levels.some(arabicShown)) return { englishOnly: true, englishOnlyLevels: ownEnglishOnlyLevels };
+  return { englishOnly: false, englishOnlyLevels: levels.filter(level => !arabicShown(level)) };
 };
 
 /**

@@ -50,6 +50,7 @@ export interface StoryEntry {
   hidden?: boolean;
   englishOnly?: boolean;
   arabicHidden?: boolean;
+  arabicShownLevels?: string[];
   /** Levels shown in English only (their Arabic is not on the shelf). */
   englishOnlyLevels?: string[];
 }

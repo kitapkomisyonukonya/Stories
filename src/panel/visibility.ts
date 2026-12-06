@@ -28,7 +28,7 @@ export const shelfOf = (story: StoryEntry, level: string, language: 'en' | 'ar',
   if (!story.availableLevels.includes(level)) return { state: 'hidden', why: 'seviye rafta değil' };
   if (language === 'ar') {
     if (story.englishOnly) return { state: 'hidden', why: 'kitap sadece İngilizce' };
-    if (story.arabicHidden) return { state: 'hidden', why: 'kitabın Arapçası gizli' };
+    if (story.arabicHidden && !story.arabicShownLevels?.includes(level)) return { state: 'hidden', why: 'kitabın Arapçası gizli' };
     if (story.englishOnlyLevels?.includes(level)) return { state: 'hidden', why: 'bu seviyenin Arapçası gizli' };
   }
   return { state: 'shelf' };
