@@ -1,0 +1,3258 @@
+{
+ "schema": 1,
+ "storyId": "ibnSina",
+ "level": "A1",
+ "language": "en",
+ "collection": "turkish",
+ "book": {
+  "id": "ibnSina-a1",
+  "title": "Ibn Sina: The Star of the East (A1)",
+  "level": "A1",
+  "baseFontSize": 12,
+  "pages": [
+   {
+    "id": 1,
+    "type": "story",
+    "title": "A Great Scientist",
+    "content": "Ibn Sina was a great scientist. He lived more than 1,000 years ago. He was a great doctor and thinker. He also wrote many books. He knew a lot about medicine, math, science and Islam.\n\nIn Europe, people called him Avicenna. Doctors, teachers, and students read his books for hundreds of years. So his name is famous in the East and in the West. Some people call him “the star of the East”.",
+    "vocabulary": [
+     {
+      "word": "scientist",
+      "definition": "A person who studies and learns new things."
+     },
+     {
+      "word": "thinker",
+      "definition": "A person who thinks about big questions."
+     },
+     {
+      "word": "medicine",
+      "definition": "The study of illness and how to help sick people."
+     },
+     {
+      "word": "science",
+      "definition": "The study of the world and nature."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h1-1",
+      "x": 35,
+      "y": 46,
+      "title": "A Great Doctor",
+      "description": "He was a great doctor and thinker. He also wrote many books."
+     },
+     {
+      "id": "h1-2",
+      "x": 68,
+      "y": 50,
+      "title": "Avicenna",
+      "description": "In Europe, people called him Avicenna."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-1",
+      "type": "drag-drop",
+      "title": "A Great Scientist",
+      "instructions": "Read. Is it true or false?",
+      "question": "What happened in Chapter 1?",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "He wrote many books.",
+         "In Europe, people called him Avicenna."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "He lived 100 years ago."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "He wrote many books.",
+        "In Europe, people called him Avicenna."
+       ],
+       "False": [
+        "He lived 100 years ago."
+       ]
+      },
+      "explanation": "Chapter 1 says: “He lived more than 1,000 years ago.” “He also wrote many books.” “In Europe, people called him Avicenna.”",
+      "feedback": {
+       "correct": "Yes! He lived more than 1,000 years ago.",
+       "incorrect": "Read the first paragraph of Chapter 1 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-1-knew",
+      "type": "matching",
+      "title": "Look: He Knew a Lot About …",
+      "instructions": "Match the person with the sentence.",
+      "question": "Who is it?",
+      "matchingHeadings": {
+       "left": "Person",
+       "right": "Sentence"
+      },
+      "matchingPairs": [
+       {
+        "left": "a scientist",
+        "right": "studies and learns new things"
+       },
+       {
+        "left": "a thinker",
+        "right": "thinks about big questions"
+       }
+      ],
+      "correctAnswer": {
+       "a scientist": "studies and learns new things",
+       "a thinker": "thinks about big questions"
+      },
+      "explanation": "“Scientist = a person who studies and learns new things.” “Thinker = a person who thinks about big questions.”",
+      "feedback": {
+       "correct": "Good. You know the words.",
+       "incorrect": "Read the Word Notes in Chapter 1."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-1-practise",
+      "type": "choose-form",
+      "title": "Practise: Was, Lived, Knew",
+      "instructions": "Choose the right word.",
+      "question": "Which word tells the past?",
+      "formChoices": [
+       {
+        "sentence": "Ibn Sina [choice] a great scientist.",
+        "options": [
+         "was",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He [choice] more than 1,000 years ago.",
+        "options": [
+         "lived",
+         "lives"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He [choice] a lot about medicine.",
+        "options": [
+         "knew",
+         "knows"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "Is → was. Live → lived. Know → knew.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "The story is in the past."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-1-say-it",
+      "type": "reflection",
+      "title": "Say It: I Know a Lot About …",
+      "instructions": "Tell your partner what you know.",
+      "question": "What do you know a lot about?",
+      "correctAnswer": null,
+      "explanation": "Use know a lot about.",
+      "feedback": {
+       "correct": "Say two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“I know a lot about …”",
+        "mode": "Pair",
+        "example": "I know a lot about animals."
+       },
+       {
+        "question": "“My … knows a lot about …”",
+        "mode": "Pair",
+        "example": "My father knows a lot about cars."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: What was Ibn Sina?",
+     "options": [
+      "a scientist and doctor",
+      "a king",
+      "a sailor"
+     ],
+     "answer": 0,
+     "quote": "Ibn Sina was a great scientist."
+    },
+    "iCan": [
+     "I can tell about Ibn Sina.",
+     "I can use was, lived and knew.",
+     "I can say what I know a lot about."
+    ]
+   },
+   {
+    "id": 2,
+    "type": "story",
+    "title": "A Boy from Bukhara",
+    "content": "Ibn Sina was born in 980 in a small village near Bukhara. Later, he had a little brother. When the boys were young, their family moved to the city center of Bukhara. Today, Bukhara is a famous city in Uzbekistan.\n\nAt that time, Bukhara was a great center of learning. His father found good teachers for his son. Everybody was surprised because he learned the whole Qur’an at the age of ten.",
+    "vocabulary": [
+     {
+      "word": "village",
+      "definition": "A very small town."
+     },
+     {
+      "word": "learning",
+      "definition": "Getting new knowledge."
+     },
+     {
+      "word": "surprised",
+      "definition": "You feel “Oh!” about something new."
+     },
+     {
+      "word": "whole",
+      "definition": "All of something."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h2-1",
+      "x": 35,
+      "y": 46,
+      "title": "Bukhara",
+      "description": "Today, Bukhara is a famous city in Uzbekistan."
+     },
+     {
+      "id": "h2-2",
+      "x": 68,
+      "y": 50,
+      "title": "The Qur’an",
+      "description": "Everybody was surprised because he learned the whole Qur’an at the age of ten."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-2",
+      "type": "sequencing",
+      "title": "A Boy from Bukhara",
+      "instructions": "Put the sentences in order.",
+      "question": "What happened first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "Ibn Sina was born in a small village."
+       },
+       {
+        "id": "2",
+        "text": "Ibn Sina had a little brother."
+       },
+       {
+        "id": "3",
+        "text": "The family moved to Bukhara."
+       },
+       {
+        "id": "4",
+        "text": "Ibn Sina learned the whole Qur’an at the age of ten."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "explanation": "Chapter 2: the village → a little brother → Bukhara → the Qur’an at ten.",
+      "feedback": {
+       "correct": "Great! You put his life in order.",
+       "incorrect": "Read Chapter 2 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-2-age",
+      "type": "multiple-choice",
+      "title": "Look: At the Age of Ten",
+      "instructions": "Choose the right answer.",
+      "question": "“He learned the whole Qur’an at the age of ten.” How old was he?",
+      "options": [
+       "ten years old",
+       "two years old",
+       "twenty years old"
+      ],
+      "correctAnswer": 0,
+      "explanation": "At the age of ten = when he was ten years old.",
+      "feedback": {
+       "correct": "Yes. He was ten.",
+       "incorrect": "Read the last sentence of Chapter 2."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-2-practise",
+      "type": "choose-form",
+      "title": "Practise: Was Born, Moved, Found",
+      "instructions": "Choose the right form.",
+      "question": "Which form tells the past?",
+      "formChoices": [
+       {
+        "sentence": "Ibn Sina [choice] born in 980.",
+        "options": [
+         "was",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "Their family [choice] to Bukhara.",
+        "options": [
+         "moved",
+         "moves"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "His father [choice] good teachers for his son.",
+        "options": [
+         "found",
+         "finds"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "Was born. Move → moved. Find → found.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read Chapter 2 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-2-write-it",
+      "type": "reflection",
+      "title": "Write It: About Me",
+      "instructions": "Write about yourself.",
+      "question": "Where were you born?",
+      "correctAnswer": null,
+      "explanation": "Use was born in and at the age of.",
+      "feedback": {
+       "correct": "Write two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“I was born in …”",
+        "mode": "Individual",
+        "example": "I was born in Konya."
+       },
+       {
+        "question": "“At the age of …, I …”",
+        "mode": "Individual",
+        "example": "At the age of six, I started school."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: Where was Ibn Sina born?",
+     "options": [
+      "in a village near Bukhara",
+      "in Cairo",
+      "in Istanbul"
+     ],
+     "answer": 0,
+     "quote": "Ibn Sina was born in 980 in a small village near Bukhara."
+    },
+    "iCan": [
+     "I can tell about young Ibn Sina.",
+     "I can understand at the age of.",
+     "I can write where I was born."
+    ]
+   },
+   {
+    "id": 3,
+    "type": "story",
+    "title": "A Clever Student",
+    "content": "His father also sent him to a local teacher at the market. This man sold vegetables, but he was brilliant at math. He taught Ibn Sina how to calculate quickly and easily.\n\nLater, a famous teacher named al-Natili came to Bukhara. Ibn Sina’s father invited him to stay at their home and teach his son. Ibn Sina studied logic and philosophy with him. He understood difficult ideas very quickly, and he soon knew more than his teacher. Al-Natili was amazed and told Ibn Sina’s father, “Your son should only study. Do not give him any other work.”",
+    "vocabulary": [
+     {
+      "word": "brilliant",
+      "definition": "Very, very clever."
+     },
+     {
+      "word": "calculate",
+      "definition": "Find a number with math."
+     },
+     {
+      "word": "invite",
+      "definition": "Ask a person to come."
+     },
+     {
+      "word": "logic",
+      "definition": "The study of clear and correct thinking."
+     },
+     {
+      "word": "philosophy",
+      "definition": "The study of big questions about life and the world."
+     },
+     {
+      "word": "amazed",
+      "definition": "Very, very surprised."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h3-1",
+      "x": 35,
+      "y": 46,
+      "title": "At the Market",
+      "description": "This man sold vegetables, but he was brilliant at math."
+     },
+     {
+      "id": "h3-2",
+      "x": 68,
+      "y": 50,
+      "title": "Al-Natili",
+      "description": "Later, a famous teacher named al-Natili came to Bukhara."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-3",
+      "type": "multiple-choice",
+      "title": "A Clever Student",
+      "instructions": "Choose the best answer.",
+      "question": "What did al-Natili tell Ibn Sina’s father?",
+      "options": [
+       "“Your son should only study.”",
+       "“Your son should sell vegetables.”",
+       "“Your son should go home.”"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 3: “Your son should only study. Do not give him any other work.”",
+      "feedback": {
+       "correct": "Yes! He should only study.",
+       "incorrect": "Read the end of Chapter 3."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-3-but",
+      "type": "multiple-choice",
+      "title": "Look: He Sold Vegetables, But …",
+      "instructions": "Choose the right answer.",
+      "question": "“This man sold vegetables, but he was brilliant at math.” What is surprising?",
+      "options": [
+       "A vegetable seller was very good at math.",
+       "The man did not sell vegetables.",
+       "The man did not like math."
+      ],
+      "correctAnswer": 0,
+      "explanation": "But shows a different or surprising idea.",
+      "feedback": {
+       "correct": "Yes. It is surprising.",
+       "incorrect": "Read the first paragraph of Chapter 3."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-3-practise",
+      "type": "choose-form",
+      "title": "Practise: Should, Do Not",
+      "instructions": "Choose the right word.",
+      "question": "Which word goes in the gap?",
+      "formChoices": [
+       {
+        "sentence": "Your son [choice] only study.",
+        "options": [
+         "should",
+         "shoulds"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "[choice] give him any other work.",
+        "options": [
+         "Do not",
+         "Not"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He [choice] more than his teacher.",
+        "options": [
+         "knew",
+         "know"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "Should + verb. Do not + verb = do not do it. Know → knew.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read the end of Chapter 3."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-3-say-it",
+      "type": "reflection",
+      "title": "Say It: Good at …",
+      "instructions": "Tell your partner what people are good at.",
+      "question": "Who is brilliant at something?",
+      "correctAnswer": null,
+      "explanation": "Use brilliant at and good at.",
+      "feedback": {
+       "correct": "Say two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“My … is brilliant at …”",
+        "mode": "Pair",
+        "example": "My sister is brilliant at drawing."
+       },
+       {
+        "question": "“I am good at …”",
+        "mode": "Pair",
+        "example": "I am good at math."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: Who taught Ibn Sina math?",
+     "options": [
+      "a man who sold vegetables",
+      "a king",
+      "his brother"
+     ],
+     "answer": 0,
+     "quote": "This man sold vegetables, but he was brilliant at math."
+    },
+    "iCan": [
+     "I can tell about Ibn Sina’s teachers.",
+     "I can use should and do not.",
+     "I can say what people are good at."
+    ]
+   },
+   {
+    "id": 4,
+    "type": "story",
+    "title": "A Young Doctor",
+    "content": "After al-Natili left, Ibn Sina continued to study alone. He loved science and read many books about different subjects. Soon, he became interested in medicine. It was not difficult for him, and he learned it very fast.\n\nAt the age of sixteen, Ibn Sina was already a very good doctor. Famous doctors came to learn from him. He helped many sick people and found new ways to make them well again.",
+    "vocabulary": [
+     {
+      "word": "alone",
+      "definition": "With no other people."
+     },
+     {
+      "word": "subject",
+      "definition": "A thing you study, like math or history."
+     },
+     {
+      "word": "sick",
+      "definition": "Not well; with an illness."
+     },
+     {
+      "word": "well",
+      "definition": "Not sick."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h4-1",
+      "x": 35,
+      "y": 46,
+      "title": "Alone",
+      "description": "After al-Natili left, Ibn Sina continued to study alone."
+     },
+     {
+      "id": "h4-2",
+      "x": 68,
+      "y": 50,
+      "title": "A Young Doctor",
+      "description": "Famous doctors came to learn from him."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-4",
+      "type": "drag-drop",
+      "title": "A Young Doctor",
+      "instructions": "Read. Is it true or false?",
+      "question": "What happened in Chapter 4?",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "Medicine was not difficult for him.",
+         "Famous doctors came to learn from him."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "He stopped reading books."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "Medicine was not difficult for him.",
+        "Famous doctors came to learn from him."
+       ],
+       "False": [
+        "He stopped reading books."
+       ]
+      },
+      "explanation": "Chapter 4 says: “It was not difficult for him.” “Famous doctors came to learn from him.” He read many books.",
+      "feedback": {
+       "correct": "Yes! He read many books.",
+       "incorrect": "Read Chapter 4 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-4-sick",
+      "type": "drag-drop",
+      "title": "Look: Sick and Well",
+      "instructions": "Put each phrase in the right group.",
+      "question": "Sick or well?",
+      "dragDropGroups": [
+       {
+        "group": "Sick",
+        "items": [
+         "with an illness",
+         "needs a doctor"
+        ]
+       },
+       {
+        "group": "Well",
+        "items": [
+         "not sick",
+         "healthy again"
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "Sick": [
+        "with an illness",
+        "needs a doctor"
+       ],
+       "Well": [
+        "not sick",
+        "healthy again"
+       ]
+      },
+      "explanation": "Sick = with an illness. Well = not sick.",
+      "feedback": {
+       "correct": "Good.",
+       "incorrect": "Read the Word Notes in Chapter 4."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-4-practise",
+      "type": "word-bank",
+      "title": "Practise: Helped, Found, Came",
+      "instructions": "Fill the gaps with the words.",
+      "question": "What did Ibn Sina do?",
+      "fillBlanksText": "Famous doctors [blank] to learn from him. He [blank] many sick people and [blank] new ways to make them well again.",
+      "wordBank": [
+       "came",
+       "helped",
+       "found",
+       "comes",
+       "finded"
+      ],
+      "correctAnswer": [
+       "came",
+       "helped",
+       "found"
+      ],
+      "explanation": "Come → came. Help → helped. Find → found.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read the second paragraph of Chapter 4."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-4-write-it",
+      "type": "reflection",
+      "title": "Write It: Helping People",
+      "instructions": "Write about helping people.",
+      "question": "How do you help people?",
+      "correctAnswer": null,
+      "explanation": "Use help and sick.",
+      "feedback": {
+       "correct": "Write two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“I help my …”",
+        "mode": "Individual",
+        "example": "I help my grandmother."
+       },
+       {
+        "question": "“When my friend is sick, I …”",
+        "mode": "Individual",
+        "example": "When my friend is sick, I call her."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: How old was Ibn Sina when he was a very good doctor?",
+     "options": [
+      "sixteen",
+      "six",
+      "sixty"
+     ],
+     "answer": 0,
+     "quote": "At the age of sixteen, Ibn Sina was already a very good doctor."
+    },
+    "iCan": [
+     "I can tell about the young doctor.",
+     "I can use sick and well.",
+     "I can write how I help people."
+    ]
+   },
+   {
+    "id": 5,
+    "type": "story",
+    "title": "Day and Night",
+    "content": "For a year and a half, Ibn Sina studied day and night. He rarely slept for a whole night. At night, he read books and took notes by the light of a lamp.\n\nSometimes, a problem was very difficult for him. At those times, he went to the mosque and prayed to Allah for help. After that, he returned home and studied again. He even saw these problems in his dreams, and many answers came to him in his sleep.",
+    "vocabulary": [
+     {
+      "word": "rarely",
+      "definition": "Not often."
+     },
+     {
+      "word": "lamp",
+      "definition": "A light; in old times, it used oil."
+     },
+     {
+      "word": "mosque",
+      "definition": "A building where Muslims pray."
+     },
+     {
+      "word": "pray",
+      "definition": "Talk to Allah."
+     },
+     {
+      "word": "dream",
+      "definition": "Pictures in your head when you sleep."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h5-1",
+      "x": 35,
+      "y": 46,
+      "title": "A Lamp",
+      "description": "At night, he read books and took notes by the light of a lamp."
+     },
+     {
+      "id": "h5-2",
+      "x": 68,
+      "y": 50,
+      "title": "Dreams",
+      "description": "He even saw these problems in his dreams, and many answers came to him in his sleep."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-5",
+      "type": "sequencing",
+      "title": "Day and Night",
+      "instructions": "Put the sentences in order.",
+      "question": "What did he do?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "A problem was very difficult for him."
+       },
+       {
+        "id": "2",
+        "text": "Ibn Sina went to the mosque and prayed to Allah."
+       },
+       {
+        "id": "3",
+        "text": "Ibn Sina returned home and studied again."
+       },
+       {
+        "id": "4",
+        "text": "Many answers came to him in his sleep."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "explanation": "Chapter 5: a difficult problem → the mosque → home → answers in his sleep.",
+      "feedback": {
+       "correct": "Great! You put the story in order.",
+       "incorrect": "Read the second paragraph of Chapter 5."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-5-rarely",
+      "type": "multiple-choice",
+      "title": "Look: Rarely",
+      "instructions": "Choose the right answer.",
+      "question": "“He rarely slept for a whole night.” What does this mean?",
+      "options": [
+       "He did not often sleep for a whole night.",
+       "He always slept for a whole night.",
+       "He slept all day."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rarely = not often.",
+      "feedback": {
+       "correct": "Yes. Not often.",
+       "incorrect": "Read the first paragraph of Chapter 5."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-5-practise",
+      "type": "choose-form",
+      "title": "Practise: Went, Prayed, Saw",
+      "instructions": "Choose the right form.",
+      "question": "Which form tells the past?",
+      "formChoices": [
+       {
+        "sentence": "He [choice] to the mosque.",
+        "options": [
+         "went",
+         "goes"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He [choice] to Allah for help.",
+        "options": [
+         "prayed",
+         "prays"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He even [choice] these problems in his dreams.",
+        "options": [
+         "saw",
+         "sees"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "Go → went. Pray → prayed. See → saw.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read Chapter 5 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-5-say-it",
+      "type": "reflection",
+      "title": "Say It: When It Is Difficult",
+      "instructions": "Tell your partner what you do.",
+      "question": "What do you do when homework is difficult?",
+      "correctAnswer": null,
+      "explanation": "Use when and at night.",
+      "feedback": {
+       "correct": "Say two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“When it is difficult, I …”",
+        "mode": "Pair",
+        "example": "When it is difficult, I ask my teacher."
+       },
+       {
+        "question": "“At night, I …”",
+        "mode": "Pair",
+        "example": "At night, I read a book."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: Where did Ibn Sina go when a problem was difficult?",
+     "options": [
+      "to the mosque",
+      "to the market",
+      "to the sea"
+     ],
+     "answer": 0,
+     "quote": "At those times, he went to the mosque and prayed to Allah for help."
+    },
+    "iCan": [
+     "I can tell how Ibn Sina studied.",
+     "I can understand rarely.",
+     "I can say what I do when work is difficult."
+    ]
+   },
+   {
+    "id": 6,
+    "type": "story",
+    "title": "A Book for Three Dirhams",
+    "content": "One day, Ibn Sina started to read a very difficult book by Aristotle. Aristotle was a famous thinker from ancient Greece. He read the book forty times! He knew every word, but he still did not understand the ideas. He felt very sad.\n\nLater, he visited the book market. There, a bookseller sold him a small book for only three dirhams. Farabi, a great Muslim thinker, wrote this book. Ibn Sina took it home and read it. Suddenly, everything became clear, and he understood Aristotle’s book! He was very happy. The next day, he gave money to poor people to thank Allah.",
+    "vocabulary": [
+     {
+      "word": "ancient",
+      "definition": "Very, very old."
+     },
+     {
+      "word": "felt",
+      "definition": "Had a feeling."
+     },
+     {
+      "word": "bookseller",
+      "definition": "A person who sells books."
+     },
+     {
+      "word": "dirham",
+      "definition": "An old silver coin."
+     },
+     {
+      "word": "clear",
+      "definition": "Easy to understand."
+     },
+     {
+      "word": "poor",
+      "definition": "With very little money."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h6-1",
+      "x": 35,
+      "y": 46,
+      "title": "Aristotle",
+      "description": "Aristotle was a famous thinker from ancient Greece."
+     },
+     {
+      "id": "h6-2",
+      "x": 68,
+      "y": 50,
+      "title": "Three Dirhams",
+      "description": "A bookseller sold him a small book for only three dirhams."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-6",
+      "type": "matching",
+      "title": "A Book for Three Dirhams",
+      "instructions": "Match the person with the sentence.",
+      "question": "Who is it?",
+      "matchingHeadings": {
+       "left": "Person",
+       "right": "Sentence"
+      },
+      "matchingPairs": [
+       {
+        "left": "Aristotle",
+        "right": "a famous thinker from ancient Greece"
+       },
+       {
+        "left": "Farabi",
+        "right": "a great Muslim thinker"
+       },
+       {
+        "left": "the bookseller",
+        "right": "sold him a small book"
+       }
+      ],
+      "correctAnswer": {
+       "Aristotle": "a famous thinker from ancient Greece",
+       "Farabi": "a great Muslim thinker",
+       "the bookseller": "sold him a small book"
+      },
+      "explanation": "Chapter 6: Aristotle, Farabi and the bookseller.",
+      "feedback": {
+       "correct": "Yes! You matched all three.",
+       "incorrect": "Read Chapter 6 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-6-feelings",
+      "type": "drag-drop",
+      "title": "Look: Sad and Happy",
+      "instructions": "Put each sentence in the right group.",
+      "question": "Sad or happy?",
+      "dragDropGroups": [
+       {
+        "group": "He felt sad.",
+        "items": [
+         "He did not understand the ideas."
+        ]
+       },
+       {
+        "group": "He was happy.",
+        "items": [
+         "Everything became clear.",
+         "He understood Aristotle’s book."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "He felt sad.": [
+        "He did not understand the ideas."
+       ],
+       "He was happy.": [
+        "Everything became clear.",
+        "He understood Aristotle’s book."
+       ]
+      },
+      "explanation": "He did not understand → sad. Everything became clear → happy.",
+      "feedback": {
+       "correct": "Good.",
+       "incorrect": "Read Chapter 6 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-6-practise",
+      "type": "choose-form",
+      "title": "Practise: But, So",
+      "instructions": "Choose the right word.",
+      "question": "Which word goes in the gap?",
+      "formChoices": [
+       {
+        "sentence": "He knew every word, [choice] he did not understand the ideas.",
+        "options": [
+         "but",
+         "so"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He was very happy, [choice] he gave money to poor people.",
+        "options": [
+         "so",
+         "but"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "But shows a different idea. So tells what happened next.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read Chapter 6 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-6-write-it",
+      "type": "reflection",
+      "title": "Write It: Thank You",
+      "instructions": "Write how you say thank you.",
+      "question": "How do you say thank you?",
+      "correctAnswer": null,
+      "explanation": "Use when I am happy and give.",
+      "feedback": {
+       "correct": "Write two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“When I am happy, I …”",
+        "mode": "Individual",
+        "example": "When I am happy, I thank Allah."
+       },
+       {
+        "question": "“I give … to …”",
+        "mode": "Individual",
+        "example": "I give my old toys to children."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: How many times did Ibn Sina read Aristotle’s book?",
+     "options": [
+      "forty times",
+      "two times",
+      "one time"
+     ],
+     "answer": 0,
+     "quote": "He read the book forty times!"
+    },
+    "iCan": [
+     "I can tell the story of the small book.",
+     "I can use but and so.",
+     "I can write how I say thank you."
+    ],
+    "groupTask": {
+     "type": "project",
+     "title": "Act the Book Market",
+     "time": "10 min",
+     "groupSize": "3–4",
+     "steps": [
+      "The group chooses roles: Ibn Sina, the bookseller and two shoppers.",
+      "Ibn Sina is sad. He does not understand Aristotle’s book.",
+      "The bookseller says: “This book is only three dirhams.”",
+      "Ibn Sina reads it and is happy. The group acts for the class."
+     ],
+     "share": "The group acts the story. Story: “Suddenly, everything became clear.”",
+     "solo": "Write what the bookseller and Ibn Sina say."
+    }
+   },
+   {
+    "id": 7,
+    "type": "story",
+    "title": "The Ruler’s Library",
+    "content": "At that time, Emir Nuh was the ruler of Bukhara. When he became very sick, the palace doctors could not help him. So, they called young Ibn Sina because they knew he was a very good doctor.\n\nIbn Sina went to the palace and worked with the other doctors. Together, they helped the ruler get well again. Ibn Sina did not want gold or money. He only asked to read the books in the library. The ruler agreed.\n\nThis library was very big and had many rooms. Each room had books about a different subject. Inside, Ibn Sina found very old books. Most people did not even know their names. He spent months there and read every useful book.",
+    "vocabulary": [
+     {
+      "word": "palace",
+      "definition": "The big house of a ruler."
+     },
+     {
+      "word": "call",
+      "definition": "Ask a person to come."
+     },
+     {
+      "word": "get well",
+      "definition": "Become healthy again."
+     },
+     {
+      "word": "library",
+      "definition": "A place with many books."
+     },
+     {
+      "word": "agree",
+      "definition": "Say “yes”."
+     },
+     {
+      "word": "inside",
+      "definition": "In a place, not outside."
+     },
+     {
+      "word": "spend",
+      "definition": "Use your time."
+     },
+     {
+      "word": "useful",
+      "definition": "Good for helping you."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h7-1",
+      "x": 35,
+      "y": 46,
+      "title": "The Palace",
+      "description": "When Emir Nuh became very sick, the palace doctors could not help him."
+     },
+     {
+      "id": "h7-2",
+      "x": 68,
+      "y": 50,
+      "title": "The Library",
+      "description": "Each room had books about a different subject."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-7",
+      "type": "multiple-choice",
+      "title": "The Ruler’s Library",
+      "instructions": "Choose the best answer.",
+      "question": "What did Ibn Sina find in the library?",
+      "options": [
+       "very old books",
+       "gold and money",
+       "a big lamp"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 7: “Inside, Ibn Sina found very old books. Most people did not even know their names.”",
+      "feedback": {
+       "correct": "Yes! Very old books.",
+       "incorrect": "Read the second paragraph of Chapter 7."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-7-only",
+      "type": "multiple-choice",
+      "title": "Look: He Only Asked …",
+      "instructions": "Choose the right answer.",
+      "question": "“Ibn Sina did not want gold or money. He only asked to read the books in the library.” What did he want?",
+      "options": [
+       "only the books",
+       "gold and books",
+       "money"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Only = just this one thing.",
+      "feedback": {
+       "correct": "Yes. Only the books.",
+       "incorrect": "Read the first paragraph of Chapter 7."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-7-practise",
+      "type": "choose-form",
+      "title": "Practise: Could Not, Did Not",
+      "instructions": "Choose the right word.",
+      "question": "Which word goes in the gap?",
+      "formChoices": [
+       {
+        "sentence": "The palace doctors [choice] help him.",
+        "options": [
+         "could not",
+         "can not"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "Ibn Sina [choice] want gold or money.",
+        "options": [
+         "did not",
+         "does not"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "Most people [choice] even know their names.",
+        "options": [
+         "did not",
+         "not"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "In the past: could not, did not + verb.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read Chapter 7 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-7-say-it",
+      "type": "reflection",
+      "title": "Say It: My Library",
+      "instructions": "Tell your partner about a library.",
+      "question": "What is in your library?",
+      "correctAnswer": null,
+      "explanation": "Use there are and only.",
+      "feedback": {
+       "correct": "Say two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“In my library, there are books about …”",
+        "mode": "Pair",
+        "example": "In my library, there are books about animals."
+       },
+       {
+        "question": "“I only want …”",
+        "mode": "Pair",
+        "example": "I only want a good book."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: What did Ibn Sina ask the ruler for?",
+     "options": [
+      "to read the books in the library",
+      "gold",
+      "a big house"
+     ],
+     "answer": 0,
+     "quote": "He only asked to read the books in the library."
+    },
+    "iCan": [
+     "I can tell about the ruler’s library.",
+     "I can use could not and did not.",
+     "I can talk about a library."
+    ]
+   },
+   {
+    "id": 8,
+    "type": "story",
+    "title": "Books by Ibn Sina",
+    "content": "At the age of eighteen, Ibn Sina learned all the sciences of his time very well. Soon after, he started to write his own books. He wrote many important books to help people learn.\n\nAt twenty-one, he finished his first great book about many different sciences. Later, he wrote many other books on different subjects, such as good and bad behavior. His most famous book was The Law of Medicine. Doctors in the East and the West studied this book for hundreds of years.",
+    "vocabulary": [
+     {
+      "word": "finish",
+      "definition": "Come to the end of something."
+     },
+     {
+      "word": "behavior",
+      "definition": "The way a person acts."
+     },
+     {
+      "word": "study",
+      "definition": "Read and learn."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h8-1",
+      "x": 35,
+      "y": 46,
+      "title": "Eighteen",
+      "description": "At the age of eighteen, Ibn Sina learned all the sciences of his time very well."
+     },
+     {
+      "id": "h8-2",
+      "x": 68,
+      "y": 50,
+      "title": "His First Great Book",
+      "description": "At twenty-one, he finished his first great book about many different sciences."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-8",
+      "type": "drag-drop",
+      "title": "Books by Ibn Sina",
+      "instructions": "Read. Is it true or false?",
+      "question": "What happened in Chapter 8?",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "He finished his first great book at twenty-one.",
+         "He wrote about good and bad behavior."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "He never wrote his own books."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "He finished his first great book at twenty-one.",
+        "He wrote about good and bad behavior."
+       ],
+       "False": [
+        "He never wrote his own books."
+       ]
+      },
+      "explanation": "Chapter 8 says: “At twenty-one, he finished his first great book.” “He wrote many other books on different subjects, such as good and bad behavior.”",
+      "feedback": {
+       "correct": "Yes! He wrote many books.",
+       "incorrect": "Read Chapter 8 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-8-age",
+      "type": "matching",
+      "title": "Look: At Eighteen, At Twenty-One",
+      "instructions": "Match the age with the sentence.",
+      "question": "What happened at each age?",
+      "matchingHeadings": {
+       "left": "Age",
+       "right": "What happened"
+      },
+      "matchingPairs": [
+       {
+        "left": "eighteen",
+        "right": "He learned all the sciences of his time."
+       },
+       {
+        "left": "twenty-one",
+        "right": "He finished his first great book."
+       }
+      ],
+      "correctAnswer": {
+       "eighteen": "He learned all the sciences of his time.",
+       "twenty-one": "He finished his first great book."
+      },
+      "explanation": "Chapter 8: eighteen → all the sciences; twenty-one → his first great book.",
+      "feedback": {
+       "correct": "Good.",
+       "incorrect": "Read the first sentence of each paragraph."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-8-practise",
+      "type": "word-bank",
+      "title": "Practise: Started, Wrote, Finished",
+      "instructions": "Fill the gaps with the words.",
+      "question": "What did Ibn Sina do?",
+      "fillBlanksText": "He [blank] to write his own books. He [blank] many important books. At twenty-one, he [blank] his first great book.",
+      "wordBank": [
+       "started",
+       "wrote",
+       "finished",
+       "writed",
+       "starts"
+      ],
+      "correctAnswer": [
+       "started",
+       "wrote",
+       "finished"
+      ],
+      "explanation": "Start → started. Write → wrote. Finish → finished.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read Chapter 8 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-8-write-it",
+      "type": "reflection",
+      "title": "Write It: My Favorite Book",
+      "instructions": "Write about your favorite book.",
+      "question": "What is your favorite book?",
+      "correctAnswer": null,
+      "explanation": "Use my favorite book is and it is about.",
+      "feedback": {
+       "correct": "Write two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“My favorite book is …”",
+        "mode": "Individual",
+        "example": "My favorite book is about the sea."
+       },
+       {
+        "question": "“It is about …”",
+        "mode": "Individual",
+        "example": "It is about a brave girl."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: What was his most famous book?",
+     "options": [
+      "The Law of Medicine",
+      "A Book of Songs",
+      "The Sea Map"
+     ],
+     "answer": 0,
+     "quote": "His most famous book was The Law of Medicine."
+    },
+    "iCan": [
+     "I can tell about Ibn Sina’s books.",
+     "I can use started, wrote and finished.",
+     "I can write about my favorite book."
+    ]
+   },
+   {
+    "id": 9,
+    "type": "story",
+    "title": "From City to City",
+    "content": "Later, his father died, and life in Bukhara became very difficult. Because of this, Ibn Sina left his city. For many years, he traveled to different cities, such as Rayy, Hamadan, and Isfahan. In these cities, he worked as a doctor and helped the rulers with important work.\n\nOn the road, he was sometimes sick or in danger. But he never stopped reading and writing. His student al-Juzjani traveled with him. Later, al-Juzjani wrote down the story of Ibn Sina’s life.",
+    "vocabulary": [
+     {
+      "word": "left",
+      "definition": "Went away from a place."
+     },
+     {
+      "word": "student",
+      "definition": "A person who learns from a teacher."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h9-1",
+      "x": 35,
+      "y": 46,
+      "title": "Many Cities",
+      "description": "For many years, he traveled to different cities, such as Rayy, Hamadan, and Isfahan."
+     },
+     {
+      "id": "h9-2",
+      "x": 68,
+      "y": 50,
+      "title": "Al-Juzjani",
+      "description": "Later, al-Juzjani wrote down the story of Ibn Sina’s life."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-9",
+      "type": "sequencing",
+      "title": "From City to City",
+      "instructions": "Put the sentences in order.",
+      "question": "What happened first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "Ibn Sina’s father died."
+       },
+       {
+        "id": "2",
+        "text": "Ibn Sina left Bukhara."
+       },
+       {
+        "id": "3",
+        "text": "Ibn Sina traveled to different cities."
+       },
+       {
+        "id": "4",
+        "text": "Al-Juzjani wrote down the story of his life."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "explanation": "Chapter 9: his father died → he left → he traveled → al-Juzjani wrote his story.",
+      "feedback": {
+       "correct": "Great! You put the story in order.",
+       "incorrect": "Read Chapter 9 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-9-because",
+      "type": "multiple-choice",
+      "title": "Look: Because of This",
+      "instructions": "Choose the right answer.",
+      "question": "“Life in Bukhara became very difficult. Because of this, Ibn Sina left his city.” Why did he leave?",
+      "options": [
+       "Life in Bukhara became very difficult.",
+       "He wanted to see the sea.",
+       "He was a ruler."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Because of this = for this reason.",
+      "feedback": {
+       "correct": "Yes. Life became difficult.",
+       "incorrect": "Read the first paragraph of Chapter 9."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-9-practise",
+      "type": "choose-form",
+      "title": "Practise: Left, Traveled, Never Stopped",
+      "instructions": "Choose the right form.",
+      "question": "Which form tells the past?",
+      "formChoices": [
+       {
+        "sentence": "Ibn Sina [choice] his city.",
+        "options": [
+         "left",
+         "leaves"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He [choice] to different cities.",
+        "options": [
+         "traveled",
+         "travels"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He never [choice] reading and writing.",
+        "options": [
+         "stopped",
+         "stops"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "Leave → left. Travel → traveled. Stop → stopped.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read Chapter 9 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-9-say-it",
+      "type": "reflection",
+      "title": "Say It: A Trip",
+      "instructions": "Tell your partner about a trip.",
+      "question": "Where did you travel?",
+      "correctAnswer": null,
+      "explanation": "Use traveled to and with me.",
+      "feedback": {
+       "correct": "Say two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“I traveled to …”",
+        "mode": "Pair",
+        "example": "I traveled to Antalya."
+       },
+       {
+        "question": "“… traveled with me.”",
+        "mode": "Pair",
+        "example": "My family traveled with me."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: Who traveled with Ibn Sina?",
+     "options": [
+      "his student al-Juzjani",
+      "his father",
+      "the ruler"
+     ],
+     "answer": 0,
+     "quote": "His student al-Juzjani traveled with him."
+    },
+    "iCan": [
+     "I can tell about Ibn Sina’s travels.",
+     "I can understand because of this.",
+     "I can talk about a trip."
+    ],
+    "groupTask": {
+     "type": "project",
+     "title": "Ibn Sina’s Road",
+     "time": "10 min",
+     "groupSize": "3–4",
+     "steps": [
+      "Draw a road with four cities: Bukhara, Rayy, Hamadan and Isfahan.",
+      "Draw Ibn Sina and al-Juzjani on the road.",
+      "Each student writes one sentence: “He went to …”.",
+      "The group shows the road to the class."
+     ],
+     "share": "The group tells the road. Story: “But he never stopped reading and writing.”",
+     "solo": "Draw the road and write two sentences."
+    }
+   },
+   {
+    "id": 10,
+    "type": "story",
+    "title": "The Law of Medicine",
+    "content": "Ibn Sina wrote about forty books on medicine. His most famous book is The Law of Medicine. It is a very big book with five parts. In this book, he wrote about Greek, Indian, and Muslim medicine. He also shared his own work and ideas about helping sick people.\n\nLater, people translated this book into Latin. For hundreds of years, students in Europe and in the East learned medicine from it.",
+    "vocabulary": [
+     {
+      "word": "share",
+      "definition": "Give to other people."
+     },
+     {
+      "word": "translate",
+      "definition": "Change words into another language."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h10-1",
+      "x": 35,
+      "y": 46,
+      "title": "Forty Books",
+      "description": "Ibn Sina wrote about forty books on medicine."
+     },
+     {
+      "id": "h10-2",
+      "x": 68,
+      "y": 50,
+      "title": "Latin",
+      "description": "Later, people translated this book into Latin."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-10",
+      "type": "multiple-choice",
+      "title": "The Law of Medicine",
+      "instructions": "Choose the best answer.",
+      "question": "What did he write about in The Law of Medicine?",
+      "options": [
+       "Greek, Indian, and Muslim medicine",
+       "only Greek songs",
+       "ships and the sea"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 10: “In this book, he wrote about Greek, Indian, and Muslim medicine.”",
+      "feedback": {
+       "correct": "Yes! Greek, Indian, and Muslim medicine.",
+       "incorrect": "Read the first paragraph of Chapter 10."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-10-most",
+      "type": "multiple-choice",
+      "title": "Look: His Most Famous Book",
+      "instructions": "Choose the right answer.",
+      "question": "“His most famous book is The Law of Medicine.” What does this mean?",
+      "options": [
+       "More people know this book than his other books.",
+       "Nobody knows this book.",
+       "It is a small book."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Most famous = more famous than all the others.",
+      "feedback": {
+       "correct": "Yes.",
+       "incorrect": "Read the first paragraph of Chapter 10."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-10-practise",
+      "type": "choose-form",
+      "title": "Practise: Is, Wrote, Translated",
+      "instructions": "Choose the right word.",
+      "question": "Which word goes in the gap?",
+      "formChoices": [
+       {
+        "sentence": "His most famous book [choice] The Law of Medicine.",
+        "options": [
+         "is",
+         "are"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "It is a very big book [choice] five parts.",
+        "options": [
+         "with",
+         "of"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "People [choice] this book into Latin.",
+        "options": [
+         "translated",
+         "translate"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "One book → is. A book with five parts. Translate → translated.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read Chapter 10 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-10-write-it",
+      "type": "reflection",
+      "title": "Write It: A Big Book",
+      "instructions": "Write about a book at home.",
+      "question": "Is there a big book at home?",
+      "correctAnswer": null,
+      "explanation": "Use we have and it has.",
+      "feedback": {
+       "correct": "Write two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“At home, we have a book about …”",
+        "mode": "Individual",
+        "example": "At home, we have a book about animals."
+       },
+       {
+        "question": "“It has … parts.”",
+        "mode": "Individual",
+        "example": "It has three parts."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: How many parts does The Law of Medicine have?",
+     "options": [
+      "five",
+      "two",
+      "ten"
+     ],
+     "answer": 0,
+     "quote": "It is a very big book with five parts."
+    },
+    "iCan": [
+     "I can tell about The Law of Medicine.",
+     "I can understand most famous.",
+     "I can write about a book at home."
+    ]
+   },
+   {
+    "id": 11,
+    "type": "story",
+    "title": "Babies and Lullabies",
+    "content": "In The Law of Medicine, Ibn Sina also wrote about babies. For him, mother’s milk was the best food for a baby. Today, doctors say the same thing. Mother’s milk helps a baby grow, and it keeps the baby healthy.\n\nIbn Sina also gave mothers some advice. He told them to rock the baby slowly and sing lullabies. This is good for the baby. Today, scientists know this, too.",
+    "vocabulary": [
+     {
+      "word": "healthy",
+      "definition": "Well and strong, not sick."
+     },
+     {
+      "word": "advice",
+      "definition": "Words that help you do the right thing."
+     },
+     {
+      "word": "rock",
+      "definition": "Move slowly from side to side."
+     },
+     {
+      "word": "lullaby",
+      "definition": "A quiet song for a baby."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h11-1",
+      "x": 35,
+      "y": 46,
+      "title": "Mother’s Milk",
+      "description": "Mother’s milk helps a baby grow, and it keeps the baby healthy."
+     },
+     {
+      "id": "h11-2",
+      "x": 68,
+      "y": 50,
+      "title": "Lullabies",
+      "description": "He told them to rock the baby slowly and sing lullabies."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-11",
+      "type": "drag-drop",
+      "title": "Babies and Lullabies",
+      "instructions": "Read. Is it true or false?",
+      "question": "What happened in Chapter 11?",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "Today, doctors say the same thing.",
+         "He told mothers to sing lullabies."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "Lullabies are bad for babies."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "Today, doctors say the same thing.",
+        "He told mothers to sing lullabies."
+       ],
+       "False": [
+        "Lullabies are bad for babies."
+       ]
+      },
+      "explanation": "Chapter 11 says: “Today, doctors say the same thing.” “He told them to rock the baby slowly and sing lullabies. This is good for the baby.”",
+      "feedback": {
+       "correct": "Yes! Lullabies are good for babies.",
+       "incorrect": "Read Chapter 11 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-11-same",
+      "type": "multiple-choice",
+      "title": "Look: The Same Thing",
+      "instructions": "Choose the right answer.",
+      "question": "“For him, mother’s milk was the best food for a baby. Today, doctors say the same thing.” What do doctors say?",
+      "options": [
+       "Mother’s milk is the best food for a baby.",
+       "Babies do not need milk.",
+       "Babies need bread."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The same thing = the same idea.",
+      "feedback": {
+       "correct": "Yes.",
+       "incorrect": "Read the first paragraph of Chapter 11."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-11-practise",
+      "type": "word-bank",
+      "title": "Practise: Told Them to …",
+      "instructions": "Fill the gaps with the words.",
+      "question": "What did he tell mothers?",
+      "fillBlanksText": "He [blank] them to [blank] the baby slowly and [blank] lullabies.",
+      "wordBank": [
+       "told",
+       "rock",
+       "sing",
+       "tell",
+       "sang"
+      ],
+      "correctAnswer": [
+       "told",
+       "rock",
+       "sing"
+      ],
+      "explanation": "Tell → told. Told them to + verb: to rock, (to) sing.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Read the second paragraph of Chapter 11."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-11-say-it",
+      "type": "reflection",
+      "title": "Say It: A Lullaby",
+      "instructions": "Tell your partner about a lullaby.",
+      "question": "Who sang lullabies to you?",
+      "correctAnswer": null,
+      "explanation": "Use sang and my favorite song.",
+      "feedback": {
+       "correct": "Say two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“My … sang lullabies to me.”",
+        "mode": "Pair",
+        "example": "My grandmother sang lullabies to me."
+       },
+       {
+        "question": "“My favorite song is …”",
+        "mode": "Pair",
+        "example": "My favorite song is about the moon."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: What was the best food for a baby?",
+     "options": [
+      "mother’s milk",
+      "bread",
+      "apples"
+     ],
+     "answer": 0,
+     "quote": "For him, mother’s milk was the best food for a baby."
+    },
+    "iCan": [
+     "I can tell Ibn Sina’s advice for babies.",
+     "I can use told them to.",
+     "I can talk about a lullaby."
+    ]
+   },
+   {
+    "id": 12,
+    "type": "story",
+    "title": "We Remember Him",
+    "content": "Ibn Sina died in 1037 in Hamadan. Today, Hamadan is a city in Iran, and his tomb is there.\n\nIbn Sina was a very hardworking scientist. Some history books say that he wrote 276 books!\n\nIbn Sina loved learning all his life. He wanted to learn new things and help people. Today, many hospitals and schools have his name.",
+    "vocabulary": [
+     {
+      "word": "tomb",
+      "definition": "A building for a dead person."
+     },
+     {
+      "word": "hardworking",
+      "definition": "Working a lot and very well."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "h12-1",
+      "x": 35,
+      "y": 46,
+      "title": "Hamadan",
+      "description": "Ibn Sina died in 1037 in Hamadan."
+     },
+     {
+      "id": "h12-2",
+      "x": 68,
+      "y": 50,
+      "title": "His Name Today",
+      "description": "Today, many hospitals and schools have his name."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "ibnSina-a1-quick-12",
+      "type": "multiple-choice",
+      "title": "We Remember Him",
+      "instructions": "Choose the best answer.",
+      "question": "How many books did he write, in some history books?",
+      "options": [
+       "276",
+       "27",
+       "6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 12: “Some history books say that he wrote 276 books!”",
+      "feedback": {
+       "correct": "Yes! 276 books.",
+       "incorrect": "Read Chapter 12 again."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "ibnSina-a1-language-12-then-now",
+      "type": "drag-drop",
+      "title": "Look: Then and Now",
+      "instructions": "Put each sentence in the right group.",
+      "question": "Then or today?",
+      "dragDropGroups": [
+       {
+        "group": "Then (in the past)",
+        "items": [
+         "Ibn Sina died in 1037.",
+         "He loved learning all his life."
+        ]
+       },
+       {
+        "group": "Today",
+        "items": [
+         "Hamadan is a city in Iran.",
+         "Many hospitals have his name."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "Then (in the past)": [
+        "Ibn Sina died in 1037.",
+        "He loved learning all his life."
+       ],
+       "Today": [
+        "Hamadan is a city in Iran.",
+        "Many hospitals have his name."
+       ]
+      },
+      "explanation": "Past: died, loved. Today: is, have.",
+      "feedback": {
+       "correct": "Good.",
+       "incorrect": "Read Chapter 12 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-12-practise",
+      "type": "choose-form",
+      "title": "Practise: Was, Is, Have",
+      "instructions": "Choose the right word.",
+      "question": "Past or today?",
+      "formChoices": [
+       {
+        "sentence": "Ibn Sina [choice] a very hardworking scientist.",
+        "options": [
+         "was",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "Today, Hamadan [choice] a city in Iran.",
+        "options": [
+         "is",
+         "was"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "Today, many hospitals and schools [choice] his name.",
+        "options": [
+         "have",
+         "had"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "Past: was. Today: is, have.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Look for “Today”."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-12-write-it",
+      "type": "reflection",
+      "title": "Write It: I Remember Ibn Sina",
+      "instructions": "Write about Ibn Sina.",
+      "question": "What do you remember about Ibn Sina?",
+      "correctAnswer": null,
+      "explanation": "Use was and like him.",
+      "feedback": {
+       "correct": "Write two sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "“Ibn Sina was …”",
+        "mode": "Individual",
+        "example": "Ibn Sina was a great doctor."
+       },
+       {
+        "question": "“I want to … like him.”",
+        "mode": "Individual",
+        "example": "I want to read many books like him."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess first: Where is Ibn Sina’s tomb?",
+     "options": [
+      "in Hamadan",
+      "in Bukhara",
+      "in Rome"
+     ],
+     "answer": 0,
+     "quote": "Today, Hamadan is a city in Iran, and his tomb is there."
+    },
+    "iCan": [
+     "I can tell why we remember Ibn Sina.",
+     "I can use was and is.",
+     "I can write about Ibn Sina."
+    ]
+   },
+   {
+    "id": 15,
+    "type": "quiz",
+    "title": "Knowledge Check",
+    "image": "https://picsum.photos/seed/quiz-ibnSina-a1/1200/800",
+    "audioUrl": "",
+    "content": "Check your understanding of the complete story.",
+    "exercises": [
+     {
+      "id": "ibnSina-a1-kc-1",
+      "type": "multiple-choice",
+      "title": "Avicenna",
+      "instructions": "Choose the answer.",
+      "question": "What did people in Europe call him?",
+      "options": [
+       "Avicenna",
+       "Aristotle",
+       "Farabi"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 1: “In Europe, people called him Avicenna.”",
+      "feedback": {
+       "correct": "Yes. Avicenna.",
+       "incorrect": "Read the second paragraph of Chapter 1."
+      }
+     },
+     {
+      "id": "ibnSina-a1-kc-2",
+      "type": "true-false",
+      "title": "The Qur’an",
+      "instructions": "Is it true or false?",
+      "question": "Ibn Sina learned the whole Qur’an at the age of ten.",
+      "correctAnswer": true,
+      "explanation": "Chapter 2: “he learned the whole Qur’an at the age of ten.”",
+      "feedback": {
+       "correct": "Yes, it is true.",
+       "incorrect": "Read the end of Chapter 2."
+      }
+     },
+     {
+      "id": "ibnSina-a1-kc-3",
+      "type": "multiple-choice",
+      "title": "A Young Doctor",
+      "instructions": "Choose the answer.",
+      "question": "How old was he when he was a very good doctor?",
+      "options": [
+       "sixteen",
+       "ten",
+       "forty"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 4: “At the age of sixteen, Ibn Sina was already a very good doctor.”",
+      "feedback": {
+       "correct": "Yes. Sixteen.",
+       "incorrect": "Read Chapter 4 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-kc-4",
+      "type": "true-false",
+      "title": "Three Dirhams",
+      "instructions": "Is it true or false?",
+      "question": "The small book was by Aristotle.",
+      "correctAnswer": false,
+      "explanation": "Chapter 6: “Farabi, a great Muslim thinker, wrote this book.”",
+      "feedback": {
+       "correct": "Yes, it is false. Farabi wrote it.",
+       "incorrect": "Read Chapter 6 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-kc-5",
+      "type": "multiple-choice",
+      "title": "The Library",
+      "instructions": "Choose the answer.",
+      "question": "What did Ibn Sina want from the ruler?",
+      "options": [
+       "to read the books in the library",
+       "gold",
+       "money"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 7: “He only asked to read the books in the library.”",
+      "feedback": {
+       "correct": "Yes. The books.",
+       "incorrect": "Read Chapter 7 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-kc-6",
+      "type": "multiple-choice",
+      "title": "Babies",
+      "instructions": "Choose the answer.",
+      "question": "What did Ibn Sina tell mothers?",
+      "options": [
+       "to rock the baby slowly and sing lullabies",
+       "to give the baby bread",
+       "to stop singing"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 11: “He told them to rock the baby slowly and sing lullabies.”",
+      "feedback": {
+       "correct": "Yes.",
+       "incorrect": "Read Chapter 11 again."
+      }
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "type": "glossary",
+    "title": "Master Glossary",
+    "content": "Review all key vocabulary from the story in one place.",
+    "image": "https://picsum.photos/seed/glossary-ibnSina-a1/1200/800",
+    "vocabulary": [
+     {
+      "word": "scientist",
+      "definition": "A person who studies and learns new things.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈsaɪəntɪst/",
+      "chapter": 1,
+      "chapterTitle": "A Great Scientist",
+      "storyExample": "Ibn Sina was a great scientist.",
+      "category": "People"
+     },
+     {
+      "word": "thinker",
+      "definition": "A person who thinks about big questions.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈθɪŋkər/",
+      "chapter": 1,
+      "chapterTitle": "A Great Scientist",
+      "storyExample": "He was a great doctor and thinker.",
+      "category": "People"
+     },
+     {
+      "word": "medicine",
+      "definition": "The study of illness and how to help sick people.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈmedɪsən/",
+      "chapter": 1,
+      "chapterTitle": "A Great Scientist",
+      "storyExample": "He knew a lot about medicine, math, science and Islam.",
+      "category": "Learning"
+     },
+     {
+      "word": "science",
+      "definition": "The study of the world and nature.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈsaɪəns/",
+      "chapter": 1,
+      "chapterTitle": "A Great Scientist",
+      "storyExample": "He knew a lot about medicine, math, science and Islam.",
+      "category": "Learning"
+     },
+     {
+      "word": "village",
+      "definition": "A very small town.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈvɪlɪdʒ/",
+      "chapter": 2,
+      "chapterTitle": "A Boy from Bukhara",
+      "storyExample": "Ibn Sina was born in 980 in a small village near Bukhara.",
+      "category": "Places"
+     },
+     {
+      "word": "learning",
+      "definition": "Getting new knowledge.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈlɜːrnɪŋ/",
+      "chapter": 2,
+      "chapterTitle": "A Boy from Bukhara",
+      "storyExample": "At that time, Bukhara was a great center of learning.",
+      "category": "Learning"
+     },
+     {
+      "word": "surprised",
+      "definition": "You feel “Oh!” about something new.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/sərˈpraɪzd/",
+      "chapter": 2,
+      "chapterTitle": "A Boy from Bukhara",
+      "storyExample": "Everybody was surprised because he learned the whole Qur’an at the age of ten.",
+      "category": "Feelings"
+     },
+     {
+      "word": "whole",
+      "definition": "All of something.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/hoʊl/",
+      "chapter": 2,
+      "chapterTitle": "A Boy from Bukhara",
+      "storyExample": "Everybody was surprised because he learned the whole Qur’an at the age of ten.",
+      "category": "Describing"
+     },
+     {
+      "word": "brilliant",
+      "definition": "Very, very clever.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/ˈbrɪljənt/",
+      "chapter": 3,
+      "chapterTitle": "A Clever Student",
+      "storyExample": "This man sold vegetables, but he was brilliant at math.",
+      "category": "Describing"
+     },
+     {
+      "word": "calculate",
+      "definition": "Find a number with math.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/ˈkælkjəleɪt/",
+      "chapter": 3,
+      "chapterTitle": "A Clever Student",
+      "storyExample": "He taught Ibn Sina how to calculate quickly and easily.",
+      "category": "Actions"
+     },
+     {
+      "word": "invite",
+      "definition": "Ask a person to come.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/ɪnˈvaɪt/",
+      "chapter": 3,
+      "chapterTitle": "A Clever Student",
+      "storyExample": "Ibn Sina’s father invited him to stay at their home and teach his son.",
+      "category": "Actions"
+     },
+     {
+      "word": "logic",
+      "definition": "The study of clear and correct thinking.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈlɑːdʒɪk/",
+      "chapter": 3,
+      "chapterTitle": "A Clever Student",
+      "storyExample": "Ibn Sina studied logic and philosophy with him.",
+      "category": "Learning"
+     },
+     {
+      "word": "philosophy",
+      "definition": "The study of big questions about life and the world.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/fəˈlɑːsəfi/",
+      "chapter": 3,
+      "chapterTitle": "A Clever Student",
+      "storyExample": "Ibn Sina studied logic and philosophy with him.",
+      "category": "Learning"
+     },
+     {
+      "word": "amazed",
+      "definition": "Very, very surprised.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/əˈmeɪzd/",
+      "chapter": 3,
+      "chapterTitle": "A Clever Student",
+      "storyExample": "Al-Natili was amazed and told Ibn Sina’s father, “Your son should only study. Do not give him any other work.”",
+      "category": "Feelings"
+     },
+     {
+      "word": "alone",
+      "definition": "With no other people.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/əˈloʊn/",
+      "chapter": 4,
+      "chapterTitle": "A Young Doctor",
+      "storyExample": "After al-Natili left, Ibn Sina continued to study alone.",
+      "category": "Describing"
+     },
+     {
+      "word": "subject",
+      "definition": "A thing you study, like math or history.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈsʌbdʒɪkt/",
+      "chapter": 4,
+      "chapterTitle": "A Young Doctor",
+      "storyExample": "He loved science and read many books about different subjects.",
+      "category": "Learning"
+     },
+     {
+      "word": "sick",
+      "definition": "Not well; with an illness.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/sɪk/",
+      "chapter": 4,
+      "chapterTitle": "A Young Doctor",
+      "storyExample": "He helped many sick people and found new ways to make them well again.",
+      "category": "Health"
+     },
+     {
+      "word": "well",
+      "definition": "Not sick.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/wel/",
+      "chapter": 4,
+      "chapterTitle": "A Young Doctor",
+      "storyExample": "He helped many sick people and found new ways to make them well again.",
+      "category": "Health"
+     },
+     {
+      "word": "rarely",
+      "definition": "Not often.",
+      "partOfSpeech": "adverb",
+      "level": "A1",
+      "pronunciation": "/ˈrerli/",
+      "chapter": 5,
+      "chapterTitle": "Day and Night",
+      "storyExample": "He rarely slept for a whole night.",
+      "category": "Describing"
+     },
+     {
+      "word": "lamp",
+      "definition": "A light; in old times, it used oil.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/læmp/",
+      "chapter": 5,
+      "chapterTitle": "Day and Night",
+      "storyExample": "At night, he read books and took notes by the light of a lamp.",
+      "category": "Things"
+     },
+     {
+      "word": "mosque",
+      "definition": "A building where Muslims pray.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/mɑːsk/",
+      "chapter": 5,
+      "chapterTitle": "Day and Night",
+      "storyExample": "At those times, he went to the mosque and prayed to Allah for help.",
+      "category": "Faith"
+     },
+     {
+      "word": "pray",
+      "definition": "Talk to Allah.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/preɪ/",
+      "chapter": 5,
+      "chapterTitle": "Day and Night",
+      "storyExample": "At those times, he went to the mosque and prayed to Allah for help.",
+      "category": "Faith"
+     },
+     {
+      "word": "dream",
+      "definition": "Pictures in your head when you sleep.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/driːm/",
+      "chapter": 5,
+      "chapterTitle": "Day and Night",
+      "storyExample": "He even saw these problems in his dreams, and many answers came to him in his sleep.",
+      "category": "Life"
+     },
+     {
+      "word": "ancient",
+      "definition": "Very, very old.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/ˈeɪnʃənt/",
+      "chapter": 6,
+      "chapterTitle": "A Book for Three Dirhams",
+      "storyExample": "Aristotle was a famous thinker from ancient Greece.",
+      "category": "Describing"
+     },
+     {
+      "word": "felt",
+      "definition": "Had a feeling.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/felt/",
+      "chapter": 6,
+      "chapterTitle": "A Book for Three Dirhams",
+      "storyExample": "He felt very sad.",
+      "category": "Feelings"
+     },
+     {
+      "word": "bookseller",
+      "definition": "A person who sells books.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈbʊkselər/",
+      "chapter": 6,
+      "chapterTitle": "A Book for Three Dirhams",
+      "storyExample": "There, a bookseller sold him a small book for only three dirhams.",
+      "category": "People"
+     },
+     {
+      "word": "dirham",
+      "definition": "An old silver coin.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈdɪrəm/",
+      "chapter": 6,
+      "chapterTitle": "A Book for Three Dirhams",
+      "storyExample": "There, a bookseller sold him a small book for only three dirhams.",
+      "category": "Things"
+     },
+     {
+      "word": "clear",
+      "definition": "Easy to understand.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/klɪr/",
+      "chapter": 6,
+      "chapterTitle": "A Book for Three Dirhams",
+      "storyExample": "Suddenly, everything became clear, and he understood Aristotle’s book!",
+      "category": "Describing"
+     },
+     {
+      "word": "poor",
+      "definition": "With very little money.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/pʊr/",
+      "chapter": 6,
+      "chapterTitle": "A Book for Three Dirhams",
+      "storyExample": "The next day, he gave money to poor people to thank Allah.",
+      "category": "People"
+     },
+     {
+      "word": "palace",
+      "definition": "The big house of a ruler.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈpæləs/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "When he became very sick, the palace doctors could not help him.",
+      "category": "Places"
+     },
+     {
+      "word": "call",
+      "definition": "Ask a person to come.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/kɔːl/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "So, they called young Ibn Sina because they knew he was a very good doctor.",
+      "category": "Actions"
+     },
+     {
+      "word": "get well",
+      "definition": "Become healthy again.",
+      "partOfSpeech": "phrasal verb",
+      "level": "A1",
+      "pronunciation": "/ɡet wel/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "Together, they helped the ruler get well again.",
+      "category": "Health"
+     },
+     {
+      "word": "library",
+      "definition": "A place with many books.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈlaɪbreri/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "He only asked to read the books in the library.",
+      "category": "Places"
+     },
+     {
+      "word": "agree",
+      "definition": "Say “yes”.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/əˈɡriː/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "The ruler agreed.",
+      "category": "Actions"
+     },
+     {
+      "word": "inside",
+      "definition": "In a place, not outside.",
+      "partOfSpeech": "adverb",
+      "level": "A1",
+      "pronunciation": "/ɪnˈsaɪd/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "Inside, Ibn Sina found very old books.",
+      "category": "Describing"
+     },
+     {
+      "word": "spend",
+      "definition": "Use your time.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/spend/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "He spent months there and read every useful book.",
+      "category": "Actions"
+     },
+     {
+      "word": "useful",
+      "definition": "Good for helping you.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/ˈjuːsfəl/",
+      "chapter": 7,
+      "chapterTitle": "The Ruler’s Library",
+      "storyExample": "He spent months there and read every useful book.",
+      "category": "Describing"
+     },
+     {
+      "word": "finish",
+      "definition": "Come to the end of something.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/ˈfɪnɪʃ/",
+      "chapter": 8,
+      "chapterTitle": "Books by Ibn Sina",
+      "storyExample": "At twenty-one, he finished his first great book about many different sciences.",
+      "category": "Actions"
+     },
+     {
+      "word": "behavior",
+      "definition": "The way a person acts.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/bɪˈheɪvjər/",
+      "chapter": 8,
+      "chapterTitle": "Books by Ibn Sina",
+      "storyExample": "Later, he wrote many other books on different subjects, such as good and bad behavior.",
+      "category": "Values"
+     },
+     {
+      "word": "study",
+      "definition": "Read and learn.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/ˈstʌdi/",
+      "chapter": 8,
+      "chapterTitle": "Books by Ibn Sina",
+      "storyExample": "Doctors in the East and the West studied this book for hundreds of years.",
+      "category": "Learning"
+     },
+     {
+      "word": "left",
+      "definition": "Went away from a place.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/left/",
+      "chapter": 9,
+      "chapterTitle": "From City to City",
+      "storyExample": "Because of this, Ibn Sina left his city.",
+      "category": "Actions"
+     },
+     {
+      "word": "student",
+      "definition": "A person who learns from a teacher.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈstuːdənt/",
+      "chapter": 9,
+      "chapterTitle": "From City to City",
+      "storyExample": "His student al-Juzjani traveled with him.",
+      "category": "People"
+     },
+     {
+      "word": "share",
+      "definition": "Give to other people.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/ʃer/",
+      "chapter": 10,
+      "chapterTitle": "The Law of Medicine",
+      "storyExample": "He also shared his own work and ideas about helping sick people.",
+      "category": "Actions"
+     },
+     {
+      "word": "translate",
+      "definition": "Change words into another language.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/trænzˈleɪt/",
+      "chapter": 10,
+      "chapterTitle": "The Law of Medicine",
+      "storyExample": "Later, people translated this book into Latin.",
+      "category": "Learning"
+     },
+     {
+      "word": "healthy",
+      "definition": "Well and strong, not sick.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/ˈhelθi/",
+      "chapter": 11,
+      "chapterTitle": "Babies and Lullabies",
+      "storyExample": "Mother’s milk helps a baby grow, and it keeps the baby healthy.",
+      "category": "Health"
+     },
+     {
+      "word": "advice",
+      "definition": "Words that help you do the right thing.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ədˈvaɪs/",
+      "chapter": 11,
+      "chapterTitle": "Babies and Lullabies",
+      "storyExample": "Ibn Sina also gave mothers some advice.",
+      "category": "Values"
+     },
+     {
+      "word": "rock",
+      "definition": "Move slowly from side to side.",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "pronunciation": "/rɑːk/",
+      "chapter": 11,
+      "chapterTitle": "Babies and Lullabies",
+      "storyExample": "He told them to rock the baby slowly and sing lullabies.",
+      "category": "Actions"
+     },
+     {
+      "word": "lullaby",
+      "definition": "A quiet song for a baby.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈlʌləbaɪ/",
+      "chapter": 11,
+      "chapterTitle": "Babies and Lullabies",
+      "storyExample": "He told them to rock the baby slowly and sing lullabies.",
+      "category": "Life"
+     },
+     {
+      "word": "tomb",
+      "definition": "A building for a dead person.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/tuːm/",
+      "chapter": 12,
+      "chapterTitle": "We Remember Him",
+      "storyExample": "Today, Hamadan is a city in Iran, and his tomb is there.",
+      "category": "Places"
+     },
+     {
+      "word": "hardworking",
+      "definition": "Working a lot and very well.",
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "pronunciation": "/ˌhɑːrdˈwɜːrkɪŋ/",
+      "chapter": 12,
+      "chapterTitle": "We Remember Him",
+      "storyExample": "Ibn Sina was a very hardworking scientist.",
+      "category": "Values"
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "type": "vocabulary-match",
+    "title": "Vocabulary Challenge",
+    "image": "https://picsum.photos/seed/vocab-match-ibnSina-a1/1200/800",
+    "audioUrl": "",
+    "content": "Match six story words with their meanings.",
+    "vocabularyPairs": [
+     {
+      "word": "scientist",
+      "meaning": "A person who studies and learns new things.",
+      "partOfSpeech": "noun",
+      "chapter": 1,
+      "context": "Ibn Sina was a great scientist."
+     },
+     {
+      "word": "village",
+      "meaning": "A very small town.",
+      "partOfSpeech": "noun",
+      "chapter": 2,
+      "context": "Ibn Sina was born in 980 in a small village near Bukhara."
+     },
+     {
+      "word": "sick",
+      "meaning": "Not well; with an illness.",
+      "partOfSpeech": "adjective",
+      "chapter": 4,
+      "context": "He helped many sick people and found new ways to make them well again."
+     },
+     {
+      "word": "lamp",
+      "meaning": "A light; in old times, it used oil.",
+      "partOfSpeech": "noun",
+      "chapter": 5,
+      "context": "At night, he read books and took notes by the light of a lamp."
+     },
+     {
+      "word": "library",
+      "meaning": "A place with many books.",
+      "partOfSpeech": "noun",
+      "chapter": 7,
+      "context": "He only asked to read the books in the library."
+     },
+     {
+      "word": "lullaby",
+      "meaning": "A quiet song for a baby.",
+      "partOfSpeech": "noun",
+      "chapter": 11,
+      "context": "He told them to rock the baby slowly and sing lullabies."
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "type": "exercises",
+    "title": "Language Review",
+    "image": "https://picsum.photos/seed/exercises-ibnSina-a1/1200/800",
+    "content": "Review the language from all chapters.",
+    "exercises": [
+     {
+      "id": "ibnSina-a1-language-review-1",
+      "type": "drag-drop",
+      "title": "Look: Two Kinds of Past",
+      "instructions": "Put each verb in the right group.",
+      "question": "How does each verb show the past?",
+      "dragDropGroups": [
+       {
+        "group": "Ends in -ed",
+        "items": [
+         "lived",
+         "moved",
+         "prayed",
+         "traveled"
+        ]
+       },
+       {
+        "group": "Changes",
+        "items": [
+         "knew",
+         "went",
+         "wrote",
+         "left"
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "Ends in -ed": [
+        "lived",
+        "moved",
+        "prayed",
+        "traveled"
+       ],
+       "Changes": [
+        "knew",
+        "went",
+        "wrote",
+        "left"
+       ]
+      },
+      "explanation": "Many verbs add -ed: live → lived, pray → prayed. Some verbs change: know → knew, go → went, write → wrote, leave → left.",
+      "feedback": {
+       "correct": "Well done.",
+       "incorrect": "Say the verb today: live, go … Does it add -ed or change?"
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-review-2",
+      "type": "choose-form",
+      "title": "Practise: But, So, Because",
+      "instructions": "Choose the right word.",
+      "question": "Which word goes in the gap?",
+      "formChoices": [
+       {
+        "sentence": "He knew every word, [choice] he did not understand the ideas.",
+        "options": [
+         "but",
+         "so"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "He was very happy, [choice] he gave money to poor people.",
+        "options": [
+         "so",
+         "but"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "Everybody was surprised [choice] he learned the whole Qur’an.",
+        "options": [
+         "because",
+         "so"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "But = a different idea. So = what happened next. Because = the reason.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Different idea, next step or reason?"
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-review-3",
+      "type": "choose-form",
+      "title": "Practise: Was or Is?",
+      "instructions": "Choose was or is.",
+      "question": "Past or today?",
+      "formChoices": [
+       {
+        "sentence": "Ibn Sina [choice] a great scientist.",
+        "options": [
+         "was",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "Today, Bukhara [choice] a famous city in Uzbekistan.",
+        "options": [
+         "is",
+         "was"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "Past: was. Today: is.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Look for “Today”."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-review-4",
+      "type": "word-bank",
+      "title": "Practise: Story Words",
+      "instructions": "Fill the gaps with the words.",
+      "question": "What are the words?",
+      "fillBlanksText": "He read books by the light of a [blank]. He went to the [blank] and prayed. He asked to read the books in the [blank].",
+      "wordBank": [
+       "lamp",
+       "mosque",
+       "library",
+       "market",
+       "palace"
+      ],
+      "correctAnswer": [
+       "lamp",
+       "mosque",
+       "library"
+      ],
+      "explanation": "Chapter 5: lamp, mosque. Chapter 7: library.",
+      "feedback": {
+       "correct": "Correct.",
+       "incorrect": "Find these words in Chapters 5 and 7."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-review-5",
+      "type": "error-correction",
+      "title": "Practise: Fix One Word",
+      "instructions": "Find the wrong word. Choose the right word.",
+      "question": "Which word is wrong?",
+      "errorItems": [
+       {
+        "sentence": "Ibn Sina writed many books.",
+        "error": "writed",
+        "options": [
+         "wrote",
+         "write",
+         "writes"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "A bookseller selled him a small book.",
+        "error": "selled",
+        "options": [
+         "sell",
+         "sold",
+         "sells"
+        ],
+        "answer": 1
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "“Write” and “sell” change in the past: wrote, sold.",
+      "feedback": {
+       "correct": "Well done.",
+       "incorrect": "Write → wrote. Sell → sold."
+      }
+     },
+     {
+      "id": "ibnSina-a1-language-review-6",
+      "type": "reflection",
+      "title": "Use: A Person Who Loves Learning",
+      "instructions": "Write three sentences about a learner.",
+      "question": "Who loves learning?",
+      "correctAnswer": null,
+      "explanation": "Use loves, one past verb and because.",
+      "feedback": {
+       "correct": "Write three short sentences.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "One “loves”: “My brother loves books.”",
+        "mode": "Individual",
+        "example": "My brother loves books."
+       },
+       {
+        "question": "One past verb: “He read …”",
+        "mode": "Individual",
+        "example": "He read ten books last summer."
+       },
+       {
+        "question": "One “because”: “I like him because …”",
+        "mode": "Individual",
+        "example": "I like him because he helps me."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "type": "final-challenge",
+    "title": "Final Challenge",
+    "image": "https://picsum.photos/seed/challenge-ibnSina-a1/1200/800",
+    "content": "Bring the whole story together in the Final Challenge.",
+    "exercises": [
+     {
+      "id": "ibnSina-a1-final-1",
+      "type": "fill-blanks",
+      "title": "A Great Scientist",
+      "instructions": "Write one word.",
+      "question": "What do some people call him?",
+      "fillBlanksText": "Some people call him “the star of the [blank]”.",
+      "correctAnswer": [
+       "East"
+      ],
+      "explanation": "Chapter 1: “Some people call him ‘the star of the East’.”",
+      "feedback": {
+       "correct": "Yes. The East.",
+       "incorrect": "Read the end of Chapter 1."
+      }
+     },
+     {
+      "id": "ibnSina-a1-final-2",
+      "type": "multiple-choice",
+      "title": "A Clever Student",
+      "instructions": "Choose the answer.",
+      "question": "Who taught Ibn Sina logic and philosophy?",
+      "options": [
+       "al-Natili",
+       "the bookseller",
+       "Emir Nuh"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 3: “Ibn Sina studied logic and philosophy with him.”",
+      "feedback": {
+       "correct": "Yes. Al-Natili.",
+       "incorrect": "Read Chapter 3 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-final-3",
+      "type": "true-false",
+      "title": "Day and Night",
+      "instructions": "Is it true or false?",
+      "question": "Ibn Sina prayed to Allah for help.",
+      "correctAnswer": true,
+      "explanation": "Chapter 5: “he went to the mosque and prayed to Allah for help.”",
+      "feedback": {
+       "correct": "Yes, it is true.",
+       "incorrect": "Read Chapter 5 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-final-4",
+      "type": "matching",
+      "title": "Who Is It?",
+      "instructions": "Match the person with the sentence.",
+      "question": "Who is it?",
+      "matchingHeadings": {
+       "left": "Person",
+       "right": "Sentence"
+      },
+      "matchingPairs": [
+       {
+        "left": "Emir Nuh",
+        "right": "He was the ruler of Bukhara."
+       },
+       {
+        "left": "Farabi",
+        "right": "He wrote the small book."
+       },
+       {
+        "left": "al-Juzjani",
+        "right": "He traveled with Ibn Sina."
+       }
+      ],
+      "correctAnswer": {
+       "Emir Nuh": "He was the ruler of Bukhara.",
+       "Farabi": "He wrote the small book.",
+       "al-Juzjani": "He traveled with Ibn Sina."
+      },
+      "explanation": "Chapter 7: Emir Nuh. Chapter 6: Farabi. Chapter 9: al-Juzjani.",
+      "feedback": {
+       "correct": "Good. You matched all three.",
+       "incorrect": "Read Chapters 6, 7 and 9 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-final-5",
+      "type": "multiple-choice",
+      "title": "The Ruler’s Library",
+      "instructions": "Choose the answer.",
+      "question": "What did each room in the library have?",
+      "options": [
+       "books about a different subject",
+       "gold and money",
+       "sick people"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 7: “Each room had books about a different subject.”",
+      "feedback": {
+       "correct": "Yes.",
+       "incorrect": "Read Chapter 7 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-final-6",
+      "type": "true-false",
+      "title": "The Law of Medicine",
+      "instructions": "Is it true or false?",
+      "question": "People translated The Law of Medicine into Latin.",
+      "correctAnswer": true,
+      "explanation": "Chapter 10: “Later, people translated this book into Latin.”",
+      "feedback": {
+       "correct": "Yes, it is true.",
+       "incorrect": "Read Chapter 10 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-final-7",
+      "type": "multiple-choice",
+      "title": "We Remember Him",
+      "instructions": "Choose the answer.",
+      "question": "Where did Ibn Sina die?",
+      "options": [
+       "in Hamadan",
+       "in Bukhara",
+       "in Isfahan"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chapter 12: “Ibn Sina died in 1037 in Hamadan.”",
+      "feedback": {
+       "correct": "Yes. In Hamadan.",
+       "incorrect": "Read Chapter 12 again."
+      }
+     },
+     {
+      "id": "ibnSina-a1-final-8",
+      "type": "sequencing",
+      "title": "Ibn Sina’s Life",
+      "instructions": "Put the sentences in order.",
+      "question": "What happened first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "Ibn Sina learned the whole Qur’an at ten."
+       },
+       {
+        "id": "2",
+        "text": "Ibn Sina was a very good doctor at sixteen."
+       },
+       {
+        "id": "3",
+        "text": "Ibn Sina read the books in the ruler’s library."
+       },
+       {
+        "id": "4",
+        "text": "Ibn Sina traveled from city to city."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "explanation": "Chapter 2 → Chapter 4 → Chapter 7 → Chapter 9.",
+      "feedback": {
+       "correct": "Great! You know Ibn Sina’s story.",
+       "incorrect": "Think about the order of the chapters."
+      }
+     }
+    ]
+   }
+  ],
+  "teacherGuide": [],
+  "selfStudyGuide": []
+ }
+}

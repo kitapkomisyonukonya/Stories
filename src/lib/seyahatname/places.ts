@@ -8,7 +8,7 @@
 export type StampIcon =
   | 'minaret' | 'walls' | 'arches' | 'ship' | 'lighthouse' | 'cube' | 'dome' | 'palm'
   | 'mountain' | 'tent' | 'well' | 'quill' | 'waves' | 'route' | 'book' | 'flame'
-  | 'leaf' | 'globe' | 'anvil' | 'worldMap' | 'ark';
+  | 'leaf' | 'globe' | 'anvil' | 'worldMap' | 'ark' | 'star';
 
 export interface EditionPlace {
   id: string;

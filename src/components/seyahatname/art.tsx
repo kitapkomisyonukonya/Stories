@@ -25,6 +25,7 @@ export const STAMP_ICONS: Record<StampIcon, string> = {
   globe: 'M100 70a34 34 0 1 0 .1 0zM66 104h68M100 70c-15 10-15 58 0 68M100 70c15 10 15 58 0 68M72 86h56M72 122h56',
   anvil: 'M60 92h70c0 10 6 16 16 16h-20c-6 4-10 10-10 16h8v12H76v-12h8c0-6-4-12-10-16H60zM100 92V70M88 70h24',
   worldMap: 'M100 72a32 32 0 1 0 .1 0zM78 94c8 4 14 0 20 4s8 12 16 10M78 118c10-4 18 2 26-2M108 82c-2 6 2 10 8 10',
+  star: 'M100 66l9 26h27l-22 16 8 27-22-16-22 16 8-27-22-16h27zM60 140h80',
   ark: 'M62 116h76l-12 20H74zM78 116V98h44v18M72 98l28-14 28 14M92 116v-10h16v10M60 146c7 4 13 4 20 0s13-4 20 0 13 4 20 0 13-4 20 0',
 };
 
@@ -40,6 +41,7 @@ export const STORY_STYLE: Record<string, { ink: string; wax: string; waxDark: st
   ahilik: { ink: '#4b5560', wax: '#56616d', waxDark: '#1e252c', emblem: 'anvil', en: 'Ahi Brotherhood', ar: 'الْأَخِيَّةُ' },
   kasgarli: { ink: '#7a2f4f', wax: '#8a3558', waxDark: '#3a1022', emblem: 'worldMap', en: 'Kashgari', ar: 'الْكَاشْغَرِيُّ' },
   yesevi: { ink: '#3b3f7a', wax: '#444a8c', waxDark: '#171a3a', emblem: 'tent', en: 'Ahmed Yesevi', ar: 'أَحْمَدُ الْيَسَوِيُّ' },
+  ibnSina: { ink: '#1f4f6b', wax: '#255a78', waxDark: '#0c2433', emblem: 'star', en: 'Ibn Sina', ar: 'ابْنُ سِينَا' },
   nuh: { ink: '#5e5233', wax: '#6b5d3a', waxDark: '#2b2414', emblem: 'ark', en: 'Prophet Noah', ar: 'النَّبِيُّ نُوحٌ' },
   greenDeal: { ink: '#3b6e8c', wax: '#3f7696', waxDark: '#142c3b', emblem: 'globe', en: 'Green Deal', ar: 'الصَّفْقَةُ الْخَضْرَاءُ' },
   zeroWaste: { ink: '#4f7a1e', wax: '#5a8a22', waxDark: '#22380a', emblem: 'leaf', en: 'Zero Waste', ar: 'صِفْرُ النُّفَايَاتِ' },

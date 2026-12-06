@@ -59,6 +59,7 @@ const getCurrentStoryId = (bookId: string) => {
   if (id.includes('ahilik')) return 'ahilik';
   if (id.includes('kasgarli')) return 'kasgarli';
   if (id.includes('yesevi')) return 'yesevi';
+  if (id.includes('ibnsina')) return 'ibnSina';
   if (id.includes('nuh')) return 'nuh';
   return 'adam';
 };
