@@ -184,7 +184,8 @@ def load_requests() -> list[dict[str, Any]]:
     for item in items:
         if isinstance(item, dict) and item.get("enabled", True):
             latest_by_path[str(item.get("storagePath", ""))] = item
-    return list(latest_by_path.values())
+    # Backlog requests (whole hidden sets) wait behind everything else, as in the English queue.
+    return sorted(latest_by_path.values(), key=lambda item: bool(item.get("backlog")))
 
 
 def patch_item(

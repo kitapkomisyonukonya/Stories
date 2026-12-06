@@ -284,7 +284,9 @@ def load_requests() -> list[dict[str, Any]]:
                 f"for {path}; skipping the older request."
             )
         latest_by_path[path] = item
-    return list(latest_by_path.values())
+    # Backlog requests (whole hidden sets) wait behind everything else, so a fix to a visible
+    # chapter queued later is voiced first while the monthly quota lasts.
+    return sorted(latest_by_path.values(), key=lambda item: bool(item.get("backlog")))
 
 
 def patch_item(
