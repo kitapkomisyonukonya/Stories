@@ -1,2375 +1,2576 @@
 {
-  "schema": 1,
-  "storyId": "yesevi",
+ "schema": 1,
+ "storyId": "yesevi",
+ "level": "A2",
+ "language": "ar",
+ "collection": "turkish",
+ "book": {
+  "id": "yesevi-a2",
+  "title": "خُوَاجَهْ أَحْمَدُ الْيَسَوِيُّ وَتِلْمِيذُهُ حَكِيمْ آتَا",
   "level": "A2",
-  "language": "ar",
-  "collection": "turkish",
-  "book": {
-    "id": "yesevi-a2",
-    "title": "Hoca Ahmed Yesevî and His Student Süleyman the Wise (Hakîm Ata)",
-    "level": "A2",
-    "baseFontSize": 12,
-    "pages": [
-      {
-        "id": 1,
-        "type": "story",
-        "title": "Who Was Ahmed Yesevî?",
-        "image": "",
-        "audioUrl": "",
-        "content": "Ahmed Yesevî was the first great Sufi poet to write in Turkish. His poems are called ‘hikmet’ (wisdom). Sufis try to be very close to Allah. They live a simple life and remember Allah all the time. They learn from a wise teacher how to behave well. Ahmed Yesevî was also a wise teacher and started the Yesevî Sufi School. His school wanted to teach Islam and Sufism to the Turkish people. He is also called Pîr-i Turkistan. The Persian word ‘pîr’ means an elder or a guide. This guide helps people to be good people in this life and find peace after death. He was a very important teacher in Turkish Islamic culture.",
-        "vocabulary": [
-          {
-            "word": "Sufi poet",
-            "definition": "A poet who writes about being close to Allah."
-          },
-          {
-            "word": "wisdom",
-            "definition": "Deep knowledge and good judgment."
-          },
-          {
-            "word": "close to",
-            "definition": "Near; with a strong connection."
-          },
-          {
-            "word": "behave well",
-            "definition": "Act in a good and polite way."
-          },
-          {
-            "word": "guide",
-            "definition": "A person who shows others the right way."
-          },
-          {
-            "word": "find peace",
-            "definition": "Feel calm and happy."
-          }
-        ],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h1a",
-            "x": 30,
-            "y": 40,
-            "title": "Hikmet",
-            "description": "Ahmed Yesevî’s poems are called ‘hikmet’, which means wisdom."
-          },
-          {
-            "id": "yesevi-a2-en-h1b",
-            "x": 70,
-            "y": 45,
-            "title": "Pîr-i Turkistan",
-            "description": "He is also called Pîr-i Turkistan. ‘Pîr’ means an elder or a guide."
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-1",
-            "type": "multiple-choice",
-            "title": "The First Great Sufi Poet",
-            "instructions": "Choose the answer from Chapter 1.",
-            "question": "What was Ahmed Yesevî the first to do?",
-            "options": [
-              "He was the first great Sufi poet to write in Turkish.",
-              "He was the first sultan of the Turks.",
-              "He was the first to build a mosque."
-            ],
-            "correctAnswer": 0,
-            "explanation": "Chapter 1: “Ahmed Yesevî was the first great Sufi poet to write in Turkish.”",
-            "feedback": {
-              "correct": "Correct. The first great Sufi poet in Turkish.",
-              "incorrect": "Read the first sentence."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-1-called",
-            "type": "multiple-choice",
-            "title": "Look: His Poems Are Called …",
-            "instructions": "Read the sentence from Chapter 1. Then choose the answer.",
-            "question": "“His poems are called ‘hikmet’ (wisdom).” What does “are called” tell us?",
-            "options": ["the name of his poems", "the place of his poems", "the number of his poems"],
-            "correctAnswer": 0,
-            "explanation": "We use “is / are called” to give the name of something.",
-            "feedback": {
-              "correct": "Correct. It gives the name.",
-              "incorrect": "What is the name of his poems?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-1-words",
-            "type": "word-bank",
-            "title": "Practise: Names and Meanings",
-            "instructions": "Fill each gap from the word bank. Two words are not needed.",
-            "question": "How do we explain words?",
-            "fillBlanksText": "His poems are [blank] ‘hikmet’. He is also [blank] Pîr-i Turkistan. The Persian word ‘pîr’ [blank] an elder or a guide.",
-            "wordBank": ["called", "called", "means", "mean", "calls"],
-            "correctAnswer": ["called", "called", "means"],
-            "explanation": "Use “is / are called” for a name. Use “means” (with -s) to explain one word.",
-            "feedback": {
-              "correct": "Well done. Called, called, means.",
-              "incorrect": "Is it a name or a meaning?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-1-my-name",
-            "type": "reflection",
-            "title": "Use: Names and Meanings",
-            "instructions": "Write three sentences about a name you know.",
-            "question": "What is it called? What does it mean?",
-            "correctAnswer": null,
-            "explanation": "Example: “My little sister is called Nur. The name means ‘light’. I like this name because it is short and beautiful.”",
-            "feedback": {
-              "correct": "Check: is called, means and because.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say a name.",
-                "mode": "Individual",
-                "example": "My town is called …"
-              },
-              {
-                "question": "Say what the name means.",
-                "mode": "Individual",
-                "example": "The name means …"
-              },
-              {
-                "question": "Say why you like it.",
-                "mode": "Pair",
-                "example": "I like this name because …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "find",
-          "question": "Find it fast: What are Ahmed Yesevî’s poems called?",
-          "options": ["hikmet", "dîvân", "pîr"],
-          "answer": 0,
-          "quote": "His poems are called ‘hikmet’ (wisdom)."
-        },
-        "iCan": [
-          "I can say who Ahmed Yesevî was.",
-          "I can explain what Sufis try to do.",
-          "I can use is called and means to explain words."
-        ]
-      },
-      {
-        "id": 2,
-        "type": "story",
-        "title": "Childhood and Teachers",
-        "image": "",
-        "audioUrl": "",
-        "content": "Historians say that he was born in East Turkestan in the second half of the 11th century. When he was young, he moved to the city of Yesi in Turkestan. Today, the city of Yesi is in Kazakhstan. Ahmed Yesevî studied with Arslan Baba, a wise teacher, and got a good education. He grew up in Turkestan. At that time, Turkestan was a center for education and science. He lived during the Karakhanid period (840–1212).\n\nSome time after Arslan Baba’s death, he traveled to Bukhara. Today, Bukhara is a famous city in Uzbekistan. It was one of the important Islamic centers at that time. There, he learned from great teachers and Sufi masters. They guided him in the Sufi way. After his masters died, he stayed in that region for some time. Then, he returned to Yesi and guided people there until he died in 1166.",
-        "vocabulary": [
-          {
-            "word": "wise",
-            "definition": "Able to make good choices because you know a lot."
-          },
-          {
-            "word": "masters",
-            "definition": "Great teachers of a skill or a way of life."
-          },
-          {
-            "word": "death",
-            "definition": "The end of a person’s life."
-          }
-        ],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h2a",
-            "x": 30,
-            "y": 40,
-            "title": "Yesi",
-            "description": "When he was young, Ahmed Yesevî moved to the city of Yesi in Turkestan. Today, Yesi is in Kazakhstan."
-          },
-          {
-            "id": "yesevi-a2-en-h2b",
-            "x": 70,
-            "y": 45,
-            "title": "Bukhara",
-            "description": "Bukhara was one of the important Islamic centers at that time."
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-2",
-            "type": "sequencing",
-            "title": "His Life in Order",
-            "instructions": "Put the events in order.",
-            "question": "What happened first, next and last?",
-            "sequencingItems": [
-              {
-                "id": "1",
-                "text": "Ahmed Yesevî was born in East Turkestan."
-              },
-              {
-                "id": "2",
-                "text": "Ahmed Yesevî moved to Yesi and studied with Arslan Baba."
-              },
-              {
-                "id": "3",
-                "text": "Ahmed Yesevî traveled to Bukhara and learned from great teachers."
-              },
-              {
-                "id": "4",
-                "text": "Ahmed Yesevî returned to Yesi and guided people there."
-              }
-            ],
-            "correctAnswer": ["1", "2", "3", "4"],
-            "explanation": "Chapter 2 tells his life from East Turkestan to Yesi, Bukhara and Yesi again.",
-            "feedback": {
-              "correct": "Correct. You followed his life.",
-              "incorrect": "Follow the chapter from the start."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-2-when",
-            "type": "multiple-choice",
-            "title": "Look: When He Was Young …",
-            "instructions": "Read the sentence from Chapter 2. Then choose the answer.",
-            "question": "“When he was young, he moved to the city of Yesi in Turkestan.” What does “When he was young” tell us?",
-            "options": ["the time of the move", "the reason for the move", "the place of the move"],
-            "correctAnswer": 0,
-            "explanation": "“When + past simple” tells us the time of another event in the past.",
-            "feedback": {
-              "correct": "Correct. The time.",
-              "incorrect": "When did he move?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-2-order",
-            "type": "choose-form",
-            "title": "Practise: When, After, Then",
-            "instructions": "Choose the correct word for each sentence from Chapter 2.",
-            "question": "Which word fits?",
-            "formChoices": [
-              {
-                "sentence": "[choice] he was young, he moved to the city of Yesi.",
-                "options": ["When", "Then", "Until"],
-                "answer": 0
-              },
-              {
-                "sentence": "[choice] his masters died, he stayed in that region for some time.",
-                "options": ["After", "Then", "Before"],
-                "answer": 0
-              },
-              {
-                "sentence": "[choice], he returned to Yesi and guided people there.",
-                "options": ["Then", "When", "After"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "“When” and “after” start a time part of a sentence. “Then” starts the next event.",
-            "feedback": {
-              "correct": "Well done. When, After, Then.",
-              "incorrect": "Which word starts the next event?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-2-my-life",
-            "type": "reflection",
-            "title": "Use: My Life Story",
-            "instructions": "Write three sentences about your life with when, after and then.",
-            "question": "Where did you live? Where did you go to school?",
-            "correctAnswer": null,
-            "explanation": "Example: “When I was six, I started school in Kayseri. After two years, my family moved to Konya. Then, I made many new friends at my new school.”",
-            "feedback": {
-              "correct": "Check: when, after and then.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Use when.",
-                "mode": "Individual",
-                "example": "When I was …, I …"
-              },
-              {
-                "question": "Use after.",
-                "mode": "Individual",
-                "example": "After …, I …"
-              },
-              {
-                "question": "Use then.",
-                "mode": "Pair",
-                "example": "Then, …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "find",
-          "question": "Find it fast: When did Ahmed Yesevî die?",
-          "options": ["in 1166", "in 1212", "in 840"],
-          "answer": 0,
-          "quote": "until he died in 1166"
-        },
-        "iCan": [
-          "I can describe Ahmed Yesevî’s life in order.",
-          "I can name the places where he lived and studied.",
-          "I can use when, after and then to tell a life story."
-        ]
-      },
-      {
-        "id": 3,
-        "type": "story",
-        "title": "Words That Won Hearts",
-        "image": "",
-        "audioUrl": "",
-        "content": "During this time, he became famous among the Turkic people near Tashkent and along the Syr Darya River. He won the hearts of the people because he used simple language and spoke words of wisdom (hikmet). So, what is wisdom (hikmet)?",
-        "vocabulary": [],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h3a",
-            "x": 30,
-            "y": 40,
-            "title": "Tashkent",
-            "description": "He became famous among the Turkic people near Tashkent."
-          },
-          {
-            "id": "yesevi-a2-en-h3b",
-            "x": 70,
-            "y": 45,
-            "title": "The Syr Darya River",
-            "description": "He also became famous along the Syr Darya River."
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-3",
-            "type": "true-false",
-            "title": "Simple Language",
-            "instructions": "Read the statement. Is it true or false?",
-            "question": "Ahmed Yesevî used very difficult language.",
-            "correctAnswer": false,
-            "explanation": "Chapter 3: “He won the hearts of the people because he used simple language and spoke words of wisdom (hikmet).”",
-            "feedback": {
-              "correct": "Correct. He used simple language.",
-              "incorrect": "Read the second sentence."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-3-because",
-            "type": "multiple-choice",
-            "title": "Look: He Won the Hearts … Because …",
-            "instructions": "Read the sentence from Chapter 3. Then choose the answer.",
-            "question": "“He won the hearts of the people because he used simple language.” What does the part after “because” give?",
-            "options": ["the reason", "the time", "the place"],
-            "correctAnswer": 0,
-            "explanation": "“Because” gives a reason. Why did people love him? Because he used simple language.",
-            "feedback": {
-              "correct": "Correct. The reason.",
-              "incorrect": "Why did he win their hearts?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-3-reasons",
-            "type": "choose-form",
-            "title": "Practise: Because or So?",
-            "instructions": "Choose the correct word for each sentence.",
-            "question": "Which word fits?",
-            "formChoices": [
-              {
-                "sentence": "People loved him [choice] he used simple language.",
-                "options": ["because", "so", "but"],
-                "answer": 0
-              },
-              {
-                "sentence": "He used simple language, [choice] people understood him.",
-                "options": ["so", "because", "until"],
-                "answer": 0
-              },
-              {
-                "sentence": "He spoke words of wisdom, [choice] he became famous.",
-                "options": ["so", "because", "when"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "“Because” gives a reason. “So” gives a result.",
-            "feedback": {
-              "correct": "Well done. Because, so, so.",
-              "incorrect": "Is it a reason or a result?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-3-good-speaker",
-            "type": "reflection",
-            "title": "Use: A Good Speaker",
-            "instructions": "Tell your partner about a person who speaks well.",
-            "question": "Why do people like listening to this person?",
-            "correctAnswer": null,
-            "explanation": "Example: “My grandfather speaks very well. People like him because he tells short and wise stories. He uses simple words, so even small children understand him.”",
-            "feedback": {
-              "correct": "Check: because and so.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say who the person is.",
-                "mode": "Pair",
-                "example": "My … speaks very well."
-              },
-              {
-                "question": "Give a reason with because.",
-                "mode": "Pair",
-                "example": "People like him / her because …"
-              },
-              {
-                "question": "Give a result with so.",
-                "mode": "Pair",
-                "example": "He / She uses simple words, so …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "guess",
-          "question": "Guess first: Why did the people love Ahmed Yesevî?",
-          "options": ["He used simple language.", "He was very rich.", "He was a king."],
-          "answer": 0,
-          "quote": "He won the hearts of the people because he used simple language and spoke words of wisdom (hikmet)."
-        },
-        "iCan": ["I can say where Ahmed Yesevî became famous.", "I can explain why people loved him.", "I can use because to give reasons."]
-      },
-      {
-        "id": 4,
-        "type": "story",
-        "title": "What Is Wisdom?",
-        "image": "",
-        "audioUrl": "",
-        "content": "Wisdom helps us understand the reason and purpose of our actions. Without it, rules and duties are just empty tasks.\n\nLaw and rules answer the questions ‘What?’ and ‘How?’, but wisdom answers the question ‘Why?’ Knowing our tasks and how to do them is important. But ‘Why should I do it?’ is the most important question.\n\nOur actions only have a real meaning when we know the purpose. All rules and duties are really important because of wisdom.",
-        "vocabulary": [
-          {
-            "word": "reason",
-            "definition": "Why something happens or is done."
-          },
-          {
-            "word": "purpose",
-            "definition": "The aim of an action."
-          },
-          {
-            "word": "duties",
-            "definition": "Things you must do."
-          },
-          {
-            "word": "empty tasks",
-            "definition": "Jobs done without any meaning."
-          },
-          {
-            "word": "rules",
-            "definition": "Things that tell you what you must or must not do."
-          },
-          {
-            "word": "meaning",
-            "definition": "What something means."
-          }
-        ],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h4a",
-            "x": 30,
-            "y": 40,
-            "title": "Why?",
-            "description": "Wisdom answers the question ‘Why?’"
-          },
-          {
-            "id": "yesevi-a2-en-h4b",
-            "x": 70,
-            "y": 45,
-            "title": "What? How?",
-            "description": "Law and rules answer the questions ‘What?’ and ‘How?’"
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-4",
-            "type": "drag-drop",
-            "title": "Rules or Wisdom?",
-            "instructions": "Sort the questions into two groups.",
-            "question": "Which questions does each answer?",
-            "dragDropGroups": [
-              {
-                "group": "Rules",
-                "items": ["What?", "How?"]
-              },
-              {
-                "group": "Wisdom",
-                "items": ["Why?"]
-              }
-            ],
-            "correctAnswer": {
-              "Rules": ["What?", "How?"],
-              "Wisdom": ["Why?"]
-            },
-            "explanation": "Chapter 4: “Law and rules answer the questions ‘What?’ and ‘How?’, but wisdom answers the question ‘Why?’”",
-            "feedback": {
-              "correct": "Correct. Rules: What and How. Wisdom: Why.",
-              "incorrect": "Read the second paragraph."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-4-without",
-            "type": "multiple-choice",
-            "title": "Look: Without It …",
-            "instructions": "Read the sentence from Chapter 4. Then choose the answer.",
-            "question": "“Without it, rules and duties are just empty tasks.” What does “without it” mean here?",
-            "options": ["if there is no wisdom", "if there are no rules", "if there is no teacher"],
-            "correctAnswer": 0,
-            "explanation": "“Without + noun” means “if there is no …”. Here “it” is wisdom.",
-            "feedback": {
-              "correct": "Correct. If there is no wisdom.",
-              "incorrect": "What does “it” mean?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-4-linkers",
-            "type": "choose-form",
-            "title": "Practise: But, Only … When, Because Of",
-            "instructions": "Choose the correct word for each sentence from Chapter 4.",
-            "question": "Which word fits?",
-            "formChoices": [
-              {
-                "sentence": "Rules answer “What?” and “How?”, [choice] wisdom answers “Why?”.",
-                "options": ["but", "so", "because"],
-                "answer": 0
-              },
-              {
-                "sentence": "Our actions only have a real meaning [choice] we know the purpose.",
-                "options": ["when", "but", "so"],
-                "answer": 0
-              },
-              {
-                "sentence": "All rules and duties are really important because [choice] wisdom.",
-                "options": ["of", "to", "for"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "“But” shows something different. “Only … when” gives a condition. “Because of + noun” gives a reason.",
-            "feedback": {
-              "correct": "Well done. But, when, of.",
-              "incorrect": "Check the contrast, the condition and the reason."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-4-why",
-            "type": "reflection",
-            "title": "Use: Why Do We Do It?",
-            "instructions": "Choose one rule and explain why it is important.",
-            "question": "What is the rule? Why do we follow it?",
-            "correctAnswer": null,
-            "explanation": "Example: “At school, we wash our hands before lunch. We do it because we want to stay healthy. Without this rule, many students would get sick.”",
-            "feedback": {
-              "correct": "Check: the rule, because and without.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say the rule.",
-                "mode": "Pair",
-                "example": "At school, we …"
-              },
-              {
-                "question": "Say why we follow it.",
-                "mode": "Pair",
-                "example": "We do it because …"
-              },
-              {
-                "question": "Say what happens without it.",
-                "mode": "Pair",
-                "example": "Without this rule, …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "guess",
-          "question": "Guess first: Which question does wisdom answer?",
-          "options": ["Why?", "Where?", "When?"],
-          "answer": 0,
-          "quote": "wisdom answers the question Why?"
-        },
-        "iCan": [
-          "I can explain what wisdom is in simple words.",
-          "I can say which questions rules answer and which question wisdom answers.",
-          "I can use without, but and only … when."
-        ]
-      },
-      {
-        "id": 5,
-        "type": "story",
-        "title": "The Child Who Respected the Qur’an",
-        "image": "",
-        "audioUrl": "",
-        "content": "Turkic people in many places, from Anatolia to the Balkans, deeply love Ahmed Yesevî. Today, there are many beautiful stories about his life.\n\nHere’s one example:\n\nAccording to a famous story, one day Ahmed Yesevî was sitting in front of his school. He saw a group of children walking by. They were going to the mosque to study the Qur’an. Most of them were carrying their Qur’ans in bags on their shoulders. However, one child was carrying the Qur’an on top of his head to show great respect. Ahmed Yesevî watched this with a warm smile.\n\nWhen the same child was coming back from class, he walked backwards. He did not want to turn his back on his teacher. Ahmed Yesevî saw this and understood the beautiful meaning in the child’s behavior. He told the boy, “My son! Ask your parents for permission and come to my lessons.” The child got permission from his family and came to Yesevî’s school. For many years, he studied there. He was a very good student and became closer to Allah. This kid’s name was Süleyman.",
-        "vocabulary": [
-          {
-            "word": "mosque",
-            "definition": "A building where Muslims pray."
-          },
-          {
-            "word": "warm smile",
-            "definition": "A kind and friendly smile."
-          },
-          {
-            "word": "turn his back",
-            "definition": "Stand with his back toward someone."
-          },
-          {
-            "word": "permission",
-            "definition": "When someone says you can do something."
-          },
-          {
-            "word": "became closer",
-            "definition": "Came nearer; made a stronger connection."
-          }
-        ],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h5a",
-            "x": 30,
-            "y": 40,
-            "title": "The Qur’an on His Head",
-            "description": "One child was carrying the Qur’an on top of his head to show great respect."
-          },
-          {
-            "id": "yesevi-a2-en-h5b",
-            "x": 70,
-            "y": 45,
-            "title": "Walking Backwards",
-            "description": "The child walked backwards because he did not want to turn his back to his teacher."
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-5",
-            "type": "sequencing",
-            "title": "The Story in Order",
-            "instructions": "Put the events of the story in order.",
-            "question": "What happened first, next and last?",
-            "sequencingItems": [
-              {
-                "id": "1",
-                "text": "Ahmed Yesevî saw a group of children walking to the mosque."
-              },
-              {
-                "id": "2",
-                "text": "One child was carrying the Qur’an on top of his head."
-              },
-              {
-                "id": "3",
-                "text": "The same child walked backwards on his way back."
-              },
-              {
-                "id": "4",
-                "text": "Ahmed Yesevî invited the child to his lessons."
-              }
-            ],
-            "correctAnswer": ["1", "2", "3", "4"],
-            "explanation": "Chapter 5 tells the story step by step: the children, the Qur’an on his head, walking backwards and the invitation.",
-            "feedback": {
-              "correct": "Correct. Each event led to the next.",
-              "incorrect": "Follow the chapter from the third paragraph."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-5-past-continuous",
-            "type": "multiple-choice",
-            "title": "Look: He Was Sitting …",
-            "instructions": "Read the sentence from Chapter 5. Then choose the answer.",
-            "question": "“One day Ahmed Yesevî was sitting in front of his school. He saw a group of children walking by.” What does “was sitting” show?",
-            "options": [
-              "an action in progress when something else happened",
-              "an action that happens every day",
-              "an action in the future"
-            ],
-            "correctAnswer": 0,
-            "explanation": "“Was / were + -ing” (past continuous) shows an action in progress in the past. Another short action (he saw) happened during it.",
-            "feedback": {
-              "correct": "Correct. An action in progress.",
-              "incorrect": "What was he doing when he saw the children?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-5-story",
-            "type": "word-bank",
-            "title": "Practise: Tell the Story",
-            "instructions": "Fill each gap from the word bank. Two words are not needed.",
-            "question": "How does the story go?",
-            "fillBlanksText": "The children [blank] going to the mosque. Most of them [blank] carrying their Qur’ans in bags. One child [blank] carrying the Qur’an on top of his head.",
-            "wordBank": ["were", "were", "was", "is", "are"],
-            "correctAnswer": ["were", "were", "was"],
-            "explanation": "Use “were” with plural subjects and “was” with one person in the past continuous.",
-            "feedback": {
-              "correct": "Well done. Were, were, was.",
-              "incorrect": "Is the subject one person or many?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-5-respect",
-            "type": "reflection",
-            "title": "Use: Showing Respect",
-            "instructions": "Write three sentences about how you show respect.",
-            "question": "How do you show respect to books, teachers or elders?",
-            "correctAnswer": null,
-            "explanation": "Example: “I keep my books clean and never put them on the floor. When my grandfather comes into the room, I stand up. Respect is important because it makes people feel valued.”",
-            "feedback": {
-              "correct": "Check: two examples and because.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say how you show respect to a book.",
-                "mode": "Individual",
-                "example": "I …"
-              },
-              {
-                "question": "Say how you show respect to a teacher or elder.",
-                "mode": "Individual",
-                "example": "When my teacher …, I …"
-              },
-              {
-                "question": "Say why respect is important.",
-                "mode": "Pair",
-                "example": "Respect is important because …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "guess",
-          "question": "Guess first: How did one child carry his Qur’an?",
-          "options": ["on top of his head", "in a bag on his shoulder", "in his hand"],
-          "answer": 0,
-          "quote": "one child was carrying the Qur’an on top of his head to show great respect."
-        },
-        "iCan": [
-          "I can retell the story of the child who respected the Qur’an.",
-          "I can explain how the child showed respect.",
-          "I can use was / were + -ing for actions in progress in the past."
-        ]
-      },
-      {
-        "id": 6,
-        "type": "story",
-        "title": "Wood in the Rain",
-        "image": "",
-        "audioUrl": "",
-        "content": "One day, Ahmed Yesevî sent Süleyman and his friends to get wood from the fields. The school needed this wood to cook food for the dervishes, students, and guests. On their way back, it started to rain. Süleyman knew that they needed dry wood to cook the food, so he wanted to keep it dry. He took off his coat and wrapped it around his wood. When the children came back to the school, all the other wood was wet and did not burn. However, Süleyman’s wood was dry and burned easily. Ahmed Yesevî saw the boy’s great respect and love for his duty. He told him, “My son! You did this with a wise heart. From now on, your name is Hakîm Süleyman (Süleyman the Wise).”",
-        "vocabulary": [
-          {
-            "word": "took off",
-            "definition": "Removed a piece of clothing."
-          },
-          {
-            "word": "wrapped",
-            "definition": "Covered something by putting something around it."
-          },
-          {
-            "word": "duty",
-            "definition": "Something you must do."
-          },
-          {
-            "word": "respect",
-            "definition": "A feeling that someone or something is important."
-          }
-        ],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h6a",
-            "x": 30,
-            "y": 40,
-            "title": "The Rain",
-            "description": "On their way back, it started to rain."
-          },
-          {
-            "id": "yesevi-a2-en-h6b",
-            "x": 70,
-            "y": 45,
-            "title": "Dry Wood",
-            "description": "Süleyman’s wood was dry and burned easily."
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-6",
-            "type": "true-false",
-            "title": "The Other Wood",
-            "instructions": "Read the statement. Is it true or false?",
-            "question": "All the wood was dry when the children came back.",
-            "correctAnswer": false,
-            "explanation": "Chapter 6: “When the children came back to the school, all the other wood was wet and did not burn. However, Süleyman’s wood was dry and burned easily.”",
-            "feedback": {
-              "correct": "Correct. Only Süleyman’s wood was dry.",
-              "incorrect": "Read the middle of the chapter."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-6-however",
-            "type": "multiple-choice",
-            "title": "Look: However, Süleyman’s Wood …",
-            "instructions": "Read the sentences from Chapter 6. Then choose the answer.",
-            "question": "“All the other wood was wet and did not burn. However, Süleyman’s wood was dry and burned easily.” What does “However” show?",
-            "options": ["something different from the sentence before", "the reason for the rain", "the time of the story"],
-            "correctAnswer": 0,
-            "explanation": "“However” starts a sentence that is different from the one before. The other wood was wet; Süleyman’s wood was dry.",
-            "feedback": {
-              "correct": "Correct. Something different.",
-              "incorrect": "Compare the two sentences."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-6-linkers",
-            "type": "choose-form",
-            "title": "Practise: So, However, From Now On",
-            "instructions": "Choose the correct words for each sentence from Chapter 6.",
-            "question": "Which words fit?",
-            "formChoices": [
-              {
-                "sentence": "Süleyman knew that they needed dry wood, [choice] he wanted to keep it dry.",
-                "options": ["so", "however", "because"],
-                "answer": 0
-              },
-              {
-                "sentence": "All the other wood was wet. [choice], Süleyman’s wood was dry.",
-                "options": ["However", "So", "Because"],
-                "answer": 0
-              },
-              {
-                "sentence": "“[choice], your name is Hakîm Süleyman.”",
-                "options": ["From now on", "Before", "Until"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "“So” gives a result. “However” shows something different. “From now on” means starting now and for the future.",
-            "feedback": {
-              "correct": "Well done. So, However, From now on.",
-              "incorrect": "Is it a result, something different or a time?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-6-my-duty",
-            "type": "reflection",
-            "title": "Use: A Job I Do Well",
-            "instructions": "Write three sentences about a job you do carefully.",
-            "question": "What is the job? How do you do it well?",
-            "correctAnswer": null,
-            "explanation": "Example: “At home, my job is to water the plants. I want them to stay healthy, so I check the soil every morning. Sometimes I am very busy. However, I never forget the plants.”",
-            "feedback": {
-              "correct": "Check: so, however and a clear job.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say the job.",
-                "mode": "Individual",
-                "example": "At home, my job is to …"
-              },
-              {
-                "question": "Say how you do it carefully, with so.",
-                "mode": "Individual",
-                "example": "I want …, so I …"
-              },
-              {
-                "question": "Say what happens, with however.",
-                "mode": "Pair",
-                "example": "Sometimes …. However, …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "guess",
-          "question": "Guess first: What did Süleyman do to keep his wood dry?",
-          "options": ["He wrapped his coat around it.", "He ran home quickly.", "He hid under a tree."],
-          "answer": 0,
-          "quote": "He took off his coat and wrapped it around his wood."
-        },
-        "iCan": [
-          "I can retell the story of the wood in the rain.",
-          "I can explain why Süleyman got the name ‘the Wise’.",
-          "I can use so, however and from now on."
-        ]
-      },
-      {
-        "id": 7,
-        "type": "story",
-        "title": "Hakîm Ata of Khwarazm",
-        "image": "",
-        "audioUrl": "",
-        "content": "Süleyman learned many lessons from his teacher and grew up under his guidance. Later, people knew him by the name Hakîm Ata. After finishing his Sufi education, Hakîm Ata left the Yesi region and moved to Khwarazm. Today, this place is in Uzbekistan and Turkmenistan. There, he taught and guided people. Just like his master Ahmed Yesevî, Hakîm Ata also wrote poems in Turkish.",
-        "vocabulary": [
-          {
-            "word": "education",
-            "definition": "Learning at school or from a teacher."
-          },
-          {
-            "word": "region",
-            "definition": "An area of a country or of the world."
-          },
-          {
-            "word": "poems",
-            "definition": "Pieces of writing with short lines, often with rhyme."
-          }
-        ],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h7a",
-            "x": 30,
-            "y": 40,
-            "title": "Khwarazm",
-            "description": "Hakîm Ata moved to Khwarazm. Today, this place is in Uzbekistan and Turkmenistan."
-          },
-          {
-            "id": "yesevi-a2-en-h7b",
-            "x": 70,
-            "y": 45,
-            "title": "Poems in Turkish",
-            "description": "Just like his master Ahmed Yesevî, Hakîm Ata also wrote poems in Turkish."
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-7",
-            "type": "multiple-choice",
-            "title": "His New Name",
-            "instructions": "Choose the answer from Chapter 7.",
-            "question": "What name did people know Süleyman by later?",
-            "options": ["Hakîm Ata", "Arslan Baba", "Pîr-i Turkistan"],
-            "correctAnswer": 0,
-            "explanation": "Chapter 7: “Later, people knew him by the name Hakîm Ata.”",
-            "feedback": {
-              "correct": "Correct. Hakîm Ata.",
-              "incorrect": "Read the second sentence."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-7-after-ing",
-            "type": "multiple-choice",
-            "title": "Look: After Finishing …",
-            "instructions": "Read the sentence from Chapter 7. Then choose the answer.",
-            "question": "“After finishing his Sufi education, Hakîm Ata left the Yesi region.” What happened first?",
-            "options": ["He finished his Sufi education.", "He left the Yesi region.", "He wrote poems."],
-            "correctAnswer": 0,
-            "explanation": "“After + -ing” shows the first action. He finished his education first, then he left.",
-            "feedback": {
-              "correct": "Correct. He finished his education first.",
-              "incorrect": "Which action came first?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-7-forms",
-            "type": "choose-form",
-            "title": "Practise: After, Just Like, Under",
-            "instructions": "Choose the correct word for each sentence from Chapter 7.",
-            "question": "Which word fits?",
-            "formChoices": [
-              {
-                "sentence": "[choice] finishing his Sufi education, Hakîm Ata left the Yesi region.",
-                "options": ["After", "Before", "Until"],
-                "answer": 0
-              },
-              {
-                "sentence": "[choice] his master Ahmed Yesevî, Hakîm Ata also wrote poems in Turkish.",
-                "options": ["Just like", "Unlike", "Because"],
-                "answer": 0
-              },
-              {
-                "sentence": "Süleyman grew up [choice] his teacher’s guidance.",
-                "options": ["under", "on", "over"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "“After + -ing” shows the first action. “Just like” shows that two people are the same in some way. We say “under someone’s guidance”.",
-            "feedback": {
-              "correct": "Well done. After, Just like, under.",
-              "incorrect": "Check the time word, the comparison and the preposition."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-7-like-teacher",
-            "type": "reflection",
-            "title": "Use: Just Like My Teacher",
-            "instructions": "Tell your partner how you are like an older person.",
-            "question": "What do you do just like them?",
-            "correctAnswer": null,
-            "explanation": "Example: “My older brother is a good football player. Just like him, I practice every afternoon. After learning a new trick, I show it to my friends.”",
-            "feedback": {
-              "correct": "Check: just like and after + -ing.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say who the person is.",
-                "mode": "Pair",
-                "example": "My … is a good …"
-              },
-              {
-                "question": "Use just like.",
-                "mode": "Pair",
-                "example": "Just like him / her, I …"
-              },
-              {
-                "question": "Use after + -ing.",
-                "mode": "Pair",
-                "example": "After learning …, I …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "find",
-          "question": "Find it fast: Where is Khwarazm today?",
-          "options": ["in Uzbekistan and Turkmenistan", "in Kazakhstan", "in Anatolia"],
-          "answer": 0,
-          "quote": "Today, this place is in Uzbekistan and Turkmenistan."
-        },
-        "iCan": [
-          "I can say what Süleyman did after his Sufi education.",
-          "I can compare Hakîm Ata with his master.",
-          "I can use after + -ing and just like."
-        ]
-      },
-      {
-        "id": 8,
-        "type": "story",
-        "title": "Words of Hakîm Ata",
-        "image": "",
-        "audioUrl": "",
-        "content": "Hakîm Ata is not as famous as his teacher Ahmed Yesevî. But he is one of the first people to teach Islam and good manners to the Turks. When Turks first became Muslim, he helped them with his wise words. People know him for his famous words: “See every visitor as Khizr and see every night as Laylat al-Qadr.” (Her geleni Hızır, her geceyi Kadir bil). He also has beautiful words about being humble: “Others are wheat, we are chaff; others are good, we are bad.” (Başkası buğday biz saman, başkası yahşi biz yaman).",
-        "vocabulary": [],
-        "hotspots": [
-          {
-            "id": "yesevi-a2-en-h8a",
-            "x": 30,
-            "y": 40,
-            "title": "Every Visitor",
-            "description": "Hakîm Ata said: “See every visitor as Khizr and see every night as Laylat al-Qadr.”"
-          },
-          {
-            "id": "yesevi-a2-en-h8b",
-            "x": 70,
-            "y": 45,
-            "title": "Being Humble",
-            "description": "Hakîm Ata has beautiful words about being humble."
-          }
-        ],
-        "exercises": [
-          {
-            "id": "yesevi-a2-quick-8",
-            "type": "true-false",
-            "title": "As Famous As His Teacher?",
-            "instructions": "Read the statement. Is it true or false?",
-            "question": "Hakîm Ata is as famous as his teacher Ahmed Yesevî.",
-            "correctAnswer": false,
-            "explanation": "Chapter 8: “Hakîm Ata is not as famous as his teacher Ahmed Yesevî.”",
-            "feedback": {
-              "correct": "Correct. He is not as famous as his teacher.",
-              "incorrect": "Read the first sentence."
-            }
-          }
-        ],
-        "languageFocusExercises": [
-          {
-            "id": "yesevi-a2-language-8-not-as",
-            "type": "multiple-choice",
-            "title": "Look: Not As Famous As …",
-            "instructions": "Read the sentence from Chapter 8. Then choose the answer.",
-            "question": "“Hakîm Ata is not as famous as his teacher Ahmed Yesevî.” What does this mean?",
-            "options": [
-              "Ahmed Yesevî is more famous than Hakîm Ata.",
-              "Hakîm Ata is more famous than Ahmed Yesevî.",
-              "They are not famous at all."
-            ],
-            "correctAnswer": 0,
-            "explanation": "“Not as + adjective + as” means “less … than”. Ahmed Yesevî is more famous.",
-            "feedback": {
-              "correct": "Correct. Ahmed Yesevî is more famous.",
-              "incorrect": "Who is more famous?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-8-forms",
-            "type": "choose-form",
-            "title": "Practise: As … As, One of the First, See … As",
-            "instructions": "Choose the correct word for each sentence from Chapter 8.",
-            "question": "Which word fits?",
-            "formChoices": [
-              {
-                "sentence": "Hakîm Ata is not as famous [choice] his teacher.",
-                "options": ["as", "than", "like"],
-                "answer": 0
-              },
-              {
-                "sentence": "He is one of the first [choice] to teach Islam and good manners to the Turks.",
-                "options": ["people", "person", "peoples"],
-                "answer": 0
-              },
-              {
-                "sentence": "See every visitor [choice] Khizr.",
-                "options": ["as", "like as", "for"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "We say “not as … as”, “one of the first + plural noun” and “see someone as …”.",
-            "feedback": {
-              "correct": "Well done. As, people, as.",
-              "incorrect": "Check the comparison, the plural noun and see … as."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-8-guests",
-            "type": "reflection",
-            "title": "Use: Welcoming a Guest",
-            "instructions": "Write three sentences about how your family welcomes guests.",
-            "question": "What do you do when a guest comes?",
-            "correctAnswer": null,
-            "explanation": "Example: “When a guest comes, we make tea and offer the best seat. I feel happy because guests bring news and stories. Hakîm Ata means that every visitor is special and we should treat them well.”",
-            "feedback": {
-              "correct": "Check: when, because and your own words.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say what your family does.",
-                "mode": "Individual",
-                "example": "When a guest comes, we …"
-              },
-              {
-                "question": "Say how you feel.",
-                "mode": "Individual",
-                "example": "I feel … because …"
-              },
-              {
-                "question": "Explain Hakîm Ata’s words in your own words.",
-                "mode": "Pair",
-                "example": "Hakîm Ata means that …"
-              }
-            ]
-          }
-        ],
-        "beforeYouRead": {
-          "kind": "find",
-          "question": "Find it fast: How should we see every visitor, according to Hakîm Ata?",
-          "options": ["as Khizr", "as a stranger", "as a king"],
-          "answer": 0,
-          "quote": "See every visitor as Khizr and see every night as Laylat al-Qadr."
-        },
-        "iCan": [
-          "I can explain why Hakîm Ata is important.",
-          "I can explain his famous words in simple English.",
-          "I can use not as … as and one of the first."
-        ],
-        "groupTask": {
-          "type": "project",
-          "title": "Our Wisdom Wall",
-          "time": "15 min",
-          "groupSize": "3–4",
-          "steps": [
-            "Choose three wise sentences from the book: one from Chapter 4, one from Chapters 5–6 and one from Chapter 8.",
-            "Write each sentence on a card and draw a small picture for it.",
-            "Under each card, write one sentence: “This means …”.",
-            "Put the cards on the wall and explain one card to the class."
-          ],
-          "share": "Each group explains one card. The class says which story in the book shows the same idea.",
-          "solo": "Make one wisdom card with a sentence from the book and write two sentences about what it means for you."
-        }
-      },
-      {
-        "id": 101,
-        "type": "map",
-        "title": "Ahmed Yesevî’s Turkestan",
-        "subtitle": "Map · Chapters 1–8",
-        "content": "",
-        "map": {
-          "baseMap": "centralAsia",
-          "home": {
-            "west": 52,
-            "east": 88,
-            "south": 35,
-            "north": 48
-          },
-          "overlays": [],
-          "features": {
-            "timeSlider": true,
-            "tour": true,
-            "challenge": true,
-            "classroom": true
-          },
-          "time": {
-            "start": 1,
-            "lastYear": 6,
-            "birth": 1,
-            "mode": "stages"
-          },
-          "legend": {},
-          "routes": [],
-          "places": [
-            {
-              "id": "eastTurkestan",
-              "entityId": "yesevi-a-east-turkestan",
-              "lon": 81,
-              "lat": 40.5,
-              "icon": "tent",
-              "tone": "place",
-              "areaRadiusKm": 380,
-              "labelSide": "bottom",
-              "name": "East Turkestan",
-              "kind": "Land",
-              "text": "Historians say that Ahmed Yesevî was born in East Turkestan in the second half of the 11th century.",
-              "teacherNote": "Chapter 2."
-            },
-            {
-              "id": "yesi",
-              "entityId": "yesevi-a-yesi",
-              "lon": 68.27,
-              "lat": 43.3,
-              "icon": "dome",
-              "tone": "place",
-              "labelSide": "right",
-              "name": "Yesi",
-              "kind": "City",
-              "text": "Ahmed Yesevî moved to Yesi and studied with Arslan Baba. Later, he returned to Yesi and guided people there until he died in 1166.",
-              "teacherNote": "Chapter 2. Today the city is called Turkestan, in Kazakhstan.",
-              "question": "When did Ahmed Yesevî die?"
-            },
-            {
-              "id": "bukhara",
-              "entityId": "yesevi-a-bukhara",
-              "lon": 64.42,
-              "lat": 39.77,
-              "icon": "dome",
-              "tone": "place",
-              "labelSide": "left",
-              "name": "Bukhara",
-              "kind": "City",
-              "text": "Some time after Arslan Baba’s death, Ahmed Yesevî traveled to Bukhara.",
-              "teacherNote": "Chapter 2. Today, Bukhara is a famous city in Uzbekistan."
-            },
-            {
-              "id": "tashkent",
-              "entityId": "yesevi-a-tashkent",
-              "lon": 69.24,
-              "lat": 41.3,
-              "icon": "city",
-              "tone": "place",
-              "labelSide": "left",
-              "name": "Tashkent",
-              "kind": "City",
-              "text": "Ahmed Yesevî became famous among the Turkic people near Tashkent and along the Syr Darya River.",
-              "teacherNote": "Chapter 3.",
-              "question": "Where did Ahmed Yesevî become famous?"
-            },
-            {
-              "id": "syrDarya",
-              "entityId": "yesevi-a-syr-darya",
-              "lon": 65.3,
-              "lat": 44.8,
-              "icon": "waves",
-              "tone": "place",
-              "labelSide": "left",
-              "name": "The Syr Darya River",
-              "kind": "River",
-              "text": "Turkic people along the Syr Darya River knew Ahmed Yesevî well.",
-              "teacherNote": "Chapter 3."
-            },
-            {
-              "id": "khwarazm",
-              "entityId": "yesevi-a-khwarazm",
-              "lon": 60.5,
-              "lat": 41.5,
-              "icon": "palm",
-              "tone": "place",
-              "areaRadiusKm": 180,
-              "labelSide": "left",
-              "name": "Khwarazm",
-              "kind": "Land",
-              "text": "After his Sufi education, Hakîm Ata left the Yesi region and moved to Khwarazm.",
-              "teacherNote": "Chapter 7. Like his master, he wrote poems in Turkish.",
-              "question": "What did Hakîm Ata write?"
-            },
-            {
-              "id": "anatolia",
-              "entityId": "yesevi-a-anatolia",
-              "lon": 33.5,
-              "lat": 39.2,
-              "icon": "mountain",
-              "tone": "place",
-              "areaRadiusKm": 400,
-              "labelSide": "bottom",
-              "name": "Anatolia",
-              "kind": "Land",
-              "text": "Turkic people in many places, from Anatolia to the Balkans, deeply love Ahmed Yesevî.",
-              "teacherNote": "Chapter 5."
-            }
-          ],
-          "towns": [],
-          "seas": [
-            {
-              "id": "aral",
-              "lon": 60,
-              "lat": 45.2,
-              "name": "Aral Sea"
-            },
-            {
-              "id": "caspian",
-              "lon": 51,
-              "lat": 41.5,
-              "name": "Caspian Sea"
-            }
-          ],
-          "timeline": [
-            {
-              "year": 1,
-              "chapter": 2,
-              "placeId": "eastTurkestan",
-              "camera": {
-                "lon": 80,
-                "lat": 40.5,
-                "zoom": 1.8
-              },
-              "scene": {
-                "kind": "dawn",
-                "placeId": "eastTurkestan"
-              },
-              "label": "Born in East Turkestan"
-            },
-            {
-              "year": 2,
-              "chapter": 2,
-              "placeId": "yesi",
-              "camera": {
-                "lon": 68.5,
-                "lat": 43,
-                "zoom": 2.4
-              },
-              "label": "Yesi and Arslan Baba"
-            },
-            {
-              "year": 3,
-              "chapter": 2,
-              "placeId": "bukhara",
-              "camera": {
-                "lon": 65,
-                "lat": 40.3,
-                "zoom": 2.4
-              },
-              "label": "Bukhara"
-            },
-            {
-              "year": 4,
-              "chapter": 3,
-              "placeId": "tashkent",
-              "camera": {
-                "lon": 68,
-                "lat": 42.4,
-                "zoom": 2.2
-              },
-              "scene": {
-                "kind": "radiate",
-                "placeId": "yesi",
-                "reach": [
-                  "tashkent",
-                  "syrDarya"
-                ]
-              },
-              "label": "Famous near Tashkent"
-            },
-            {
-              "year": 5,
-              "chapter": 5,
-              "placeId": "anatolia",
-              "camera": {
-                "lon": 45,
-                "lat": 40,
-                "zoom": 1
-              },
-              "scene": {
-                "kind": "journey",
-                "fromId": "yesi",
-                "toIds": [
-                  "anatolia"
-                ]
-              },
-              "label": "From Anatolia to the Balkans"
-            },
-            {
-              "year": 6,
-              "chapter": 7,
-              "placeId": "khwarazm",
-              "camera": {
-                "lon": 61,
-                "lat": 41.5,
-                "zoom": 2.2
-              },
-              "label": "Hakîm Ata"
-            }
-          ],
-          "challenge": [
-            {
-              "id": "yesi",
-              "lon": 68.27,
-              "lat": 43.3,
-              "radiusKm": 120,
-              "prompt": "Find Yesi."
-            },
-            {
-              "id": "bukhara",
-              "lon": 64.42,
-              "lat": 39.77,
-              "radiusKm": 120,
-              "prompt": "Find Bukhara."
-            },
-            {
-              "id": "tashkent",
-              "lon": 69.24,
-              "lat": 41.3,
-              "radiusKm": 110,
-              "prompt": "Find Tashkent."
-            },
-            {
-              "id": "khwarazm",
-              "lon": 60.5,
-              "lat": 41.5,
-              "radiusKm": 220,
-              "prompt": "Find Khwarazm."
-            }
-          ]
-        }
-      },
-      {
-        "id": 9,
-        "type": "quiz",
-        "title": "Knowledge Check",
-        "image": "",
-        "audioUrl": "",
-        "content": "Check your understanding of the complete book.",
-        "exercises": [
-          {
-            "id": "yesevi-a2-kc-1-school",
-            "type": "multiple-choice",
-            "title": "His School",
-            "instructions": "Choose the answer from the book.",
-            "question": "What did the Yesevî Sufi School want to teach?",
-            "options": ["Islam and Sufism to the Turkish people", "trade and money", "only Arabic poetry"],
-            "correctAnswer": 0,
-            "explanation": "Chapter 1: “His school wanted to teach Islam and Sufism to the Turkish people.”",
-            "feedback": {
-              "correct": "Correct. Islam and Sufism.",
-              "incorrect": "Read the middle of Chapter 1."
-            }
-          },
-          {
-            "id": "yesevi-a2-kc-2-arslan",
-            "type": "true-false",
-            "title": "Arslan Baba",
-            "instructions": "Is the sentence true or false?",
-            "question": "Ahmed Yesevî studied with Arslan Baba.",
-            "correctAnswer": true,
-            "explanation": "Chapter 2: “Ahmed Yesevî studied with Arslan Baba, a wise teacher, and got a good education.”",
-            "feedback": {
-              "correct": "Correct. He studied with Arslan Baba.",
-              "incorrect": "Read the first paragraph of Chapter 2."
-            }
-          },
-          {
-            "id": "yesevi-a2-kc-3-hearts",
-            "type": "multiple-choice",
-            "title": "Winning Hearts",
-            "instructions": "Choose the answer from the book.",
-            "question": "Why did Ahmed Yesevî win the hearts of the people?",
-            "options": ["He used simple language and spoke words of wisdom.", "He gave them money.", "He built many cities."],
-            "correctAnswer": 0,
-            "explanation": "Chapter 3: “He won the hearts of the people because he used simple language and spoke words of wisdom (hikmet).”",
-            "feedback": {
-              "correct": "Correct. Simple language and wisdom.",
-              "incorrect": "Read Chapter 3."
-            }
-          },
-          {
-            "id": "yesevi-a2-kc-4-why",
-            "type": "true-false",
-            "title": "The Most Important Question",
-            "instructions": "Is the sentence true or false?",
-            "question": "In Chapter 4, ‘Why should I do it?’ is the most important question.",
-            "correctAnswer": true,
-            "explanation": "Chapter 4: “But ‘Why should I do it?’ is the most important question.”",
-            "feedback": {
-              "correct": "Correct. ‘Why?’ is the most important.",
-              "incorrect": "Read the second paragraph of Chapter 4."
-            }
-          },
-          {
-            "id": "yesevi-a2-kc-5-backwards",
-            "type": "multiple-choice",
-            "title": "Walking Backwards",
-            "instructions": "Choose the answer from the book.",
-            "question": "Why did the child walk backwards?",
-            "options": ["He did not want to turn his back to his teacher.", "He was playing a game.", "He was afraid of the rain."],
-            "correctAnswer": 0,
-            "explanation": "Chapter 5: “He did not want to turn his back to his teacher.”",
-            "feedback": {
-              "correct": "Correct. He did not want to turn his back to his teacher.",
-              "incorrect": "Read the fourth paragraph of Chapter 5."
-            }
-          },
-          {
-            "id": "yesevi-a2-kc-6-wood",
-            "type": "true-false",
-            "title": "The Wood",
-            "instructions": "Is the sentence true or false?",
-            "question": "The school needed the wood to build a new room.",
-            "correctAnswer": false,
-            "explanation": "Chapter 6: “The school needed this wood to cook food for the dervishes, students, and guests.”",
-            "feedback": {
-              "correct": "Correct. It was for cooking food.",
-              "incorrect": "Read the beginning of Chapter 6."
-            }
-          },
-          {
-            "id": "yesevi-a2-kc-7-khwarazm",
-            "type": "multiple-choice",
-            "title": "Hakîm Ata",
-            "instructions": "Choose the answer from the book.",
-            "question": "Where did Hakîm Ata move after his Sufi education?",
-            "options": ["to Khwarazm", "to Bukhara", "to Anatolia"],
-            "correctAnswer": 0,
-            "explanation": "Chapter 7: “After finishing his Sufi education, Hakîm Ata left the Yesi region and moved to Khwarazm.”",
-            "feedback": {
-              "correct": "Correct. To Khwarazm.",
-              "incorrect": "Read Chapter 7."
-            }
-          },
-          {
-            "id": "yesevi-a2-kc-8-muslim",
-            "type": "multiple-choice",
-            "title": "Wise Words",
-            "instructions": "Choose the answer from the book.",
-            "question": "When did Hakîm Ata help the Turks with his wise words?",
-            "options": ["when Turks first became Muslim", "when the Ottomans took Istanbul", "when he was a child"],
-            "correctAnswer": 0,
-            "explanation": "Chapter 8: “When Turks first became Muslim, he helped them with his wise words.”",
-            "feedback": {
-              "correct": "Correct. When Turks first became Muslim.",
-              "incorrect": "Read the beginning of Chapter 8."
-            }
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "type": "glossary",
-        "title": "Master Glossary",
-        "content": "Review all key vocabulary from the book in one place.",
-        "image": "",
-        "vocabulary": [
-          {
-            "word": "Sufi poet",
-            "definition": "A poet who writes about being close to Allah.",
-            "partOfSpeech": "noun phrase",
-            "pronunciation": "/ˈsuːfi ˈpoʊət/",
-            "category": "Spiritual Life",
-            "level": "A2",
-            "chapter": 1,
-            "chapterTitle": "Who Was Ahmed Yesevî?",
-            "storyExample": "Ahmed Yesevî was the first great Sufi poet to write in Turkish."
-          },
-          {
-            "word": "wisdom",
-            "definition": "Deep knowledge and good judgment.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈwɪzdəm/",
-            "category": "Thinking & Learning",
-            "level": "A2",
-            "chapter": 1,
-            "chapterTitle": "Who Was Ahmed Yesevî?",
-            "storyExample": "His poems are called ‘hikmet’ (wisdom)."
-          },
-          {
-            "word": "close to",
-            "definition": "Near; with a strong connection.",
-            "partOfSpeech": "adjective phrase",
-            "pronunciation": "/kloʊs tuː/",
-            "category": "Spiritual Life",
-            "level": "A2",
-            "chapter": 1,
-            "chapterTitle": "Who Was Ahmed Yesevî?",
-            "storyExample": "Sufis try to be very close to Allah."
-          },
-          {
-            "word": "behave well",
-            "definition": "Act in a good and polite way.",
-            "partOfSpeech": "verb phrase",
-            "pronunciation": "/bɪˈheɪv wel/",
-            "category": "Values & Society",
-            "level": "A2",
-            "chapter": 1,
-            "chapterTitle": "Who Was Ahmed Yesevî?",
-            "storyExample": "They learn from a wise teacher how to behave well."
-          },
-          {
-            "word": "guide",
-            "definition": "A person who shows others the right way.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ɡaɪd/",
-            "category": "Family & People",
-            "level": "A2",
-            "chapter": 1,
-            "chapterTitle": "Who Was Ahmed Yesevî?",
-            "storyExample": "The Persian word ‘pîr’ means an elder or a guide."
-          },
-          {
-            "word": "find peace",
-            "definition": "Feel calm and happy.",
-            "partOfSpeech": "verb phrase",
-            "pronunciation": "/faɪnd piːs/",
-            "category": "Feelings & Character",
-            "level": "A2",
-            "chapter": 1,
-            "chapterTitle": "Who Was Ahmed Yesevî?",
-            "storyExample": "This guide helps people to be good people in this life and find peace after death."
-          },
-          {
-            "word": "wise",
-            "definition": "Able to make good choices because you know a lot.",
-            "partOfSpeech": "adjective",
-            "pronunciation": "/waɪz/",
-            "category": "Feelings & Character",
-            "level": "A2",
-            "chapter": 2,
-            "chapterTitle": "Childhood and Teachers",
-            "storyExample": "Ahmed Yesevî studied with Arslan Baba, a wise teacher, and got a good education."
-          },
-          {
-            "word": "masters",
-            "definition": "Great teachers of a skill or a way of life.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈmæstərz/",
-            "category": "People & Society",
-            "level": "A2",
-            "chapter": 2,
-            "chapterTitle": "Childhood and Teachers",
-            "storyExample": "There, he learned from great teachers and Sufi masters."
-          },
-          {
-            "word": "death",
-            "definition": "The end of a person’s life.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/deθ/",
-            "category": "Ideas & Description",
-            "level": "A2",
-            "chapter": 2,
-            "chapterTitle": "Childhood and Teachers",
-            "storyExample": "Some time after Arslan Baba’s death, he traveled to Bukhara."
-          },
-          {
-            "word": "reason",
-            "definition": "Why something happens or is done.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈriːzən/",
-            "category": "Thinking & Learning",
-            "level": "A2",
-            "chapter": 4,
-            "chapterTitle": "What Is Wisdom?",
-            "storyExample": "Wisdom helps us understand the reason and purpose of our actions."
-          },
-          {
-            "word": "purpose",
-            "definition": "The aim of an action.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈpɜːrpəs/",
-            "category": "Thinking & Learning",
-            "level": "A2",
-            "chapter": 4,
-            "chapterTitle": "What Is Wisdom?",
-            "storyExample": "Wisdom helps us understand the reason and purpose of our actions."
-          },
-          {
-            "word": "duties",
-            "definition": "Things you must do.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈduːtiz/",
-            "category": "Values & Society",
-            "level": "A2",
-            "chapter": 4,
-            "chapterTitle": "What Is Wisdom?",
-            "storyExample": "Without it, rules and duties are just empty tasks."
-          },
-          {
-            "word": "empty tasks",
-            "definition": "Jobs done without any meaning.",
-            "partOfSpeech": "noun phrase",
-            "pronunciation": "/ˈempti tæsks/",
-            "category": "Ideas & Description",
-            "level": "A2",
-            "chapter": 4,
-            "chapterTitle": "What Is Wisdom?",
-            "storyExample": "Without it, rules and duties are just empty tasks."
-          },
-          {
-            "word": "rules",
-            "definition": "Things that tell you what you must or must not do.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ruːlz/",
-            "category": "Values & Society",
-            "level": "A2",
-            "chapter": 4,
-            "chapterTitle": "What Is Wisdom?",
-            "storyExample": "Without it, rules and duties are just empty tasks."
-          },
-          {
-            "word": "meaning",
-            "definition": "What something means.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈmiːnɪŋ/",
-            "category": "Ideas & Description",
-            "level": "A2",
-            "chapter": 4,
-            "chapterTitle": "What Is Wisdom?",
-            "storyExample": "Our actions only have a real meaning when we know the purpose."
-          },
-          {
-            "word": "mosque",
-            "definition": "A building where Muslims pray.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/mɑːsk/",
-            "category": "Spiritual Life",
-            "level": "A2",
-            "chapter": 5,
-            "chapterTitle": "The Child Who Respected the Qur’an",
-            "storyExample": "They were going to the mosque to study the Qur’an."
-          },
-          {
-            "word": "warm smile",
-            "definition": "A kind and friendly smile.",
-            "partOfSpeech": "noun phrase",
-            "pronunciation": "/wɔːrm smaɪl/",
-            "category": "Feelings & Character",
-            "level": "A2",
-            "chapter": 5,
-            "chapterTitle": "The Child Who Respected the Qur’an",
-            "storyExample": "Ahmed Yesevî watched this with a warm smile."
-          },
-          {
-            "word": "turn his back",
-            "definition": "Stand with his back toward someone.",
-            "partOfSpeech": "verb phrase",
-            "pronunciation": "/tɜːrn hɪz bæk/",
-            "category": "Actions & Behavior",
-            "level": "A2",
-            "chapter": 5,
-            "chapterTitle": "The Child Who Respected the Qur’an",
-            "storyExample": "He did not want to turn his back on his teacher."
-          },
-          {
-            "word": "permission",
-            "definition": "When someone says you can do something.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/pərˈmɪʃən/",
-            "category": "Values & Society",
-            "level": "A2",
-            "chapter": 5,
-            "chapterTitle": "The Child Who Respected the Qur’an",
-            "storyExample": "Ask your parents for permission and come to my lessons.”"
-          },
-          {
-            "word": "became closer",
-            "definition": "Came nearer; made a stronger connection.",
-            "partOfSpeech": "verb phrase",
-            "pronunciation": "/bɪˈkeɪm ˈkloʊsər/",
-            "category": "Spiritual Life",
-            "level": "A2",
-            "chapter": 5,
-            "chapterTitle": "The Child Who Respected the Qur’an",
-            "storyExample": "He was a very good student and became closer to Allah."
-          },
-          {
-            "word": "took off",
-            "definition": "Removed a piece of clothing.",
-            "partOfSpeech": "phrasal verb",
-            "pronunciation": "/tʊk ɔːf/",
-            "category": "Actions & Behavior",
-            "level": "A2",
-            "chapter": 6,
-            "chapterTitle": "Wood in the Rain",
-            "storyExample": "He took off his coat and wrapped it around his wood."
-          },
-          {
-            "word": "wrapped",
-            "definition": "Covered something by putting something around it.",
-            "partOfSpeech": "verb",
-            "pronunciation": "/ræpt/",
-            "category": "Actions & Behavior",
-            "level": "A2",
-            "chapter": 6,
-            "chapterTitle": "Wood in the Rain",
-            "storyExample": "He took off his coat and wrapped it around his wood."
-          },
-          {
-            "word": "duty",
-            "definition": "Something you must do.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈduːti/",
-            "category": "Values & Society",
-            "level": "A2",
-            "chapter": 6,
-            "chapterTitle": "Wood in the Rain",
-            "storyExample": "Ahmed Yesevî saw the boy’s great respect and love for his duty."
-          },
-          {
-            "word": "respect",
-            "definition": "A feeling that someone or something is important.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/rɪˈspekt/",
-            "category": "Values & Society",
-            "level": "A2",
-            "chapter": 6,
-            "chapterTitle": "Wood in the Rain",
-            "storyExample": "Ahmed Yesevî saw the boy’s great respect and love for his duty."
-          },
-          {
-            "word": "education",
-            "definition": "Learning at school or from a teacher.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˌedʒuˈkeɪʃən/",
-            "category": "Thinking & Learning",
-            "level": "A2",
-            "chapter": 7,
-            "chapterTitle": "Hakîm Ata of Khwarazm",
-            "storyExample": "After finishing his Sufi education, Hakîm Ata left the Yesi region and moved to Khwarazm."
-          },
-          {
-            "word": "region",
-            "definition": "An area of a country or of the world.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈriːdʒən/",
-            "category": "Places & Geography",
-            "level": "A2",
-            "chapter": 7,
-            "chapterTitle": "Hakîm Ata of Khwarazm",
-            "storyExample": "After finishing his Sufi education, Hakîm Ata left the Yesi region and moved to Khwarazm."
-          },
-          {
-            "word": "poems",
-            "definition": "Pieces of writing with short lines, often with rhyme.",
-            "partOfSpeech": "noun",
-            "pronunciation": "/ˈpoʊəmz/",
-            "category": "Language & Communication",
-            "level": "A2",
-            "chapter": 7,
-            "chapterTitle": "Hakîm Ata of Khwarazm",
-            "storyExample": "Just like his master Ahmed Yesevî, Hakîm Ata also wrote poems in Turkish."
-          }
-        ]
-      },
-      {
-        "id": 10,
-        "type": "vocabulary-match",
-        "title": "Vocabulary Challenge",
-        "image": "",
-        "audioUrl": "",
-        "content": "Match 6 words from the book with their meanings.",
-        "vocabularyPairs": [
-          {
-            "word": "wisdom",
-            "meaning": "Deep knowledge and good judgment.",
-            "partOfSpeech": "noun",
-            "chapter": 1,
-            "context": "His poems are called ‘hikmet’ (wisdom)."
-          },
-          {
-            "word": "guide",
-            "meaning": "A person who shows others the right way.",
-            "partOfSpeech": "noun",
-            "chapter": 1,
-            "context": "This guide helps people to be good people"
-          },
-          {
-            "word": "purpose",
-            "meaning": "The aim of an action.",
-            "partOfSpeech": "noun",
-            "chapter": 4,
-            "context": "Wisdom helps us understand the reason and purpose of our actions."
-          },
-          {
-            "word": "permission",
-            "meaning": "When someone says you can do something.",
-            "partOfSpeech": "noun",
-            "chapter": 5,
-            "context": "Ask your parents for permission and come to my lessons."
-          },
-          {
-            "word": "wrapped",
-            "meaning": "Covered something by putting something around it.",
-            "partOfSpeech": "verb",
-            "chapter": 6,
-            "context": "He took off his coat and wrapped it around his wood."
-          },
-          {
-            "word": "duty",
-            "meaning": "Something you must do.",
-            "partOfSpeech": "noun",
-            "chapter": 6,
-            "context": "great respect and love for his duty."
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "type": "exercises",
-        "title": "Language Review",
-        "image": "",
-        "content": "Review and use the language of the whole book.",
-        "exercises": [
-          {
-            "id": "yesevi-a2-language-review-1-teacher-student",
-            "type": "drag-drop",
-            "title": "Look: Teacher or Student?",
-            "instructions": "Sort the sentences into two groups.",
-            "question": "Is it about Ahmed Yesevî or about Süleyman?",
-            "dragDropGroups": [
-              {
-                "group": "Ahmed Yesevî",
-                "items": ["He started the Yesevî Sufi School.", "He studied with Arslan Baba.", "He died in 1166."]
-              },
-              {
-                "group": "Süleyman (Hakîm Ata)",
-                "items": ["He carried the Qur’an on his head.", "He kept the wood dry.", "He moved to Khwarazm."]
-              }
-            ],
-            "correctAnswer": {
-              "Ahmed Yesevî": ["He started the Yesevî Sufi School.", "He studied with Arslan Baba.", "He died in 1166."],
-              "Süleyman (Hakîm Ata)": ["He carried the Qur’an on his head.", "He kept the wood dry.", "He moved to Khwarazm."]
-            },
-            "explanation": "The book tells the story of a teacher (Chapters 1–4) and his student (Chapters 5–8).",
-            "feedback": {
-              "correct": "Good. You sorted the teacher and the student.",
-              "incorrect": "Is the sentence about the teacher or the student?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-2-past",
-            "type": "multiple-choice",
-            "title": "Look: Past Forms",
-            "instructions": "Choose the sentence with a correct past form.",
-            "question": "Which sentence is correct?",
-            "options": ["Süleyman took off his coat.", "Süleyman taked off his coat.", "Süleyman take off his coat."],
-            "correctAnswer": 0,
-            "explanation": "“Take” is an irregular verb. Its past form is “took”.",
-            "feedback": {
-              "correct": "Correct. Took.",
-              "incorrect": "What is the past of take?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-3-past-continuous",
-            "type": "true-false",
-            "title": "Look: Was + -ing",
-            "instructions": "Is the sentence true or false?",
-            "question": "In “One child was carrying the Qur’an on his head”, was carrying shows an action in progress.",
-            "correctAnswer": true,
-            "explanation": "The past continuous (was / were + -ing) shows an action in progress in the past.",
-            "feedback": {
-              "correct": "Correct. An action in progress.",
-              "incorrect": "Was the action in progress?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-4-linkers",
-            "type": "word-bank",
-            "title": "Practise: Linking Words",
-            "instructions": "Fill each gap from the word bank. Two words are not needed.",
-            "question": "Which word fits?",
-            "fillBlanksText": "People loved Yesevî [blank] he used simple language. It started to rain, [blank] Süleyman wrapped his coat around his wood. The other wood was wet. [blank], his wood was dry.",
-            "wordBank": ["because", "so", "However", "until", "Then"],
-            "correctAnswer": ["because", "so", "However"],
-            "explanation": "“Because” gives a reason. “So” gives a result. “However” shows something different.",
-            "feedback": {
-              "correct": "Well done. Because, so, However.",
-              "incorrect": "Is it a reason, a result or something different?"
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-5-forms",
-            "type": "choose-form",
-            "title": "Practise: Choose the Form",
-            "instructions": "Choose the correct form for each sentence.",
-            "question": "Which form fits?",
-            "formChoices": [
-              {
-                "sentence": "His poems are [choice] ‘hikmet’.",
-                "options": ["called", "call", "calling"],
-                "answer": 0
-              },
-              {
-                "sentence": "[choice] he was young, he moved to Yesi.",
-                "options": ["When", "Then", "So"],
-                "answer": 0
-              },
-              {
-                "sentence": "Hakîm Ata is not as famous [choice] his teacher.",
-                "options": ["as", "than", "like"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "Use “are called” for a name, “when” for a time, and “not as … as” to compare.",
-            "feedback": {
-              "correct": "Correct. Called, When, as.",
-              "incorrect": "Check the name, the time and the comparison."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-6-errors",
-            "type": "error-correction",
-            "title": "Practise: Correct the Sentences",
-            "instructions": "Find the mistake and choose the correct form.",
-            "question": "Which form is correct?",
-            "errorItems": [
-              {
-                "sentence": "The children was going to the mosque.",
-                "error": "was",
-                "options": ["were", "is", "be"],
-                "answer": 0
-              },
-              {
-                "sentence": "After finish his education, he moved to Khwarazm.",
-                "error": "finish",
-                "options": ["finishing", "finished", "finishes"],
-                "answer": 0
-              },
-              {
-                "sentence": "The word ‘pîr’ mean an elder or a guide.",
-                "error": "mean",
-                "options": ["means", "meaning", "meant to"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "Use “were” with plural subjects, “-ing” after “after”, and “means” with one word.",
-            "feedback": {
-              "correct": "Correct. Were, finishing, means.",
-              "incorrect": "Check the verb forms."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-7-new-context",
-            "type": "word-bank",
-            "title": "Use: A New Context",
-            "instructions": "Read about a school today. Fill each gap from the word bank.",
-            "question": "Can you use the book’s words in a new text?",
-            "fillBlanksText": "In our school, Mr. Demir is a wise [blank]. He always explains the [blank] of our homework. We ask for [blank] before we leave the classroom. Every student has a small [blank] in the classroom.",
-            "wordBank": ["guide", "purpose", "permission", "duty", "mosque", "wood"],
-            "correctAnswer": ["guide", "purpose", "permission", "duty"],
-            "explanation": "Guide, purpose, permission and duty come from the book. Here they describe a school today.",
-            "feedback": {
-              "correct": "Well done. You used the book’s words in a new text.",
-              "incorrect": "Read the words around each gap."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-8-new-context",
-            "type": "error-correction",
-            "title": "Use: Check a Short Text",
-            "instructions": "A student wrote about a guest. Find each mistake.",
-            "question": "What should the student change?",
-            "errorItems": [
-              {
-                "sentence": "Yesterday, a guest come to our house.",
-                "error": "come",
-                "options": ["came", "comes", "coming"],
-                "answer": 0
-              },
-              {
-                "sentence": "My mother was cook when the guest arrived.",
-                "error": "was cook",
-                "options": ["was cooking", "cooking", "cooks"],
-                "answer": 0
-              },
-              {
-                "sentence": "We was very happy to see him.",
-                "error": "was",
-                "options": ["were", "is", "be"],
-                "answer": 0
-              }
-            ],
-            "correctAnswer": null,
-            "explanation": "Use a past verb with yesterday, “was + -ing” for an action in progress, and “were” with we.",
-            "feedback": {
-              "correct": "Correct. Came, was cooking, were.",
-              "incorrect": "Check the verb forms."
-            }
-          },
-          {
-            "id": "yesevi-a2-language-review-9-transfer",
-            "type": "reflection",
-            "title": "Use: A Wise Person I Know",
-            "instructions": "Write four to five sentences about a wise person you know.",
-            "question": "What does this person do or say?",
-            "correctAnswer": null,
-            "explanation": "Example: “A wise person I know is my grandmother. She always asks ‘Why?’ before she decides something. One day, I was angry with my friend. She told me to listen to him first. I learned to be patient because she showed me the reason.”",
-            "feedback": {
-              "correct": "Check: who the person is, an example and because.",
-              "incorrect": ""
-            },
-            "discussionPrompts": [
-              {
-                "question": "Say who the person is.",
-                "mode": "Individual",
-                "example": "A wise person I know is …"
-              },
-              {
-                "question": "Give one example of their wisdom.",
-                "mode": "Individual",
-                "example": "One day, he / she …"
-              },
-              {
-                "question": "Say what you learned, with because.",
-                "mode": "Pair",
-                "example": "I learned … because …"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "type": "final-challenge",
-        "title": "Final Challenge",
-        "image": "",
-        "content": "Bring the whole book together in the Final Challenge.",
-        "exercises": [
-          {
-            "id": "yesevi-a2-final-1",
-            "type": "multiple-choice",
-            "title": "Sufis",
-            "instructions": "Choose the answer from the book.",
-            "question": "What do Sufis try to do?",
-            "options": ["be very close to Allah", "become rich", "travel all the time"],
-            "correctAnswer": 0,
-            "explanation": "Chapter 1: “Sufis try to be very close to Allah.”",
-            "feedback": {
-              "correct": "Correct. Be very close to Allah.",
-              "incorrect": "Read the beginning of Chapter 1."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-2",
-            "type": "matching",
-            "title": "Words and Meanings",
-            "instructions": "Match each word with its meaning.",
-            "question": "What do the words mean?",
-            "matchingHeadings": {
-              "left": "Word",
-              "right": "Meaning"
-            },
-            "matchingPairs": [
-              {
-                "left": "wisdom",
-                "right": "deep knowledge and good judgment"
-              },
-              {
-                "left": "purpose",
-                "right": "the aim of an action"
-              },
-              {
-                "left": "permission",
-                "right": "when someone says you can do something"
-              },
-              {
-                "left": "duty",
-                "right": "something you must do"
-              }
-            ],
-            "correctAnswer": {
-              "wisdom": "deep knowledge and good judgment",
-              "purpose": "the aim of an action",
-              "permission": "when someone says you can do something",
-              "duty": "something you must do"
-            },
-            "explanation": "These words are important in the book.",
-            "feedback": {
-              "correct": "Correct. Each word matches its meaning.",
-              "incorrect": "Think about Chapters 1, 4, 5 and 6."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-3",
-            "type": "fill-blanks",
-            "title": "Yesi Today",
-            "instructions": "Complete the sentence from Chapter 2 with one word.",
-            "question": "Where is the city of Yesi today?",
-            "fillBlanksText": "Today, the city of Yesi is in [blank].",
-            "correctAnswer": ["Kazakhstan"],
-            "explanation": "Chapter 2: “Today, the city of Yesi is in Kazakhstan.”",
-            "feedback": {
-              "correct": "Correct. Kazakhstan.",
-              "incorrect": "Read the first paragraph of Chapter 2."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-4",
-            "type": "multiple-choice",
-            "title": "Without Wisdom",
-            "instructions": "Choose the answer from the book.",
-            "question": "What are rules and duties without wisdom?",
-            "options": ["just empty tasks", "very important", "easy to do"],
-            "correctAnswer": 0,
-            "explanation": "Chapter 4: “Without it, rules and duties are just empty tasks.”",
-            "feedback": {
-              "correct": "Correct. Just empty tasks.",
-              "incorrect": "Read the first paragraph of Chapter 4."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-5",
-            "type": "matching",
-            "title": "People and Actions",
-            "instructions": "Match each person with what he did.",
-            "question": "Who did what?",
-            "matchingHeadings": {
-              "left": "Person",
-              "right": "What he did"
-            },
-            "matchingPairs": [
-              {
-                "left": "Ahmed Yesevî",
-                "right": "invited the child to his lessons"
-              },
-              {
-                "left": "Süleyman",
-                "right": "wrapped his coat around his wood"
-              },
-              {
-                "left": "Arslan Baba",
-                "right": "taught young Ahmed Yesevî"
-              },
-              {
-                "left": "Hakîm Ata",
-                "right": "taught and guided people in Khwarazm"
-              }
-            ],
-            "correctAnswer": {
-              "Ahmed Yesevî": "invited the child to his lessons",
-              "Süleyman": "wrapped his coat around his wood",
-              "Arslan Baba": "taught young Ahmed Yesevî",
-              "Hakîm Ata": "taught and guided people in Khwarazm"
-            },
-            "explanation": "The book tells about a teacher, his first teacher and his student.",
-            "feedback": {
-              "correct": "Correct. Each person matches his action.",
-              "incorrect": "Look in Chapters 2, 5, 6 and 7."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-6",
-            "type": "true-false",
-            "title": "The Same Child",
-            "instructions": "Is the sentence true or false?",
-            "question": "The child who respected the Qur’an was Süleyman.",
-            "correctAnswer": true,
-            "explanation": "Chapter 5: “This kid’s name was Süleyman.”",
-            "feedback": {
-              "correct": "Correct. The child was Süleyman.",
-              "incorrect": "Read the last sentence of Chapter 5."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-7",
-            "type": "true-false",
-            "title": "Poems",
-            "instructions": "Is the sentence true or false?",
-            "question": "Hakîm Ata wrote his poems only in Persian.",
-            "correctAnswer": false,
-            "explanation": "Chapter 7: “Just like his master Ahmed Yesevî, Hakîm Ata also wrote poems in Turkish.”",
-            "feedback": {
-              "correct": "Correct. He wrote poems in Turkish.",
-              "incorrect": "Read the last sentence of Chapter 7."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-8",
-            "type": "fill-blanks",
-            "title": "A New Name",
-            "instructions": "Complete the sentence from Chapter 6 with one word.",
-            "question": "What did Ahmed Yesevî call Süleyman?",
-            "fillBlanksText": "From now on, your name is Hakîm Süleyman (Süleyman the [blank]).",
-            "correctAnswer": ["Wise"],
-            "explanation": "Chapter 6: “From now on, your name is Hakîm Süleyman (Süleyman the Wise).”",
-            "feedback": {
-              "correct": "Correct. Wise.",
-              "incorrect": "Read the last sentence of Chapter 6."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-9",
-            "type": "multiple-choice",
-            "title": "Being Humble",
-            "instructions": "Choose the answer from the book.",
-            "question": "What does Hakîm Ata say in his words about being humble?",
-            "options": ["Others are wheat, we are chaff.", "We are wheat, others are chaff.", "Everyone is chaff."],
-            "correctAnswer": 0,
-            "explanation": "Chapter 8: “Others are wheat, we are chaff; others are good, we are bad.”",
-            "feedback": {
-              "correct": "Correct. Others are wheat, we are chaff.",
-              "incorrect": "Read the end of Chapter 8."
-            }
-          },
-          {
-            "id": "yesevi-a2-final-10",
-            "type": "sequencing",
-            "title": "Süleyman’s Story",
-            "instructions": "Put the events in order.",
-            "question": "What happened first, next and last?",
-            "sequencingItems": [
-              {
-                "id": "1",
-                "text": "Süleyman carried the Qur’an on top of his head."
-              },
-              {
-                "id": "2",
-                "text": "Süleyman came to Ahmed Yesevî’s school."
-              },
-              {
-                "id": "3",
-                "text": "Süleyman kept the wood dry in the rain."
-              },
-              {
-                "id": "4",
-                "text": "Süleyman got the name Hakîm Süleyman."
-              },
-              {
-                "id": "5",
-                "text": "Süleyman moved to Khwarazm as Hakîm Ata."
-              }
-            ],
-            "correctAnswer": ["1", "2", "3", "4", "5"],
-            "explanation": "Chapters 5, 6 and 7 tell Süleyman’s story from a child to a teacher.",
-            "feedback": {
-              "correct": "Correct. From a child to a teacher.",
-              "incorrect": "Follow Chapters 5 to 7."
-            }
-          }
-        ]
-      }
+  "baseFontSize": 14,
+  "pages": [
+   {
+    "id": 1,
+    "type": "story",
+    "title": "مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+    "image": "",
+    "audioUrl": "",
+    "content": "كَانَ أَحْمَدُ الْيَسَوِيُّ أَوَّلَ شَاعِرٍ صُوفِيٍّ تُرْكِيٍّ كَبِيرٍ كَتَبَ بِاللُّغَةِ التُّرْكِيَّةِ، وَتُسَمَّى أَشْعَارُهُ «حِكْمَتْ» (الْحِكْمَةَ). فِي التَّصَوُّفِ، يُحَاوِلُ النَّاسُ أَنْ يَكُونُوا قَرِيبِينَ جِدًّا مِنَ اللهِ. يَعِيشُونَ حَيَاةً بَسِيطَةً، وَيَذْكُرُونَ اللهَ دَائِمًا، وَيَتَعَلَّمُونَ السُّلُوكَ الْحَسَنَ مِنْ مُعَلِّمٍ حَكِيمٍ. وَكَانَ أَحْمَدُ الْيَسَوِيُّ وَاحِدًا مِنْ هَؤُلَاءِ الْمُعَلِّمِينَ الْحُكَمَاءِ. بَدَأَ الطَّرِيقَةَ الصُّوفِيَّةَ الْيَسَوِيَّةَ لِيُعَلِّمَ الشَّعْبَ التُّرْكِيَّ الْإِسْلَامَ وَالتَّصَوُّفَ. لِذَلِكَ يُعْرَفُ أَيْضًا بِاسْمِ «بِيرِ تُرْكِسْتَانَ». وَكَلِمَةُ «بِيرْ» الْفَارِسِيَّةُ مَعْنَاهَا الشَّيْخُ الْكَبِيرُ، أَوِ الْمُرْشِدُ الرُّوحِيُّ الَّذِي يُسَاعِدُ النَّاسَ عَلَى أَنْ يَكُونُوا صَالِحِينَ فِي هَذِهِ الْحَيَاةِ، وَأَنْ يَجِدُوا السَّلَامَ بَعْدَ الْمَوْتِ. وَالْيَوْمَ، يُذْكَرُ كَشَخْصِيَّةٍ مُهِمَّةٍ جِدًّا فِي الثَّقَافَةِ التُّرْكِيَّةِ الْإِسْلَامِيَّةِ.",
+    "vocabulary": [
+     {
+      "word": "شَاعِرٍ صُوفِيٍّ",
+      "definition": "شاعر يكتب عن محبة الله والقرب منه."
+     },
+     {
+      "word": "التَّصَوُّفِ",
+      "definition": "طريق يحاول فيه المسلم أن يكون قريبًا جدًّا من الله."
+     },
+     {
+      "word": "قَرِيبِينَ",
+      "definition": "غير بعيدين؛ هنا: قريبون من الله بالقلب."
+     },
+     {
+      "word": "السُّلُوكَ الْحَسَنَ",
+      "definition": "الأخلاق الطيبة والطريقة الجميلة في التعامل مع الناس."
+     },
+     {
+      "word": "الْمُرْشِدُ الرُّوحِيُّ",
+      "definition": "معلّم يدلّ الناس على الطريق الصحيح في حياتهم ودينهم."
+     },
+     {
+      "word": "كَشَخْصِيَّةٍ",
+      "definition": "بوصفه إنسانًا معروفًا له أثر كبير."
+     }
     ],
-    "teacherGuide": [],
-    "selfStudyGuide": []
-  }
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h1a",
+      "x": 30,
+      "y": 40,
+      "title": "حِكْمَتْ",
+      "description": "تُسَمَّى أَشْعَارُ أَحْمَدَ الْيَسَوِيِّ «حِكْمَتْ»، أَيِ الْحِكْمَةَ."
+     },
+     {
+      "id": "yesevi-a2-ar-h1b",
+      "x": 70,
+      "y": 45,
+      "title": "بِيرِ تُرْكِسْتَانَ",
+      "description": "يُعْرَفُ أَيْضًا بِاسْمِ «بِيرِ تُرْكِسْتَانَ». وَ«بِيرْ» مَعْنَاهَا الشَّيْخُ الْكَبِيرُ أَوِ الْمُرْشِدُ."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-1",
+      "type": "multiple-choice",
+      "title": "أَوَّلُ شَاعِرٍ صُوفِيٍّ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "مَاذَا كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+      "options": [
+       "أَوَّلَ شَاعِرٍ صُوفِيٍّ تُرْكِيٍّ كَبِيرٍ كَتَبَ بِالتُّرْكِيَّةِ",
+       "أَوَّلَ مَلِكٍ تُرْكِيٍّ",
+       "أَوَّلَ رَحَّالَةٍ فِي تُرْكِسْتَانَ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«كَانَ أَحْمَدُ الْيَسَوِيُّ أَوَّلَ شَاعِرٍ صُوفِيٍّ تُرْكِيٍّ كَبِيرٍ كَتَبَ بِاللُّغَةِ التُّرْكِيَّةِ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "اقْرَأِ الْجُمْلَةَ الْأُولَى."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-1-called",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: تُسَمَّى أَشْعَارُهُ",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«وَتُسَمَّى أَشْعَارُهُ «حِكْمَتْ».» مَاذَا تَقُولُ لَنَا «تُسَمَّى»؟",
+      "options": [
+       "اسْمَ الشَّيْءِ",
+       "مَكَانَ الشَّيْءِ",
+       "وَقْتَ الشَّيْءِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«تُسَمَّى» و«يُعْرَفُ بِاسْمِ» تقولان اسم الشيء، و«مَعْنَاهَا» تشرح معنى الكلمة: تُسمّى أشعاره «حكمت»، وكلمة «بير» معناها الشيخ الكبير.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "مَا الْكَلِمَةُ بَعْدَ «تُسَمَّى»؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-1-words",
+      "type": "word-bank",
+      "title": "تَدَرَّبْ: الِاسْمُ وَالْمَعْنَى",
+      "instructions": "ضَعِ الْكَلِمَةَ الْمُنَاسِبَةَ فِي الْفَرَاغِ.",
+      "question": "كَيْفَ نَشْرَحُ الْكَلِمَاتِ؟",
+      "fillBlanksText": "أَشْعَارُ أَحْمَدَ الْيَسَوِيِّ [blank] «حِكْمَتْ». وَهُوَ [blank] أَيْضًا بِاسْمِ «بِيرِ تُرْكِسْتَانَ». وَكَلِمَةُ «بِيرْ» [blank] الشَّيْخُ الْكَبِيرُ.",
+      "wordBank": [
+       "تُسَمَّى",
+       "يُعْرَفُ",
+       "مَعْنَاهَا",
+       "يَذْهَبُ"
+      ],
+      "correctAnswer": [
+       "تُسَمَّى",
+       "يُعْرَفُ",
+       "مَعْنَاهَا"
+      ],
+      "explanation": "«تُسمّى» للمؤنث (الأشعار)، و«يُعرَف» للمذكر (هو)، و«معناها» لشرح الكلمة.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ارْجِعْ إِلَى الْفِقْرَةِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-1-my-name",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: الْأَسْمَاءُ وَمَعَانِيهَا",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنِ اسْمٍ تَعْرِفُهُ وَمَعْنَاهُ.",
+      "question": "مَا اسْمُهُ؟ وَمَا مَعْنَاهُ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «يُسمّى» و«معناه» و«يُعرف باسم».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«يُسَمَّى … »",
+        "mode": "Individual",
+        "example": "يُسَمَّى أَخِي «كَرِيمًا»."
+       },
+       {
+        "question": "«… مَعْنَاهُ …»",
+        "mode": "Individual",
+        "example": "وَاسْمُ «كَرِيمٍ» مَعْنَاهُ الشَّخْصُ الَّذِي يُعْطِي كَثِيرًا."
+       },
+       {
+        "question": "«يُعْرَفُ بِاسْمِ …»",
+        "mode": "Pair",
+        "example": "جَدِّي يُعْرَفُ فِي الْقَرْيَةِ بِاسْمِ «الْمُعَلِّمِ»."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "find",
+     "question": "ابْحَثْ بِسُرْعَةٍ: مَا اسْمُ أَشْعَارِ أَحْمَدَ الْيَسَوِيِّ؟",
+     "options": [
+      "حِكْمَتْ",
+      "دِيوَانٌ",
+      "بِيرْ"
+     ],
+     "answer": 0,
+     "quote": "وَتُسَمَّى أَشْعَارُهُ «حِكْمَتْ»"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَقُولَ مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ.",
+     "أَسْتَطِيعُ أَنْ أَشْرَحَ مَاذَا يُحَاوِلُ الصُّوفِيُّونَ أَنْ يَفْعَلُوا.",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «تُسَمَّى» وَ«مَعْنَاهَا» لِأَشْرَحَ الْكَلِمَاتِ."
+    ]
+   },
+   {
+    "id": 2,
+    "type": "story",
+    "title": "الطُّفُولَةُ وَالْمُعَلِّمُونَ",
+    "image": "",
+    "audioUrl": "",
+    "content": "يَقُولُ الْمُؤَرِّخُونَ إِنَّ أَحْمَدَ الْيَسَوِيَّ وُلِدَ فِي صَيْرَامَ، وَهِيَ بَلْدَةٌ فِي تُرْكِسْتَانَ الْغَرْبِيَّةِ، فِي النِّصْفِ الثَّانِي مِنَ الْقَرْنِ ١١. وَنَشَأَ هُنَاكَ فِي عَهْدِ الْقَرَاخَانِيِّينَ. فِي ذَلِكَ الْوَقْتِ، كَانَتْ تُرْكِسْتَانُ مَرْكَزًا مُهِمًّا لِلْعِلْمِ وَالتَّعْلِيمِ. وَعِنْدَمَا كَانَ صَغِيرًا، انْتَقَلَ إِلَى مَدِينَةِ يَسِي، وَهِيَ الْيَوْمَ فِي كَازَاخِسْتَانَ. وَفِي يَسِي، دَرَسَ عِنْدَ مُعَلِّمٍ حَكِيمٍ اسْمُهُ أَرْسَلَانُ بَابَا، وَحَصَلَ عَلَى تَعْلِيمٍ جَيِّدٍ جِدًّا.\n\nوَبَعْدَ وَفَاةِ أَرْسَلَانَ بَابَا بِمُدَّةٍ، سَافَرَ أَحْمَدُ الْيَسَوِيُّ إِلَى بُخَارَى. وَبُخَارَى الْيَوْمَ مَدِينَةٌ مَشْهُورَةٌ فِي أُوزْبَكِسْتَانَ. وَفِي الْمَاضِي، كَانَتْ مِنْ أَهَمِّ مَرَاكِزِ الْعَالَمِ الْإِسْلَامِيِّ. وَهُنَاكَ، تَعَلَّمَ مِنْ عُلَمَاءَ كِبَارٍ وَشُيُوخٍ صُوفِيِّينَ أَرْشَدُوهُ فِي الطَّرِيقِ الصُّوفِيِّ. وَبَعْدَ وَفَاةِ شُيُوخِهِ، بَقِيَ فِي تِلْكَ الْمِنْطَقَةِ مُدَّةً. ثُمَّ رَجَعَ إِلَى يَسِي، وَاسْتَمَرَّ فِي إِرْشَادِ النَّاسِ هُنَاكَ حَتَّى وَفَاتِهِ سَنَةَ ١١٦٦.",
+    "vocabulary": [
+     {
+      "word": "الْمُؤَرِّخُونَ",
+      "definition": "العلماء الذين يدرسون التاريخ ويكتبونه."
+     },
+     {
+      "word": "حَصَلَ عَلَى",
+      "definition": "أخذ شيئًا وصار عنده."
+     },
+     {
+      "word": "أَرْشَدُوهُ",
+      "definition": "دلّوه على الطريق الصحيح وعلّموه."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h2a",
+      "x": 30,
+      "y": 40,
+      "title": "يَسِي",
+      "description": "عِنْدَمَا كَانَ صَغِيرًا، انْتَقَلَ أَحْمَدُ الْيَسَوِيُّ إِلَى مَدِينَةِ يَسِي، وَهِيَ الْيَوْمَ فِي كَازَاخِسْتَانَ."
+     },
+     {
+      "id": "yesevi-a2-ar-h2b",
+      "x": 70,
+      "y": 45,
+      "title": "بُخَارَى",
+      "description": "كَانَتْ بُخَارَى مِنْ أَهَمِّ مَرَاكِزِ الْعَالَمِ الْإِسْلَامِيِّ، وَهِيَ الْيَوْمَ فِي أُوزْبَكِسْتَانَ."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-2",
+      "type": "sequencing",
+      "title": "حَيَاتُهُ بِالتَّرْتِيبِ",
+      "instructions": "رَتِّبْ مَا حَدَثَ.",
+      "question": "مَاذَا حَدَثَ أَوَّلًا؟",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "وُلِدَ أَحْمَدُ الْيَسَوِيُّ فِي صَيْرَامَ."
+       },
+       {
+        "id": "2",
+        "text": "انْتَقَلَ إِلَى يَسِي، وَدَرَسَ عِنْدَ أَرْسَلَانَ بَابَا."
+       },
+       {
+        "id": "3",
+        "text": "سَافَرَ إِلَى بُخَارَى، وَتَعَلَّمَ مِنْ عُلَمَاءَ كِبَارٍ."
+       },
+       {
+        "id": "4",
+        "text": "رَجَعَ إِلَى يَسِي، وَأَرْشَدَ النَّاسَ."
+       },
+       {
+        "id": "5",
+        "text": "تُوُفِّيَ سَنَةَ ١١٦٦."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "explanation": "الفصل الثاني: صيرام ← يسي وأرسلان بابا ← بخارى ← الرجوع إلى يسي ← الوفاة سنة ١١٦٦.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ابْحَثْ عَنْ «عِنْدَمَا» وَ«بَعْدَ» وَ«ثُمَّ»."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-2-when",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: عِنْدَمَا كَانَ صَغِيرًا",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«وَعِنْدَمَا كَانَ صَغِيرًا، انْتَقَلَ إِلَى مَدِينَةِ يَسِي.» مَاذَا تَقُولُ «عِنْدَمَا كَانَ صَغِيرًا»؟",
+      "options": [
+       "وَقْتَ الِانْتِقَالِ",
+       "سَبَبَ الِانْتِقَالِ",
+       "مَكَانَ الِانْتِقَالِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«عندما + الماضي» تقول متى حدث الشيء. و«بعد + اسم» (بعد وفاة أرسلان بابا) لما حدث بعده، و«ثمّ» للخطوة التالية.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "سُؤَالُ «مَتَى؟»."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-2-order",
+      "type": "choose-form",
+      "title": "تَدَرَّبْ: عِنْدَمَا، بَعْدَ، ثُمَّ",
+      "instructions": "اخْتَرِ الصِّيغَةَ الصَّحِيحَةَ.",
+      "question": "أَيُّ كَلِمَةٍ تُنَاسِبُ؟",
+      "formChoices": [
+       {
+        "sentence": "[choice] كَانَ صَغِيرًا، انْتَقَلَ إِلَى يَسِي.",
+        "options": [
+         "عِنْدَمَا",
+         "ثُمَّ",
+         "بَعْدَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "[choice] وَفَاةِ أَرْسَلَانَ بَابَا، سَافَرَ إِلَى بُخَارَى.",
+        "options": [
+         "بَعْدَ",
+         "عِنْدَمَا",
+         "ثُمَّ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "بَقِيَ فِي تِلْكَ الْمِنْطَقَةِ مُدَّةً، [choice] رَجَعَ إِلَى يَسِي.",
+        "options": [
+         "ثُمَّ",
+         "بَعْدَ",
+         "عِنْدَمَا"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "عندما + فعل، بعد + اسم، ثمّ بين جملتين.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "هَلْ بَعْدَ الْفَرَاغِ فِعْلٌ أَمِ اسْمٌ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-2-my-life",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: قِصَّةُ حَيَاتِي",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنْ حَيَاتِكَ بِالتَّرْتِيبِ.",
+      "question": "أَيْنَ عِشْتَ؟ وَأَيْنَ دَرَسْتَ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «عندما» و«بعد» و«ثمّ».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«وُلِدْتُ فِي …»",
+        "mode": "Individual",
+        "example": "وُلِدْتُ فِي قُونْيَةَ."
+       },
+       {
+        "question": "«عِنْدَمَا كُنْتُ صَغِيرًا، …»",
+        "mode": "Individual",
+        "example": "عِنْدَمَا كُنْتُ صَغِيرًا، انْتَقَلْنَا إِلَى بَيْتٍ جَدِيدٍ."
+       },
+       {
+        "question": "«ثُمَّ …»",
+        "mode": "Pair",
+        "example": "ثُمَّ دَخَلْتُ مَدْرَسَةً كَبِيرَةً."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "find",
+     "question": "ابْحَثْ بِسُرْعَةٍ: مَتَى تُوُفِّيَ أَحْمَدُ الْيَسَوِيُّ؟",
+     "options": [
+      "سَنَةَ ١١٦٦",
+      "سَنَةَ ١٢١٢",
+      "سَنَةَ ٨٤٠"
+     ],
+     "answer": 0,
+     "quote": "حَتَّى وَفَاتِهِ سَنَةَ ١١٦٦"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَصِفَ حَيَاةَ أَحْمَدَ الْيَسَوِيِّ بِالتَّرْتِيبِ.",
+     "أَسْتَطِيعُ أَنْ أَذْكُرَ الْأَمَاكِنَ الَّتِي عَاشَ وَدَرَسَ فِيهَا.",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «عِنْدَمَا» وَ«بَعْدَ» وَ«ثُمَّ» لِأَحْكِيَ قِصَّةَ حَيَاةٍ."
+    ]
+   },
+   {
+    "id": 3,
+    "type": "story",
+    "title": "كَلِمَاتٌ كَسَبَتِ الْقُلُوبَ",
+    "image": "",
+    "audioUrl": "",
+    "content": "فِي هَذِهِ الْفَتْرَةِ، أَصْبَحَ مَشْهُورًا بَيْنَ الشُّعُوبِ التُّرْكِيَّةِ قُرْبَ طَشْقَنْدَ، وَعَلَى ضِفَافِ نَهْرِ سِيرْ دَارْيَا. وَكَسَبَ قُلُوبَ النَّاسِ، لِأَنَّهُ اسْتَعْمَلَ لُغَةً بَسِيطَةً، وَنَقَلَ إِلَيْهِمْ كَلِمَاتِ الْحِكْمَةِ (hikmet). إِذَنْ، مَا الْحِكْمَةُ (hikmet)؟",
+    "vocabulary": [],
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h3a",
+      "x": 30,
+      "y": 40,
+      "title": "طَشْقَنْدُ",
+      "description": "أَصْبَحَ أَحْمَدُ الْيَسَوِيُّ مَشْهُورًا بَيْنَ الشُّعُوبِ التُّرْكِيَّةِ قُرْبَ طَشْقَنْدَ."
+     },
+     {
+      "id": "yesevi-a2-ar-h3b",
+      "x": 70,
+      "y": 45,
+      "title": "نَهْرُ سِيرْ دَارْيَا",
+      "description": "وَأَصْبَحَ مَشْهُورًا أَيْضًا عَلَى ضِفَافِ نَهْرِ سِيرْ دَارْيَا."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-3",
+      "type": "true-false",
+      "title": "لُغَةٌ بَسِيطَةٌ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "اسْتَعْمَلَ أَحْمَدُ الْيَسَوِيُّ لُغَةً صَعْبَةً جِدًّا.",
+      "correctAnswer": false,
+      "explanation": "خطأ. «كَسَبَ قُلُوبَ النَّاسِ، لِأَنَّهُ اسْتَعْمَلَ لُغَةً بَسِيطَةً».",
+      "feedback": {
+       "correct": "صَحِيحٌ: الْجُمْلَةُ خَطَأٌ.",
+       "incorrect": "اقْرَأِ الْجُمْلَةَ الثَّانِيَةَ."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-3-because",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: كَسَبَ الْقُلُوبَ لِأَنَّهُ …",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«وَكَسَبَ قُلُوبَ النَّاسِ، لِأَنَّهُ اسْتَعْمَلَ لُغَةً بَسِيطَةً.» مَاذَا يُعْطِي الْجُزْءُ بَعْدَ «لِأَنَّ»؟",
+      "options": [
+       "السَّبَبَ",
+       "الْمَكَانَ",
+       "الْوَقْتَ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«لأنّ» تعطي السبب وتجيب عن «لماذا؟». بعدها اسم أو ضمير: لأنّه، لأنّ الناسَ. أما «لذلك» فتعطي النتيجة.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "سُؤَالُ «لِمَاذَا؟»."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-3-reasons",
+      "type": "choose-form",
+      "title": "تَدَرَّبْ: لِأَنَّ أَمْ لِذَلِكَ؟",
+      "instructions": "اخْتَرِ الصِّيغَةَ الصَّحِيحَةَ.",
+      "question": "أَيُّ كَلِمَةٍ تُنَاسِبُ؟",
+      "formChoices": [
+       {
+        "sentence": "أَحَبَّهُ النَّاسُ، [choice] اسْتَعْمَلَ لُغَةً بَسِيطَةً.",
+        "options": [
+         "لِأَنَّهُ",
+         "لِذَلِكَ",
+         "ثُمَّ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "اسْتَعْمَلَ لُغَةً بَسِيطَةً، [choice] فَهِمَهُ النَّاسُ.",
+        "options": [
+         "لِذَلِكَ",
+         "لِأَنَّهُ",
+         "عِنْدَمَا"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "فَهِمَ النَّاسُ كَلَامَهُ، [choice] كَلَامَهُ كَانَ سَهْلًا.",
+        "options": [
+         "لِأَنَّ",
+         "لِذَلِكَ",
+         "بَعْدَ"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "«لأنّ» قبل السبب، و«لذلك» قبل النتيجة.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "سَبَبٌ أَمْ نَتِيجَةٌ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-3-good-speaker",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: مُتَكَلِّمٌ جَيِّدٌ",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنْ شَخْصٍ تُحِبُّ أَنْ تَسْمَعَهُ.",
+      "question": "لِمَاذَا تُحِبُّ أَنْ تَسْمَعَهُ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «لأنّ» و«لذلك».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«أُحِبُّ أَنْ أَسْمَعَ … لِأَنَّهُ …»",
+        "mode": "Individual",
+        "example": "أُحِبُّ أَنْ أَسْمَعَ جَدِّي لِأَنَّهُ يَحْكِي قِصَصًا جَمِيلَةً."
+       },
+       {
+        "question": "«يَسْتَعْمِلُ …»",
+        "mode": "Individual",
+        "example": "يَسْتَعْمِلُ كَلِمَاتٍ سَهْلَةً."
+       },
+       {
+        "question": "«لِذَلِكَ …»",
+        "mode": "Pair",
+        "example": "لِذَلِكَ يَفْهَمُهُ الصِّغَارُ وَالْكِبَارُ."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "خَمِّنْ أَوَّلًا: لِمَاذَا أَحَبَّ النَّاسُ أَحْمَدَ الْيَسَوِيَّ؟",
+     "options": [
+      "لِأَنَّهُ اسْتَعْمَلَ لُغَةً بَسِيطَةً",
+      "لِأَنَّهُ كَانَ غَنِيًّا جِدًّا",
+      "لِأَنَّهُ كَانَ مَلِكًا"
+     ],
+     "answer": 0,
+     "quote": "وَكَسَبَ قُلُوبَ النَّاسِ، لِأَنَّهُ اسْتَعْمَلَ لُغَةً بَسِيطَةً"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَقُولَ أَيْنَ أَصْبَحَ أَحْمَدُ الْيَسَوِيُّ مَشْهُورًا.",
+     "أَسْتَطِيعُ أَنْ أَشْرَحَ لِمَاذَا أَحَبَّهُ النَّاسُ.",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «لِأَنَّ» لِأُعْطِيَ سَبَبًا."
+    ]
+   },
+   {
+    "id": 4,
+    "type": "story",
+    "title": "مَا الْحِكْمَةُ؟",
+    "image": "",
+    "audioUrl": "",
+    "content": "تُسَاعِدُنَا الْحِكْمَةُ عَلَى فَهْمِ سَبَبِ أَعْمَالِنَا وَهَدَفِهَا. وَبِدُونِهَا، تَكُونُ الْقَوَاعِدُ وَالْوَاجِبَاتُ مُجَرَّدَ أَعْمَالٍ فَارِغَةٍ.\n\nيُجِيبُ الْقَانُونُ وَالْقَوَاعِدُ عَنْ سُؤَالَيْ «مَاذَا؟» وَ«كَيْفَ؟»، لَكِنَّ الْحِكْمَةَ تُجِيبُ عَنْ سُؤَالِ «لِمَاذَا؟». مَعْرِفَةُ أَعْمَالِنَا، وَكَيْفَ نَقُومُ بِهَا، أَمْرٌ مُهِمٌّ. لَكِنَّ سُؤَالَ «لِمَاذَا يَجِبُ أَنْ أَفْعَلَهُ؟» هُوَ أَهَمُّ سُؤَالٍ.\n\nلَا يَكُونُ لِأَعْمَالِنَا مَعْنًى حَقِيقِيٌّ إِلَّا عِنْدَمَا نَعْرِفُ الْهَدَفَ. وَتُصْبِحُ كُلُّ الْقَوَاعِدِ وَالْوَاجِبَاتِ مُهِمَّةً حَقًّا بِسَبَبِ الْحِكْمَةِ.",
+    "vocabulary": [
+     {
+      "word": "سَبَبِ",
+      "definition": "ما يجعل الشيء يحدث؛ جواب «لماذا؟»."
+     },
+     {
+      "word": "هَدَفِهَا",
+      "definition": "الغاية؛ الشيء الذي نريد أن نصل إليه."
+     },
+     {
+      "word": "الْوَاجِبَاتُ",
+      "definition": "أعمال يجب أن نفعلها."
+     },
+     {
+      "word": "أَعْمَالٍ فَارِغَةٍ",
+      "definition": "أعمال ليس فيها معنى ولا روح."
+     },
+     {
+      "word": "الْقَوَاعِدُ",
+      "definition": "ما يقول لنا ماذا نفعل وكيف نفعله."
+     },
+     {
+      "word": "مَعْنًى",
+      "definition": "الفكرة المهمة التي في الشيء."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h4a",
+      "x": 30,
+      "y": 40,
+      "title": "لِمَاذَا؟",
+      "description": "الْحِكْمَةُ تُجِيبُ عَنْ سُؤَالِ «لِمَاذَا؟»."
+     },
+     {
+      "id": "yesevi-a2-ar-h4b",
+      "x": 70,
+      "y": 45,
+      "title": "مَاذَا؟ كَيْفَ؟",
+      "description": "الْقَانُونُ وَالْقَوَاعِدُ تُجِيبُ عَنْ سُؤَالَيْ «مَاذَا؟» وَ«كَيْفَ؟»."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-4",
+      "type": "drag-drop",
+      "title": "الْقَوَاعِدُ أَمِ الْحِكْمَةُ؟",
+      "instructions": "ضَعْ كُلَّ سُؤَالٍ فِي مَجْمُوعَتِهِ.",
+      "question": "عَنْ أَيِّ سُؤَالٍ يُجِيبُ كُلٌّ مِنْهُمَا؟",
+      "dragDropGroups": [
+       {
+        "group": "الْقَانُونُ وَالْقَوَاعِدُ",
+        "items": [
+         "مَاذَا؟",
+         "كَيْفَ؟"
+        ]
+       },
+       {
+        "group": "الْحِكْمَةُ",
+        "items": [
+         "لِمَاذَا؟"
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "الْقَانُونُ وَالْقَوَاعِدُ": [
+        "مَاذَا؟",
+        "كَيْفَ؟"
+       ],
+       "الْحِكْمَةُ": [
+        "لِمَاذَا؟"
+       ]
+      },
+      "explanation": "«يُجِيبُ الْقَانُونُ وَالْقَوَاعِدُ عَنْ سُؤَالَيْ «مَاذَا؟» وَ«كَيْفَ؟»، لَكِنَّ الْحِكْمَةَ تُجِيبُ عَنْ سُؤَالِ «لِمَاذَا؟»».",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "اقْرَأِ الْفِقْرَةَ الثَّانِيَةَ."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-4-without",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: بِدُونِهَا …",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«وَبِدُونِهَا، تَكُونُ الْقَوَاعِدُ وَالْوَاجِبَاتُ مُجَرَّدَ أَعْمَالٍ فَارِغَةٍ.» مَا مَعْنَى «بِدُونِهَا»؟",
+      "options": [
+       "إِذَا لَمْ تَكُنِ الْحِكْمَةُ مَوْجُودَةً",
+       "مَعَ الْحِكْمَةِ",
+       "قَبْلَ الْحِكْمَةِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«بدون + اسم أو ضمير» معناه: إذا لم يكن الشيء موجودًا. «بدونها» = بدون الحكمة. و«لا … إلّا عندما» تعني: فقط عندما.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "إِلَى مَاذَا تَرْجِعُ «ـهَا»؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-4-linkers",
+      "type": "choose-form",
+      "title": "تَدَرَّبْ: لَكِنَّ، لَا … إِلَّا، بِسَبَبِ",
+      "instructions": "اخْتَرِ الصِّيغَةَ الصَّحِيحَةَ.",
+      "question": "أَيُّ كَلِمَةٍ تُنَاسِبُ؟",
+      "formChoices": [
+       {
+        "sentence": "الْقَوَاعِدُ تُجِيبُ عَنْ «كَيْفَ؟»، [choice] الْحِكْمَةَ تُجِيبُ عَنْ «لِمَاذَا؟».",
+        "options": [
+         "لَكِنَّ",
+         "بِسَبَبِ",
+         "بِدُونِ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "لَا يَكُونُ لِأَعْمَالِنَا مَعْنًى [choice] عِنْدَمَا نَعْرِفُ الْهَدَفَ.",
+        "options": [
+         "إِلَّا",
+         "لَكِنَّ",
+         "ثُمَّ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "تُصْبِحُ الْقَوَاعِدُ مُهِمَّةً [choice] الْحِكْمَةِ.",
+        "options": [
+         "بِسَبَبِ",
+         "لَكِنَّ",
+         "إِلَّا"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "«لكنّ» لفكرة مختلفة، و«لا … إلّا» للحصر، و«بسبب + اسم» للسبب.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ارْجِعْ إِلَى الْفِقْرَتَيْنِ الثَّانِيَةِ وَالثَّالِثَةِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-4-why",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: لِمَاذَا نَفْعَلُهُ؟",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنْ قَاعِدَةٍ فِي مَدْرَسَتِكَ.",
+      "question": "مَا الْقَاعِدَةُ؟ وَلِمَاذَا نَتْبَعُهَا؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «لأنّ» و«بدون».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«الْقَاعِدَةُ: …»",
+        "mode": "Individual",
+        "example": "الْقَاعِدَةُ: نَرْفَعُ أَيْدِيَنَا قَبْلَ أَنْ نَتَكَلَّمَ."
+       },
+       {
+        "question": "«نَفْعَلُ ذَلِكَ لِأَنَّ …»",
+        "mode": "Individual",
+        "example": "نَفْعَلُ ذَلِكَ لِأَنَّ كُلَّ طَالِبٍ يُرِيدُ أَنْ يَتَكَلَّمَ."
+       },
+       {
+        "question": "«بِدُونِ هَذِهِ الْقَاعِدَةِ، …»",
+        "mode": "Pair",
+        "example": "بِدُونِ هَذِهِ الْقَاعِدَةِ، لَا نَسْمَعُ بَعْضَنَا."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "خَمِّنْ أَوَّلًا: عَنْ أَيِّ سُؤَالٍ تُجِيبُ الْحِكْمَةُ؟",
+     "options": [
+      "لِمَاذَا؟",
+      "أَيْنَ؟",
+      "مَتَى؟"
+     ],
+     "answer": 0,
+     "quote": "لَكِنَّ الْحِكْمَةَ تُجِيبُ عَنْ سُؤَالِ «لِمَاذَا؟»"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَشْرَحَ الْحِكْمَةَ بِكَلِمَاتٍ بَسِيطَةٍ.",
+     "أَسْتَطِيعُ أَنْ أَقُولَ عَنْ أَيِّ سُؤَالٍ تُجِيبُ الْقَوَاعِدُ، وَعَنْ أَيِّ سُؤَالٍ تُجِيبُ الْحِكْمَةُ.",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «بِدُونِ» وَ«لَكِنَّ» وَ«لَا … إِلَّا»."
+    ]
+   },
+   {
+    "id": 5,
+    "type": "story",
+    "title": "الطِّفْلُ الَّذِي احْتَرَمَ الْقُرْآنَ",
+    "image": "",
+    "audioUrl": "",
+    "content": "تُحِبُّ الشُّعُوبُ التُّرْكِيَّةُ أَحْمَدَ الْيَسَوِيَّ حُبًّا عَمِيقًا فِي أَمَاكِنَ كَثِيرَةٍ، مِنَ الْأَنَاضُولِ إِلَى الْبَلْقَانِ. وَالْيَوْمَ، هُنَاكَ قِصَصٌ جَمِيلَةٌ كَثِيرَةٌ عَنْ حَيَاتِهِ.\n\nوَهَذَا مِثَالٌ وَاحِدٌ:\n\nتَقُولُ قِصَّةٌ مَشْهُورَةٌ إِنَّ أَحْمَدَ الْيَسَوِيَّ كَانَ جَالِسًا يَوْمًا أَمَامَ مَدْرَسَتِهِ. فَرَأَى مَجْمُوعَةً مِنَ الْأَطْفَالِ يَمُرُّونَ. كَانُوا ذَاهِبِينَ إِلَى الْمَسْجِدِ لِيَدْرُسُوا الْقُرْآنَ. كَانَ أَكْثَرُهُمْ يَحْمِلُونَ مَصَاحِفَهُمْ فِي حَقَائِبَ عَلَى أَكْتَافِهِمْ. لَكِنَّ طِفْلًا وَاحِدًا كَانَ يَحْمِلُ الْمُصْحَفَ فَوْقَ رَأْسِهِ لِيُظْهِرَ احْتِرَامًا كَبِيرًا. فَنَظَرَ أَحْمَدُ الْيَسَوِيُّ إِلَى ذَلِكَ بِابْتِسَامَةٍ دَافِئَةٍ.\n\nوَعِنْدَمَا كَانَ هَذَا الطِّفْلُ نَفْسُهُ رَاجِعًا مِنَ الدَّرْسِ، مَشَى إِلَى الْخَلْفِ. فَهُوَ لَمْ يُرِدْ أَنْ يُدِيرَ ظَهْرَهُ لِمُعَلِّمِهِ. رَأَى أَحْمَدُ الْيَسَوِيُّ ذَلِكَ، وَفَهِمَ الْمَعْنَى الْجَمِيلَ فِي فِعْلِ الطِّفْلِ. وَقَالَ لِلْوَلَدِ: «يَا بُنَيَّ! اطْلُبِ الْإِذْنَ مِنْ وَالِدَيْكَ، وَتَعَالَ إِلَى دُرُوسِي». فَأَخَذَ الطِّفْلُ الْإِذْنَ مِنْ أُسْرَتِهِ، وَجَاءَ إِلَى مَدْرَسَةِ الْيَسَوِيِّ. وَدَرَسَ هُنَاكَ سَنَوَاتٍ كَثِيرَةً. كَانَ تِلْمِيذًا جَيِّدًا جِدًّا، وَصَارَ أَقْرَبَ إِلَى اللهِ. وَكَانَ اسْمُ هَذَا الطِّفْلِ سُلَيْمَانَ.",
+    "vocabulary": [
+     {
+      "word": "الْمَسْجِدِ",
+      "definition": "مكان يصلّي فيه المسلمون ويتعلّمون القرآن."
+     },
+     {
+      "word": "ابْتِسَامَةٍ دَافِئَةٍ",
+      "definition": "ابتسامة لطيفة فيها محبة."
+     },
+     {
+      "word": "يُدِيرَ ظَهْرَهُ",
+      "definition": "يجعل ظهره إلى شخص، فلا ينظر إليه."
+     },
+     {
+      "word": "الْإِذْنَ",
+      "definition": "أن يقول لك شخص: «نعم، تستطيع أن تفعل ذلك»."
+     },
+     {
+      "word": "صَارَ أَقْرَبَ",
+      "definition": "أصبح أكثر قربًا."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h5a",
+      "x": 30,
+      "y": 40,
+      "title": "الْمُصْحَفُ فَوْقَ الرَّأْسِ",
+      "description": "كَانَ طِفْلٌ وَاحِدٌ يَحْمِلُ الْمُصْحَفَ فَوْقَ رَأْسِهِ لِيُظْهِرَ احْتِرَامًا كَبِيرًا."
+     },
+     {
+      "id": "yesevi-a2-ar-h5b",
+      "x": 70,
+      "y": 45,
+      "title": "الْمَشْيُ إِلَى الْخَلْفِ",
+      "description": "مَشَى الطِّفْلُ إِلَى الْخَلْفِ، لِأَنَّهُ لَمْ يُرِدْ أَنْ يُدِيرَ ظَهْرَهُ لِمُعَلِّمِهِ."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-5",
+      "type": "sequencing",
+      "title": "الْقِصَّةُ بِالتَّرْتِيبِ",
+      "instructions": "رَتِّبْ مَا حَدَثَ.",
+      "question": "مَاذَا حَدَثَ أَوَّلًا؟",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "رَأَى أَحْمَدُ الْيَسَوِيُّ أَطْفَالًا ذَاهِبِينَ إِلَى الْمَسْجِدِ."
+       },
+       {
+        "id": "2",
+        "text": "حَمَلَ طِفْلٌ وَاحِدٌ الْمُصْحَفَ فَوْقَ رَأْسِهِ."
+       },
+       {
+        "id": "3",
+        "text": "رَجَعَ الطِّفْلُ مِنَ الدَّرْسِ، وَمَشَى إِلَى الْخَلْفِ."
+       },
+       {
+        "id": "4",
+        "text": "دَعَاهُ أَحْمَدُ الْيَسَوِيُّ إِلَى دُرُوسِهِ."
+       },
+       {
+        "id": "5",
+        "text": "دَرَسَ الطِّفْلُ سُلَيْمَانُ فِي مَدْرَسَةِ الْيَسَوِيِّ سَنَوَاتٍ كَثِيرَةً."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "explanation": "الفصل الخامس: الأطفال ← المصحف فوق الرأس ← المشي إلى الخلف ← الدعوة ← الدراسة سنوات.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ارْجِعْ إِلَى الْفِقْرَتَيْنِ الْأَخِيرَتَيْنِ."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-5-was-doing",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: كَانَ جَالِسًا، كَانَ يَحْمِلُ",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«كَانَ أَحْمَدُ الْيَسَوِيُّ جَالِسًا يَوْمًا أَمَامَ مَدْرَسَتِهِ … كَانَ طِفْلٌ وَاحِدٌ يَحْمِلُ الْمُصْحَفَ.» مَاذَا تُظْهِرُ «كَانَ يَحْمِلُ»؟",
+      "options": [
+       "شَيْئًا كَانَ يَحْدُثُ فِي ذَلِكَ الْوَقْتِ فِي الْمَاضِي",
+       "شَيْئًا سَيَحْدُثُ غَدًا",
+       "أَمْرًا"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«كان + المضارع» (كان يحمل) و«كان + اسم الفاعل» (كان جالسًا، كانوا ذاهبين) لشيء كان يحدث في الماضي، مثل صورة من القصة.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "هَلِ الْفِعْلُ انْتَهَى بِسُرْعَةٍ أَمْ كَانَ مُسْتَمِرًّا؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-5-story",
+      "type": "word-bank",
+      "title": "تَدَرَّبْ: احْكِ الْقِصَّةَ",
+      "instructions": "ضَعِ الْكَلِمَةَ الْمُنَاسِبَةَ فِي الْفَرَاغِ.",
+      "question": "كَيْفَ تَسِيرُ الْقِصَّةُ؟",
+      "fillBlanksText": "كَانَ الْأَطْفَالُ [blank] إِلَى الْمَسْجِدِ. كَانَ أَكْثَرُهُمْ [blank] مَصَاحِفَهُمْ فِي حَقَائِبَ. وَعِنْدَمَا كَانَ الطِّفْلُ [blank] مِنَ الدَّرْسِ، مَشَى إِلَى الْخَلْفِ.",
+      "wordBank": [
+       "ذَاهِبِينَ",
+       "يَحْمِلُونَ",
+       "رَاجِعًا",
+       "حَمَلَ"
+      ],
+      "correctAnswer": [
+       "ذَاهِبِينَ",
+       "يَحْمِلُونَ",
+       "رَاجِعًا"
+      ],
+      "explanation": "بعد «كان» يأتي المضارع (يحملون) أو اسم الفاعل (ذاهبين، راجعًا) منصوبًا.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ارْجِعْ إِلَى الْفِقْرَتَيْنِ الْأَخِيرَتَيْنِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-5-respect",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: كَيْفَ أُظْهِرُ الِاحْتِرَامَ؟",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنِ الِاحْتِرَامِ.",
+      "question": "كَيْفَ تُظْهِرُ الِاحْتِرَامَ لِلْكُتُبِ وَالْمُعَلِّمِينَ وَالْكِبَارِ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «كنتُ + المضارع» و«لأنّ».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«أُظْهِرُ الِاحْتِرَامَ لِـ… عِنْدَمَا …»",
+        "mode": "Individual",
+        "example": "أُظْهِرُ الِاحْتِرَامَ لِمُعَلِّمِي عِنْدَمَا أَسْتَمِعُ إِلَيْهِ."
+       },
+       {
+        "question": "«عِنْدَمَا كُنْتُ صَغِيرًا، كُنْتُ …»",
+        "mode": "Individual",
+        "example": "عِنْدَمَا كُنْتُ صَغِيرًا، كُنْتُ أُقَبِّلُ يَدَ جَدَّتِي."
+       },
+       {
+        "question": "«لَا … لِأَنَّ …»",
+        "mode": "Pair",
+        "example": "لَا أَضَعُ الْمُصْحَفَ عَلَى الْأَرْضِ، لِأَنَّنِي أَحْتَرِمُهُ."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "خَمِّنْ أَوَّلًا: كَيْفَ حَمَلَ طِفْلٌ وَاحِدٌ مُصْحَفَهُ؟",
+     "options": [
+      "فَوْقَ رَأْسِهِ",
+      "فِي حَقِيبَةٍ عَلَى كَتِفِهِ",
+      "فِي يَدِهِ"
+     ],
+     "answer": 0,
+     "quote": "لَكِنَّ طِفْلًا وَاحِدًا كَانَ يَحْمِلُ الْمُصْحَفَ فَوْقَ رَأْسِهِ"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَحْكِيَ قِصَّةَ الطِّفْلِ الَّذِي احْتَرَمَ الْقُرْآنَ.",
+     "أَسْتَطِيعُ أَنْ أَشْرَحَ كَيْفَ أَظْهَرَ الطِّفْلُ احْتِرَامَهُ.",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «كَانَ + الْمُضَارِعِ» لِشَيْءٍ كَانَ يَحْدُثُ فِي الْمَاضِي."
+    ]
+   },
+   {
+    "id": 6,
+    "type": "story",
+    "title": "الْحَطَبُ تَحْتَ الْمَطَرِ",
+    "image": "",
+    "audioUrl": "",
+    "content": "فِي يَوْمٍ مِنَ الْأَيَّامِ، أَرْسَلَ أَحْمَدُ الْيَسَوِيُّ سُلَيْمَانَ وَأَصْدِقَاءَهُ لِيَجْمَعُوا الْحَطَبَ مِنَ الْحُقُولِ. كَانَ هَذَا الْحَطَبُ لِطَبْخِ الطَّعَامِ لِلتَّلَامِيذِ وَالضُّيُوفِ. وَفِي طَرِيقِ الْعَوْدَةِ، بَدَأَ الْمَطَرُ يَنْزِلُ. كَانَ سُلَيْمَانُ يَعْرِفُ أَنَّ الْحَطَبَ الْجَافَّ فَقَطْ يَحْتَرِقُ جَيِّدًا، فَأَرَادَ أَنْ يُبْقِيَهُ جَافًّا. فَخَلَعَ مِعْطَفَهُ، وَلَفَّهُ حَوْلَ حَطَبِهِ. وَعِنْدَمَا رَجَعَ الْأَطْفَالُ إِلَى الْمَدْرَسَةِ، كَانَ كُلُّ الْحَطَبِ الْآخَرِ مُبْتَلًّا، وَلَمْ يَحْتَرِقْ. لَكِنَّ حَطَبَ سُلَيْمَانَ كَانَ جَافًّا، وَاحْتَرَقَ بِسُهُولَةٍ. رَأَى أَحْمَدُ الْيَسَوِيُّ أَنَّ الْوَلَدَ يَحْتَرِمُ وَاجِبَهُ احْتِرَامًا كَبِيرًا، وَيُحِبُّهُ. فَقَالَ لَهُ: «يَا بُنَيَّ! لَقَدْ فَعَلْتَ هَذَا بِقَلْبٍ حَكِيمٍ. مِنَ الْآنَ، اسْمُكَ حَكِيمْ سُلَيْمَانْ (سُلَيْمَانُ الْحَكِيمُ)».",
+    "vocabulary": [
+     {
+      "word": "الْحَطَبَ",
+      "definition": "خشب يابس نحرقه للطبخ أو الدفء."
+     },
+     {
+      "word": "خَلَعَ",
+      "definition": "أخرج ثوبًا من جسمه."
+     },
+     {
+      "word": "لَفَّهُ",
+      "definition": "وضع الثوب حول الشيء من كل جهة."
+     },
+     {
+      "word": "وَاجِبَهُ",
+      "definition": "العمل الذي يجب عليه أن يفعله."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h6a",
+      "x": 30,
+      "y": 40,
+      "title": "الْمَطَرُ",
+      "description": "وَفِي طَرِيقِ الْعَوْدَةِ، بَدَأَ الْمَطَرُ يَنْزِلُ."
+     },
+     {
+      "id": "yesevi-a2-ar-h6b",
+      "x": 70,
+      "y": 45,
+      "title": "الْحَطَبُ الْجَافُّ",
+      "description": "كَانَ حَطَبُ سُلَيْمَانَ جَافًّا، وَاحْتَرَقَ بِسُهُولَةٍ."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-6",
+      "type": "true-false",
+      "title": "الْحَطَبُ الْآخَرُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "كَانَ كُلُّ الْحَطَبِ جَافًّا عِنْدَمَا رَجَعَ الْأَطْفَالُ.",
+      "correctAnswer": false,
+      "explanation": "خطأ. «كَانَ كُلُّ الْحَطَبِ الْآخَرِ مُبْتَلًّا، وَلَمْ يَحْتَرِقْ».",
+      "feedback": {
+       "correct": "صَحِيحٌ: الْجُمْلَةُ خَطَأٌ.",
+       "incorrect": "اقْرَأِ الْجُمَلَ الْأَخِيرَةَ."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-6-however",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: لَكِنَّ حَطَبَ سُلَيْمَانَ …",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«كَانَ كُلُّ الْحَطَبِ الْآخَرِ مُبْتَلًّا … لَكِنَّ حَطَبَ سُلَيْمَانَ كَانَ جَافًّا.» مَاذَا تُظْهِرُ «لَكِنَّ»؟",
+      "options": [
+       "فِكْرَةً مُخْتَلِفَةً",
+       "سَبَبًا",
+       "وَقْتًا"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«لكنّ» تُظهر فكرة مختلفة، وبعدها اسم منصوب (لكنّ حطبَ). و«فَـ» تُظهر النتيجة: فأراد أن يُبقيه جافًّا، فخلع معطفه.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "هَلِ الْحَطَبَانِ مِثْلُ بَعْضِهِمَا؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-6-linkers",
+      "type": "choose-form",
+      "title": "تَدَرَّبْ: فَـ، لَكِنَّ، مِنَ الْآنَ",
+      "instructions": "اخْتَرِ الصِّيغَةَ الصَّحِيحَةَ.",
+      "question": "أَيُّ كَلِمَةٍ تُنَاسِبُ؟",
+      "formChoices": [
+       {
+        "sentence": "بَدَأَ الْمَطَرُ يَنْزِلُ، [choice]خَلَعَ سُلَيْمَانُ مِعْطَفَهُ.",
+        "options": [
+         "فَـ",
+         "لَكِنَّ",
+         "مِنَ الْآنَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "الْحَطَبُ الْآخَرُ لَمْ يَحْتَرِقْ، [choice] حَطَبَ سُلَيْمَانَ احْتَرَقَ.",
+        "options": [
+         "لَكِنَّ",
+         "فَـ",
+         "مِنَ الْآنَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "[choice]، اسْمُكَ حَكِيمْ سُلَيْمَانْ.",
+        "options": [
+         "مِنَ الْآنَ",
+         "لَكِنَّ",
+         "فَـ"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "«فَـ» للنتيجة، و«لكنّ» لفكرة مختلفة، و«من الآن» لبداية شيء جديد.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "نَتِيجَةٌ أَمْ فِكْرَةٌ مُخْتَلِفَةٌ أَمْ بِدَايَةٌ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-6-my-duty",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: عَمَلٌ أَفْعَلُهُ جَيِّدًا",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنْ وَاجِبٍ تَفْعَلُهُ جَيِّدًا.",
+      "question": "مَا الْوَاجِبُ؟ وَكَيْفَ تَفْعَلُهُ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «فَـ» و«لكنّ».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«وَاجِبِي فِي الْبَيْتِ …»",
+        "mode": "Individual",
+        "example": "وَاجِبِي فِي الْبَيْتِ أَنْ أُسَاعِدَ أُمِّي فِي الْمَطْبَخِ."
+       },
+       {
+        "question": "«… فَـ…»",
+        "mode": "Individual",
+        "example": "كَانَتْ أُمِّي تَعْبَانَةً، فَغَسَلْتُ الصُّحُونَ."
+       },
+       {
+        "question": "«لَكِنَّ …»",
+        "mode": "Pair",
+        "example": "الْعَمَلُ صَعْبٌ، لَكِنَّنِي أُحِبُّهُ."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "خَمِّنْ أَوَّلًا: مَاذَا فَعَلَ سُلَيْمَانُ لِيُبْقِيَ الْحَطَبَ جَافًّا؟",
+     "options": [
+      "لَفَّ مِعْطَفَهُ حَوْلَهُ",
+      "رَكَضَ إِلَى الْبَيْتِ",
+      "جَلَسَ تَحْتَ شَجَرَةٍ"
+     ],
+     "answer": 0,
+     "quote": "فَخَلَعَ مِعْطَفَهُ، وَلَفَّهُ حَوْلَ حَطَبِهِ"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَحْكِيَ قِصَّةَ الْحَطَبِ تَحْتَ الْمَطَرِ.",
+     "أَسْتَطِيعُ أَنْ أَشْرَحَ لِمَاذَا صَارَ اسْمُ سُلَيْمَانَ «الْحَكِيمَ».",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «فَـ» وَ«لَكِنَّ» وَ«مِنَ الْآنَ»."
+    ]
+   },
+   {
+    "id": 7,
+    "type": "story",
+    "title": "حَكِيمْ آتَا فِي خُوَارِزْمَ",
+    "image": "",
+    "audioUrl": "",
+    "content": "تَعَلَّمَ سُلَيْمَانُ مِنْ مُعَلِّمِهِ أَشْيَاءَ كَثِيرَةً جِدًّا، وَنَشَأَ تَحْتَ إِرْشَادِهِ. وَفِيمَا بَعْدُ، عَرَفَهُ النَّاسُ بِاسْمِ حَكِيمْ آتَا. وَبَعْدَ أَنْ أَنْهَى تَعْلِيمَهُ الصُّوفِيَّ، تَرَكَ حَكِيمْ آتَا مِنْطَقَةَ يَسِي، وَانْتَقَلَ إِلَى خُوَارِزْمَ. وَهَذَا الْمَكَانُ الْيَوْمَ فِي أُوزْبَكِسْتَانَ وَتُرْكُمَانِسْتَانَ. وَهُنَاكَ، عَلَّمَ النَّاسَ. وَمِثْلَ شَيْخِهِ أَحْمَدَ الْيَسَوِيِّ تَمَامًا، كَتَبَ حَكِيمْ آتَا أَيْضًا أَشْعَارًا بِاللُّغَةِ التُّرْكِيَّةِ.",
+    "vocabulary": [
+     {
+      "word": "تَعْلِيمَهُ",
+      "definition": "ما درسه وتعلّمه عند معلّمه."
+     },
+     {
+      "word": "مِنْطَقَةَ",
+      "definition": "أرض أو مكان واسع حول مدينة."
+     },
+     {
+      "word": "أَشْعَارًا",
+      "definition": "جمع شعر؛ كلام جميل له وزن وقافية."
+     }
+    ],
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h7a",
+      "x": 30,
+      "y": 40,
+      "title": "خُوَارِزْمُ",
+      "description": "انْتَقَلَ حَكِيمْ آتَا إِلَى خُوَارِزْمَ، وَهَذَا الْمَكَانُ الْيَوْمَ فِي أُوزْبَكِسْتَانَ وَتُرْكُمَانِسْتَانَ."
+     },
+     {
+      "id": "yesevi-a2-ar-h7b",
+      "x": 70,
+      "y": 45,
+      "title": "أَشْعَارٌ بِالتُّرْكِيَّةِ",
+      "description": "مِثْلَ شَيْخِهِ أَحْمَدَ الْيَسَوِيِّ، كَتَبَ حَكِيمْ آتَا أَيْضًا أَشْعَارًا بِاللُّغَةِ التُّرْكِيَّةِ."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-7",
+      "type": "multiple-choice",
+      "title": "اسْمُهُ الْجَدِيدُ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "بِأَيِّ اسْمٍ عَرَفَ النَّاسُ سُلَيْمَانَ فِيمَا بَعْدُ؟",
+      "options": [
+       "حَكِيمْ آتَا",
+       "أَرْسَلَانُ بَابَا",
+       "بِيرِ تُرْكِسْتَانَ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«وَفِيمَا بَعْدُ، عَرَفَهُ النَّاسُ بِاسْمِ حَكِيمْ آتَا».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "اقْرَأِ الْجُمْلَةَ الثَّانِيَةَ."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-7-after",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: بَعْدَ أَنْ أَنْهَى …",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«وَبَعْدَ أَنْ أَنْهَى تَعْلِيمَهُ الصُّوفِيَّ، تَرَكَ حَكِيمْ آتَا مِنْطَقَةَ يَسِي.» مَاذَا حَدَثَ أَوَّلًا؟",
+      "options": [
+       "أَنْهَى تَعْلِيمَهُ",
+       "تَرَكَ يَسِي",
+       "كَتَبَ أَشْعَارًا"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«بعد أن + الماضي» للحدث الأول: أنهى تعليمه ← ثم ترك يسي. و«مثل + اسم» للمقارنة: مثل شيخه أحمد اليسوي.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "مَا الْفِعْلُ بَعْدَ «بَعْدَ أَنْ»؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-7-forms",
+      "type": "choose-form",
+      "title": "تَدَرَّبْ: بَعْدَ أَنْ، مِثْلَ، تَحْتَ",
+      "instructions": "اخْتَرِ الصِّيغَةَ الصَّحِيحَةَ.",
+      "question": "أَيُّ كَلِمَةٍ تُنَاسِبُ؟",
+      "formChoices": [
+       {
+        "sentence": "[choice] أَنْهَى تَعْلِيمَهُ، انْتَقَلَ إِلَى خُوَارِزْمَ.",
+        "options": [
+         "بَعْدَ أَنْ",
+         "مِثْلَ",
+         "تَحْتَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "[choice] شَيْخِهِ، كَتَبَ أَشْعَارًا بِالتُّرْكِيَّةِ.",
+        "options": [
+         "مِثْلَ",
+         "بَعْدَ أَنْ",
+         "تَحْتَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "نَشَأَ سُلَيْمَانُ [choice] إِرْشَادِ مُعَلِّمِهِ.",
+        "options": [
+         "تَحْتَ",
+         "مِثْلَ",
+         "بَعْدَ أَنْ"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "«بعد أن + فعل ماضٍ»، و«مثل + اسم» للمقارنة، و«تحت إرشاده» معناه: والمعلّم يرشده.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "هَلْ بَعْدَ الْفَرَاغِ فِعْلٌ أَمِ اسْمٌ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-7-like-teacher",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: مِثْلَ مُعَلِّمِي",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنْ شَخْصٍ تَتَعَلَّمُ مِنْهُ.",
+      "question": "مَاذَا تَفْعَلُ مِثْلَهُ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «مثل» و«بعد أن».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«مِثْلَ … ، أَنَا أَيْضًا …»",
+        "mode": "Individual",
+        "example": "مِثْلَ أَبِي، أَنَا أَيْضًا أَسْتَيْقِظُ مُبَكِّرًا."
+       },
+       {
+        "question": "«بَعْدَ أَنْ …»",
+        "mode": "Individual",
+        "example": "بَعْدَ أَنْ أُنْهِيَ الْمَدْرَسَةَ، سَأَدْرُسُ الطِّبَّ."
+       },
+       {
+        "question": "«تَعَلَّمْتُ مِنْ … أَنْ …»",
+        "mode": "Pair",
+        "example": "تَعَلَّمْتُ مِنْ مُعَلِّمَتِي أَنْ أَقْرَأَ كُلَّ يَوْمٍ."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "find",
+     "question": "ابْحَثْ بِسُرْعَةٍ: أَيْنَ خُوَارِزْمُ الْيَوْمَ؟",
+     "options": [
+      "فِي أُوزْبَكِسْتَانَ وَتُرْكُمَانِسْتَانَ",
+      "فِي كَازَاخِسْتَانَ",
+      "فِي الْأَنَاضُولِ"
+     ],
+     "answer": 0,
+     "quote": "وَهَذَا الْمَكَانُ الْيَوْمَ فِي أُوزْبَكِسْتَانَ وَتُرْكُمَانِسْتَانَ"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَقُولَ مَاذَا فَعَلَ سُلَيْمَانُ بَعْدَ تَعْلِيمِهِ الصُّوفِيِّ.",
+     "أَسْتَطِيعُ أَنْ أُقَارِنَ حَكِيمْ آتَا بِشَيْخِهِ.",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «بَعْدَ أَنْ + الْمَاضِي» وَ«مِثْلَ»."
+    ]
+   },
+   {
+    "id": 8,
+    "type": "story",
+    "title": "كَلِمَاتُ حَكِيمْ آتَا",
+    "image": "",
+    "audioUrl": "",
+    "content": "لَيْسَ حَكِيمْ آتَا مَشْهُورًا مِثْلَ مُعَلِّمِهِ أَحْمَدَ الْيَسَوِيِّ. لَكِنَّهُ مِنْ أَوَائِلِ الْمُعَلِّمِينَ الَّذِينَ عَلَّمُوا التُّرْكَ الْإِسْلَامَ وَالْأَخْلَاقَ الْحَسَنَةَ. وَفِي بِدَايَةِ دُخُولِ التُّرْكِ فِي الْإِسْلَامِ، أَرْشَدَهُمْ بِكَلِمَاتِهِ الْحَكِيمَةِ. وَيَعْرِفُهُ النَّاسُ بِكَلِمَاتِهِ الْمَشْهُورَةِ: «انْظُرْ إِلَى كُلِّ زَائِرٍ كَأَنَّهُ الْخَضِرُ، وَإِلَى كُلِّ لَيْلَةٍ كَأَنَّهَا لَيْلَةُ الْقَدْرِ». (Her geleni Hızır, her geceyi Kadir bil). وَلَهُ أَيْضًا كَلِمَاتٌ جَمِيلَةٌ عَنِ التَّوَاضُعِ: «الْآخَرُونَ قَمْحٌ، وَنَحْنُ تِبْنٌ (saman)؛ الْآخَرُونَ طَيِّبُونَ، وَنَحْنُ سَيِّئُونَ (yaman)». (Başkası buğday biz saman, başkası yahşi biz yaman).\n\nوَمَا زَالَ الشَّعْبُ التُّرْكِيُّ يَتَذَكَّرُ هَذِهِ الْكَلِمَاتِ إِلَى الْيَوْمِ.",
+    "vocabulary": [],
+    "hotspots": [
+     {
+      "id": "yesevi-a2-ar-h8a",
+      "x": 30,
+      "y": 40,
+      "title": "كُلُّ زَائِرٍ",
+      "description": "قَالَ حَكِيمْ آتَا: «انْظُرْ إِلَى كُلِّ زَائِرٍ كَأَنَّهُ الْخَضِرُ، وَإِلَى كُلِّ لَيْلَةٍ كَأَنَّهَا لَيْلَةُ الْقَدْرِ»."
+     },
+     {
+      "id": "yesevi-a2-ar-h8b",
+      "x": 70,
+      "y": 45,
+      "title": "التَّوَاضُعُ",
+      "description": "لِحَكِيمْ آتَا كَلِمَاتٌ جَمِيلَةٌ عَنِ التَّوَاضُعِ: «الْآخَرُونَ قَمْحٌ، وَنَحْنُ تِبْنٌ»."
+     }
+    ],
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-quick-8",
+      "type": "true-false",
+      "title": "مَشْهُورٌ مِثْلَ مُعَلِّمِهِ؟",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "حَكِيمْ آتَا مَشْهُورٌ مِثْلَ مُعَلِّمِهِ أَحْمَدَ الْيَسَوِيِّ.",
+      "correctAnswer": false,
+      "explanation": "خطأ. «لَيْسَ حَكِيمْ آتَا مَشْهُورًا مِثْلَ مُعَلِّمِهِ أَحْمَدَ الْيَسَوِيِّ».",
+      "feedback": {
+       "correct": "صَحِيحٌ: الْجُمْلَةُ خَطَأٌ.",
+       "incorrect": "اقْرَأِ الْجُمْلَةَ الْأُولَى."
+      }
+     }
+    ],
+    "languageFocusExercises": [
+     {
+      "id": "yesevi-a2-ar-language-8-not-as",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: لَيْسَ مَشْهُورًا مِثْلَ …",
+      "instructions": "اقْرَأْ، ثُمَّ اخْتَرْ.",
+      "question": "«لَيْسَ حَكِيمْ آتَا مَشْهُورًا مِثْلَ مُعَلِّمِهِ.» مَا مَعْنَى هَذِهِ الْجُمْلَةِ؟",
+      "options": [
+       "أَحْمَدُ الْيَسَوِيُّ أَشْهَرُ مِنْ حَكِيمْ آتَا",
+       "حَكِيمْ آتَا أَشْهَرُ مِنْ مُعَلِّمِهِ",
+       "هُمَا غَيْرُ مَشْهُورَيْنِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "«ليس + خبر منصوب + مثل» للمقارنة: ليس مشهورًا مثل معلّمه = معلّمه أشهر منه. و«من أوائل» = من أوّل.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "مَنْ أَشْهَرُ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-8-forms",
+      "type": "choose-form",
+      "title": "تَدَرَّبْ: لَيْسَ … مِثْلَ، مِنْ أَوَائِلِ، كَأَنَّ",
+      "instructions": "اخْتَرِ الصِّيغَةَ الصَّحِيحَةَ.",
+      "question": "أَيُّ كَلِمَةٍ تُنَاسِبُ؟",
+      "formChoices": [
+       {
+        "sentence": "لَيْسَ حَكِيمْ آتَا [choice] مِثْلَ مُعَلِّمِهِ.",
+        "options": [
+         "مَشْهُورًا",
+         "مَشْهُورٌ",
+         "مَشْهُورِينَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "هُوَ [choice] الْمُعَلِّمِينَ الَّذِينَ عَلَّمُوا التُّرْكَ الْإِسْلَامَ.",
+        "options": [
+         "مِنْ أَوَائِلِ",
+         "مِثْلَ",
+         "لَيْسَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "انْظُرْ إِلَى كُلِّ لَيْلَةٍ [choice] لَيْلَةُ الْقَدْرِ.",
+        "options": [
+         "كَأَنَّهَا",
+         "مِثْلَ أَنَّ",
+         "لِأَنَّهَا"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "بعد «ليس» يُنصب الخبر (مشهورًا). «من أوائل + جمع» = من أول. «كأنّها» للتشبيه.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "مُقَارَنَةٌ أَمْ تَرْتِيبٌ أَمْ تَشْبِيهٌ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-8-guests",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: نَسْتَقْبِلُ الضَّيْفَ",
+      "instructions": "اكْتُبْ ثَلَاثَ جُمَلٍ عَنِ اسْتِقْبَالِ الضُّيُوفِ فِي بَيْتِكَ.",
+      "question": "مَاذَا تَفْعَلُونَ عِنْدَمَا يَأْتِي ضَيْفٌ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «كأنّ» و«ليس … مثل».",
+      "feedback": {
+       "correct": "اكْتُبْ ثَلَاثَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«عِنْدَمَا يَأْتِي ضَيْفٌ، …»",
+        "mode": "Individual",
+        "example": "عِنْدَمَا يَأْتِي ضَيْفٌ، نُقَدِّمُ لَهُ الشَّايَ."
+       },
+       {
+        "question": "«نَنْظُرُ إِلَيْهِ كَأَنَّهُ …»",
+        "mode": "Individual",
+        "example": "نَنْظُرُ إِلَيْهِ كَأَنَّهُ وَاحِدٌ مِنَ الْعَائِلَةِ."
+       },
+       {
+        "question": "«لَيْسَ … مِثْلَ …»",
+        "mode": "Pair",
+        "example": "بَيْتُنَا لَيْسَ كَبِيرًا مِثْلَ بَيْتِ جَدِّي، لَكِنَّهُ دَافِئٌ."
+       }
+      ]
+     }
+    ],
+    "beforeYouRead": {
+     "kind": "find",
+     "question": "ابْحَثْ بِسُرْعَةٍ: كَيْفَ نَنْظُرُ إِلَى كُلِّ زَائِرٍ، كَمَا يَقُولُ حَكِيمْ آتَا؟",
+     "options": [
+      "كَأَنَّهُ الْخَضِرُ",
+      "كَأَنَّهُ غَرِيبٌ",
+      "كَأَنَّهُ مَلِكٌ"
+     ],
+     "answer": 0,
+     "quote": "انْظُرْ إِلَى كُلِّ زَائِرٍ كَأَنَّهُ الْخَضِرُ"
+    },
+    "iCan": [
+     "أَسْتَطِيعُ أَنْ أَشْرَحَ لِمَاذَا حَكِيمْ آتَا مُهِمٌّ.",
+     "أَسْتَطِيعُ أَنْ أَشْرَحَ كَلِمَاتِهِ الْمَشْهُورَةَ بِكَلِمَاتٍ بَسِيطَةٍ.",
+     "أَسْتَطِيعُ أَنْ أَسْتَعْمِلَ «لَيْسَ … مِثْلَ» وَ«مِنْ أَوَائِلِ»."
+    ],
+    "groupTask": {
+     "type": "project",
+     "title": "جِدَارُ الْحِكْمَةِ",
+     "time": "١٥ دَقِيقَةً",
+     "groupSize": "٣–٤",
+     "steps": [
+      "اخْتَارُوا ثَلَاثَ جُمَلٍ حَكِيمَةٍ مِنَ الْكِتَابِ: وَاحِدَةً مِنَ الْفَصْلِ ٤، وَوَاحِدَةً مِنَ الْفَصْلَيْنِ ٥–٦، وَوَاحِدَةً مِنَ الْفَصْلِ ٨.",
+      "اكْتُبُوا كُلَّ جُمْلَةٍ عَلَى بِطَاقَةٍ، وَارْسُمُوا لَهَا صُورَةً صَغِيرَةً بِلَا أَشْخَاصٍ.",
+      "تَحْتَ كُلِّ بِطَاقَةٍ، اكْتُبُوا جُمْلَةً وَاحِدَةً: «مَعْنَى هَذَا …».",
+      "ضَعُوا الْبِطَاقَاتِ عَلَى الْجِدَارِ، وَاشْرَحُوا بِطَاقَةً وَاحِدَةً لِلصَّفِّ."
+     ],
+     "share": "تَشْرَحُ كُلُّ مَجْمُوعَةٍ بِطَاقَةً وَاحِدَةً، وَيَقُولُ الصَّفُّ أَيُّ قِصَّةٍ فِي الْكِتَابِ تُظْهِرُ الْفِكْرَةَ نَفْسَهَا.",
+     "solo": "اصْنَعْ بِطَاقَةَ حِكْمَةٍ وَاحِدَةً بِجُمْلَةٍ مِنَ الْكِتَابِ، وَاكْتُبْ جُمْلَتَيْنِ عَنْ مَعْنَاهَا لَكَ."
+    }
+   },
+   {
+    "id": 101,
+    "type": "map",
+    "title": "تُرْكِسْتَانُ أَحْمَدَ الْيَسَوِيِّ",
+    "subtitle": "خَرِيطَةٌ · الْفُصُولُ ١–٨",
+    "content": "",
+    "map": {
+     "baseMap": "centralAsia",
+     "home": {
+      "west": 52,
+      "east": 88,
+      "south": 35,
+      "north": 48
+     },
+     "overlays": [],
+     "features": {
+      "timeSlider": true,
+      "tour": true,
+      "challenge": true,
+      "classroom": true
+     },
+     "time": {
+      "start": 1,
+      "lastYear": 6,
+      "birth": 1,
+      "mode": "stages"
+     },
+     "legend": {},
+     "routes": [],
+     "places": [
+      {
+       "id": "eastTurkestan",
+       "entityId": "yesevi-a-east-turkestan",
+       "lon": 81,
+       "lat": 40.5,
+       "icon": "tent",
+       "tone": "place",
+       "areaRadiusKm": 380,
+       "labelSide": "bottom",
+       "name": "تُرْكِسْتَانُ",
+       "kind": "أَرْضٌ",
+       "text": "يَقُولُ الْمُؤَرِّخُونَ إِنَّ أَحْمَدَ الْيَسَوِيَّ وُلِدَ فِي تُرْكِسْتَانَ فِي النِّصْفِ الثَّانِي مِنَ الْقَرْنِ الْحَادِيَ عَشَرَ.",
+       "teacherNote": "الفصل ٢. في النص العربي: وُلد في صيرام، وهي بلدة في تركستان الغربية."
+      },
+      {
+       "id": "yesi",
+       "entityId": "yesevi-a-yesi",
+       "lon": 68.27,
+       "lat": 43.3,
+       "icon": "dome",
+       "tone": "place",
+       "labelSide": "right",
+       "name": "يَسِي",
+       "kind": "مَدِينَةٌ",
+       "text": "انْتَقَلَ أَحْمَدُ الْيَسَوِيُّ إِلَى يَسِي، وَدَرَسَ عِنْدَ أَرْسَلَانَ بَابَا. ثُمَّ رَجَعَ إِلَيْهَا، وَأَرْشَدَ النَّاسَ هُنَاكَ حَتَّى وَفَاتِهِ سَنَةَ ١١٦٦.",
+       "teacherNote": "الفصل ٢. تُسمّى المدينة اليوم «تركستان»، وهي في كازاخستان.",
+       "question": "مَتَى تُوُفِّيَ أَحْمَدُ الْيَسَوِيُّ؟"
+      },
+      {
+       "id": "bukhara",
+       "entityId": "yesevi-a-bukhara",
+       "lon": 64.42,
+       "lat": 39.77,
+       "icon": "dome",
+       "tone": "place",
+       "labelSide": "left",
+       "name": "بُخَارَى",
+       "kind": "مَدِينَةٌ",
+       "text": "بَعْدَ وَفَاةِ أَرْسَلَانَ بَابَا بِمُدَّةٍ، سَافَرَ أَحْمَدُ الْيَسَوِيُّ إِلَى بُخَارَى.",
+       "teacherNote": "الفصل ٢. بخارى اليوم مدينة مشهورة في أوزبكستان."
+      },
+      {
+       "id": "tashkent",
+       "entityId": "yesevi-a-tashkent",
+       "lon": 69.24,
+       "lat": 41.3,
+       "icon": "city",
+       "tone": "place",
+       "labelSide": "left",
+       "name": "طَشْقَنْدُ",
+       "kind": "مَدِينَةٌ",
+       "text": "أَصْبَحَ أَحْمَدُ الْيَسَوِيُّ مَشْهُورًا بَيْنَ الشُّعُوبِ التُّرْكِيَّةِ قُرْبَ طَشْقَنْدَ وَعَلَى ضِفَافِ نَهْرِ سِيرْ دَارْيَا.",
+       "teacherNote": "الفصل ٣.",
+       "question": "أَيْنَ أَصْبَحَ أَحْمَدُ الْيَسَوِيُّ مَشْهُورًا؟"
+      },
+      {
+       "id": "syrDarya",
+       "entityId": "yesevi-a-syr-darya",
+       "lon": 65.3,
+       "lat": 44.8,
+       "icon": "waves",
+       "tone": "place",
+       "labelSide": "left",
+       "name": "نَهْرُ سِيرْ دَارْيَا",
+       "kind": "نَهْرٌ",
+       "text": "عَرَفَتِ الشُّعُوبُ التُّرْكِيَّةُ عَلَى ضِفَافِ نَهْرِ سِيرْ دَارْيَا أَحْمَدَ الْيَسَوِيَّ جَيِّدًا.",
+       "teacherNote": "الفصل ٣."
+      },
+      {
+       "id": "khwarazm",
+       "entityId": "yesevi-a-khwarazm",
+       "lon": 60.5,
+       "lat": 41.5,
+       "icon": "palm",
+       "tone": "place",
+       "areaRadiusKm": 180,
+       "labelSide": "left",
+       "name": "خُوَارِزْمُ",
+       "kind": "أَرْضٌ",
+       "text": "بَعْدَ أَنْ أَنْهَى حَكِيمْ آتَا تَعْلِيمَهُ الصُّوفِيَّ، تَرَكَ مِنْطَقَةَ يَسِي، وَانْتَقَلَ إِلَى خُوَارِزْمَ.",
+       "teacherNote": "الفصل ٧. كتب أشعارًا بالتركية مثل شيخه.",
+       "question": "مَاذَا كَتَبَ حَكِيمْ آتَا؟"
+      },
+      {
+       "id": "anatolia",
+       "entityId": "yesevi-a-anatolia",
+       "lon": 33.5,
+       "lat": 39.2,
+       "icon": "mountain",
+       "tone": "place",
+       "areaRadiusKm": 400,
+       "labelSide": "bottom",
+       "name": "الْأَنَاضُولُ",
+       "kind": "أَرْضٌ",
+       "text": "تُحِبُّ الشُّعُوبُ التُّرْكِيَّةُ أَحْمَدَ الْيَسَوِيَّ فِي أَمَاكِنَ كَثِيرَةٍ، مِنَ الْأَنَاضُولِ إِلَى الْبَلْقَانِ.",
+       "teacherNote": "الفصل ٥."
+      }
+     ],
+     "towns": [],
+     "seas": [
+      {
+       "id": "aral",
+       "lon": 60,
+       "lat": 45.2,
+       "name": "بَحْرُ آرَالَ"
+      },
+      {
+       "id": "caspian",
+       "lon": 51,
+       "lat": 41.5,
+       "name": "بَحْرُ قَزْوِينَ"
+      }
+     ],
+     "timeline": [
+      {
+       "year": 1,
+       "chapter": 2,
+       "placeId": "eastTurkestan",
+       "camera": {
+        "lon": 80,
+        "lat": 40.5,
+        "zoom": 1.8
+       },
+       "scene": {
+        "kind": "dawn",
+        "placeId": "eastTurkestan"
+       },
+       "label": "الْوِلَادَةُ فِي تُرْكِسْتَانَ"
+      },
+      {
+       "year": 2,
+       "chapter": 2,
+       "placeId": "yesi",
+       "camera": {
+        "lon": 68.5,
+        "lat": 43,
+        "zoom": 2.4
+       },
+       "label": "يَسِي وَأَرْسَلَانُ بَابَا"
+      },
+      {
+       "year": 3,
+       "chapter": 2,
+       "placeId": "bukhara",
+       "camera": {
+        "lon": 65,
+        "lat": 40.3,
+        "zoom": 2.4
+       },
+       "label": "بُخَارَى"
+      },
+      {
+       "year": 4,
+       "chapter": 3,
+       "placeId": "tashkent",
+       "camera": {
+        "lon": 68,
+        "lat": 42.4,
+        "zoom": 2.2
+       },
+       "scene": {
+        "kind": "radiate",
+        "placeId": "yesi",
+        "reach": [
+         "tashkent",
+         "syrDarya"
+        ]
+       },
+       "label": "الشُّهْرَةُ قُرْبَ طَشْقَنْدَ"
+      },
+      {
+       "year": 5,
+       "chapter": 5,
+       "placeId": "anatolia",
+       "camera": {
+        "lon": 45,
+        "lat": 40,
+        "zoom": 1
+       },
+       "scene": {
+        "kind": "journey",
+        "fromId": "yesi",
+        "toIds": [
+         "anatolia"
+        ]
+       },
+       "label": "مِنَ الْأَنَاضُولِ إِلَى الْبَلْقَانِ"
+      },
+      {
+       "year": 6,
+       "chapter": 7,
+       "placeId": "khwarazm",
+       "camera": {
+        "lon": 61,
+        "lat": 41.5,
+        "zoom": 2.2
+       },
+       "label": "حَكِيمْ آتَا"
+      }
+     ],
+     "challenge": [
+      {
+       "id": "yesi",
+       "lon": 68.27,
+       "lat": 43.3,
+       "radiusKm": 120,
+       "prompt": "ابْحَثْ عَنْ يَسِي."
+      },
+      {
+       "id": "bukhara",
+       "lon": 64.42,
+       "lat": 39.77,
+       "radiusKm": 120,
+       "prompt": "ابْحَثْ عَنْ بُخَارَى."
+      },
+      {
+       "id": "tashkent",
+       "lon": 69.24,
+       "lat": 41.3,
+       "radiusKm": 110,
+       "prompt": "ابْحَثْ عَنْ طَشْقَنْدَ."
+      },
+      {
+       "id": "khwarazm",
+       "lon": 60.5,
+       "lat": 41.5,
+       "radiusKm": 220,
+       "prompt": "ابْحَثْ عَنْ خُوَارِزْمَ."
+      }
+     ]
+    }
+   },
+   {
+    "id": 9,
+    "type": "quiz",
+    "title": "اختبار المعرفة",
+    "image": "",
+    "audioUrl": "",
+    "content": "اختبر فهمك للكتاب كله في مستوى A2.",
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-kc-1-school",
+      "type": "multiple-choice",
+      "title": "طَرِيقَتُهُ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "لِمَاذَا بَدَأَ أَحْمَدُ الْيَسَوِيُّ الطَّرِيقَةَ الْيَسَوِيَّةَ؟",
+      "options": [
+       "لِيُعَلِّمَ الشَّعْبَ التُّرْكِيَّ الْإِسْلَامَ وَالتَّصَوُّفَ",
+       "لِيَتَعَلَّمَ التِّجَارَةَ",
+       "لِيَكْتُبَ الشِّعْرَ بِالْعَرَبِيَّةِ فَقَطْ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل الأول: «بَدَأَ الطَّرِيقَةَ الصُّوفِيَّةَ الْيَسَوِيَّةَ لِيُعَلِّمَ الشَّعْبَ التُّرْكِيَّ الْإِسْلَامَ وَالتَّصَوُّفَ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الْأَوَّلِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-kc-2-arslan",
+      "type": "true-false",
+      "title": "أَرْسَلَانُ بَابَا",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "دَرَسَ أَحْمَدُ الْيَسَوِيُّ عِنْدَ أَرْسَلَانَ بَابَا.",
+      "correctAnswer": true,
+      "explanation": "صحيح. الفصل الثاني: «دَرَسَ عِنْدَ مُعَلِّمٍ حَكِيمٍ اسْمُهُ أَرْسَلَانُ بَابَا».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الثَّانِي."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-kc-3-hearts",
+      "type": "multiple-choice",
+      "title": "كَسْبُ الْقُلُوبِ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "لِمَاذَا كَسَبَ أَحْمَدُ الْيَسَوِيُّ قُلُوبَ النَّاسِ؟",
+      "options": [
+       "لِأَنَّهُ اسْتَعْمَلَ لُغَةً بَسِيطَةً وَنَقَلَ إِلَيْهِمْ كَلِمَاتِ الْحِكْمَةِ",
+       "لِأَنَّهُ أَعْطَاهُمْ مَالًا",
+       "لِأَنَّهُ بَنَى مُدُنًا كَثِيرَةً"
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل الثالث: «لِأَنَّهُ اسْتَعْمَلَ لُغَةً بَسِيطَةً، وَنَقَلَ إِلَيْهِمْ كَلِمَاتِ الْحِكْمَةِ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الثَّالِثِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-kc-4-question",
+      "type": "true-false",
+      "title": "أَهَمُّ سُؤَالٍ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "فِي الْفَصْلِ الرَّابِعِ، «لِمَاذَا يَجِبُ أَنْ أَفْعَلَهُ؟» هُوَ أَهَمُّ سُؤَالٍ.",
+      "correctAnswer": true,
+      "explanation": "صحيح. «لَكِنَّ سُؤَالَ «لِمَاذَا يَجِبُ أَنْ أَفْعَلَهُ؟» هُوَ أَهَمُّ سُؤَالٍ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الرَّابِعِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-kc-5-backwards",
+      "type": "multiple-choice",
+      "title": "الْمَشْيُ إِلَى الْخَلْفِ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "لِمَاذَا مَشَى الطِّفْلُ إِلَى الْخَلْفِ؟",
+      "options": [
+       "لَمْ يُرِدْ أَنْ يُدِيرَ ظَهْرَهُ لِمُعَلِّمِهِ",
+       "كَانَ يَلْعَبُ",
+       "كَانَ خَائِفًا مِنَ الْمَطَرِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل الخامس: «فَهُوَ لَمْ يُرِدْ أَنْ يُدِيرَ ظَهْرَهُ لِمُعَلِّمِهِ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الْخَامِسِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-kc-6-wood",
+      "type": "true-false",
+      "title": "الْحَطَبُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "كَانَ الْحَطَبُ لِبِنَاءِ غُرْفَةٍ جَدِيدَةٍ فِي الْمَدْرَسَةِ.",
+      "correctAnswer": false,
+      "explanation": "خطأ. الفصل السادس: «كَانَ هَذَا الْحَطَبُ لِطَبْخِ الطَّعَامِ لِلتَّلَامِيذِ وَالضُّيُوفِ».",
+      "feedback": {
+       "correct": "صَحِيحٌ: الْجُمْلَةُ خَطَأٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ السَّادِسِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-kc-7-khwarazm",
+      "type": "multiple-choice",
+      "title": "حَكِيمْ آتَا",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "إِلَى أَيْنَ انْتَقَلَ حَكِيمْ آتَا بَعْدَ تَعْلِيمِهِ الصُّوفِيِّ؟",
+      "options": [
+       "إِلَى خُوَارِزْمَ",
+       "إِلَى بُخَارَى",
+       "إِلَى الْأَنَاضُولِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل السابع: «تَرَكَ حَكِيمْ آتَا مِنْطَقَةَ يَسِي، وَانْتَقَلَ إِلَى خُوَارِزْمَ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ السَّابِعِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-kc-8-words",
+      "type": "multiple-choice",
+      "title": "كَلِمَاتٌ حَكِيمَةٌ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "مَتَى أَرْشَدَ حَكِيمْ آتَا التُّرْكَ بِكَلِمَاتِهِ الْحَكِيمَةِ؟",
+      "options": [
+       "فِي بِدَايَةِ دُخُولِ التُّرْكِ فِي الْإِسْلَامِ",
+       "بَعْدَ فَتْحِ إِسْطَنْبُولَ",
+       "عِنْدَمَا كَانَ طِفْلًا"
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل الثامن: «وَفِي بِدَايَةِ دُخُولِ التُّرْكِ فِي الْإِسْلَامِ، أَرْشَدَهُمْ بِكَلِمَاتِهِ الْحَكِيمَةِ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الثَّامِنِ."
+      }
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "type": "glossary",
+    "title": "المعجم الرئيسي",
+    "content": "راجع ملاحظات الكلمات في الكتاب كله في مكان واحد.",
+    "image": "",
+    "vocabulary": [
+     {
+      "word": "شَاعِرٍ صُوفِيٍّ",
+      "definition": "شاعر يكتب عن محبة الله والقرب منه.",
+      "chapter": 1,
+      "chapterTitle": "مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+      "storyExample": "كَانَ أَحْمَدُ الْيَسَوِيُّ أَوَّلَ شَاعِرٍ صُوفِيٍّ تُرْكِيٍّ كَبِيرٍ كَتَبَ بِاللُّغَةِ التُّرْكِيَّةِ، وَتُسَمَّى أَشْعَارُهُ «حِكْمَتْ» (الْحِكْمَةَ)."
+     },
+     {
+      "word": "التَّصَوُّفِ",
+      "definition": "طريق يحاول فيه المسلم أن يكون قريبًا جدًّا من الله.",
+      "chapter": 1,
+      "chapterTitle": "مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+      "storyExample": "فِي التَّصَوُّفِ، يُحَاوِلُ النَّاسُ أَنْ يَكُونُوا قَرِيبِينَ جِدًّا مِنَ اللهِ."
+     },
+     {
+      "word": "قَرِيبِينَ",
+      "definition": "غير بعيدين؛ هنا: قريبون من الله بالقلب.",
+      "chapter": 1,
+      "chapterTitle": "مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+      "storyExample": "فِي التَّصَوُّفِ، يُحَاوِلُ النَّاسُ أَنْ يَكُونُوا قَرِيبِينَ جِدًّا مِنَ اللهِ."
+     },
+     {
+      "word": "السُّلُوكَ الْحَسَنَ",
+      "definition": "الأخلاق الطيبة والطريقة الجميلة في التعامل مع الناس.",
+      "chapter": 1,
+      "chapterTitle": "مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+      "storyExample": "يَعِيشُونَ حَيَاةً بَسِيطَةً، وَيَذْكُرُونَ اللهَ دَائِمًا، وَيَتَعَلَّمُونَ السُّلُوكَ الْحَسَنَ مِنْ مُعَلِّمٍ حَكِيمٍ."
+     },
+     {
+      "word": "الْمُرْشِدُ الرُّوحِيُّ",
+      "definition": "معلّم يدلّ الناس على الطريق الصحيح في حياتهم ودينهم.",
+      "chapter": 1,
+      "chapterTitle": "مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+      "storyExample": "وَكَلِمَةُ «بِيرْ» الْفَارِسِيَّةُ مَعْنَاهَا الشَّيْخُ الْكَبِيرُ، أَوِ الْمُرْشِدُ الرُّوحِيُّ الَّذِي يُسَاعِدُ النَّاسَ عَلَى أَنْ يَكُونُوا صَالِحِينَ فِي هَذِهِ الْحَيَاةِ، وَأَنْ يَجِدُوا السَّلَامَ بَعْدَ الْمَوْتِ."
+     },
+     {
+      "word": "كَشَخْصِيَّةٍ",
+      "definition": "بوصفه إنسانًا معروفًا له أثر كبير.",
+      "chapter": 1,
+      "chapterTitle": "مَنْ كَانَ أَحْمَدُ الْيَسَوِيُّ؟",
+      "storyExample": "وَالْيَوْمَ، يُذْكَرُ كَشَخْصِيَّةٍ مُهِمَّةٍ جِدًّا فِي الثَّقَافَةِ التُّرْكِيَّةِ الْإِسْلَامِيَّةِ."
+     },
+     {
+      "word": "الْمُؤَرِّخُونَ",
+      "definition": "العلماء الذين يدرسون التاريخ ويكتبونه.",
+      "chapter": 2,
+      "chapterTitle": "الطُّفُولَةُ وَالْمُعَلِّمُونَ",
+      "storyExample": "يَقُولُ الْمُؤَرِّخُونَ إِنَّ أَحْمَدَ الْيَسَوِيَّ وُلِدَ فِي صَيْرَامَ، وَهِيَ بَلْدَةٌ فِي تُرْكِسْتَانَ الْغَرْبِيَّةِ، فِي النِّصْفِ الثَّانِي مِنَ الْقَرْنِ ١١."
+     },
+     {
+      "word": "حَصَلَ عَلَى",
+      "definition": "أخذ شيئًا وصار عنده.",
+      "chapter": 2,
+      "chapterTitle": "الطُّفُولَةُ وَالْمُعَلِّمُونَ",
+      "storyExample": "وَفِي يَسِي، دَرَسَ عِنْدَ مُعَلِّمٍ حَكِيمٍ اسْمُهُ أَرْسَلَانُ بَابَا، وَحَصَلَ عَلَى تَعْلِيمٍ جَيِّدٍ جِدًّا."
+     },
+     {
+      "word": "أَرْشَدُوهُ",
+      "definition": "دلّوه على الطريق الصحيح وعلّموه.",
+      "chapter": 2,
+      "chapterTitle": "الطُّفُولَةُ وَالْمُعَلِّمُونَ",
+      "storyExample": "وَهُنَاكَ، تَعَلَّمَ مِنْ عُلَمَاءَ كِبَارٍ وَشُيُوخٍ صُوفِيِّينَ أَرْشَدُوهُ فِي الطَّرِيقِ الصُّوفِيِّ."
+     },
+     {
+      "word": "سَبَبِ",
+      "definition": "ما يجعل الشيء يحدث؛ جواب «لماذا؟».",
+      "chapter": 4,
+      "chapterTitle": "مَا الْحِكْمَةُ؟",
+      "storyExample": "تُسَاعِدُنَا الْحِكْمَةُ عَلَى فَهْمِ سَبَبِ أَعْمَالِنَا وَهَدَفِهَا."
+     },
+     {
+      "word": "هَدَفِهَا",
+      "definition": "الغاية؛ الشيء الذي نريد أن نصل إليه.",
+      "chapter": 4,
+      "chapterTitle": "مَا الْحِكْمَةُ؟",
+      "storyExample": "تُسَاعِدُنَا الْحِكْمَةُ عَلَى فَهْمِ سَبَبِ أَعْمَالِنَا وَهَدَفِهَا."
+     },
+     {
+      "word": "الْوَاجِبَاتُ",
+      "definition": "أعمال يجب أن نفعلها.",
+      "chapter": 4,
+      "chapterTitle": "مَا الْحِكْمَةُ؟",
+      "storyExample": "وَبِدُونِهَا، تَكُونُ الْقَوَاعِدُ وَالْوَاجِبَاتُ مُجَرَّدَ أَعْمَالٍ فَارِغَةٍ."
+     },
+     {
+      "word": "أَعْمَالٍ فَارِغَةٍ",
+      "definition": "أعمال ليس فيها معنى ولا روح.",
+      "chapter": 4,
+      "chapterTitle": "مَا الْحِكْمَةُ؟",
+      "storyExample": "وَبِدُونِهَا، تَكُونُ الْقَوَاعِدُ وَالْوَاجِبَاتُ مُجَرَّدَ أَعْمَالٍ فَارِغَةٍ."
+     },
+     {
+      "word": "الْقَوَاعِدُ",
+      "definition": "ما يقول لنا ماذا نفعل وكيف نفعله.",
+      "chapter": 4,
+      "chapterTitle": "مَا الْحِكْمَةُ؟",
+      "storyExample": "وَبِدُونِهَا، تَكُونُ الْقَوَاعِدُ وَالْوَاجِبَاتُ مُجَرَّدَ أَعْمَالٍ فَارِغَةٍ."
+     },
+     {
+      "word": "مَعْنًى",
+      "definition": "الفكرة المهمة التي في الشيء.",
+      "chapter": 4,
+      "chapterTitle": "مَا الْحِكْمَةُ؟",
+      "storyExample": "لَا يَكُونُ لِأَعْمَالِنَا مَعْنًى حَقِيقِيٌّ إِلَّا عِنْدَمَا نَعْرِفُ الْهَدَفَ."
+     },
+     {
+      "word": "الْمَسْجِدِ",
+      "definition": "مكان يصلّي فيه المسلمون ويتعلّمون القرآن.",
+      "chapter": 5,
+      "chapterTitle": "الطِّفْلُ الَّذِي احْتَرَمَ الْقُرْآنَ",
+      "storyExample": "كَانُوا ذَاهِبِينَ إِلَى الْمَسْجِدِ لِيَدْرُسُوا الْقُرْآنَ."
+     },
+     {
+      "word": "ابْتِسَامَةٍ دَافِئَةٍ",
+      "definition": "ابتسامة لطيفة فيها محبة.",
+      "chapter": 5,
+      "chapterTitle": "الطِّفْلُ الَّذِي احْتَرَمَ الْقُرْآنَ",
+      "storyExample": "فَنَظَرَ أَحْمَدُ الْيَسَوِيُّ إِلَى ذَلِكَ بِابْتِسَامَةٍ دَافِئَةٍ."
+     },
+     {
+      "word": "يُدِيرَ ظَهْرَهُ",
+      "definition": "يجعل ظهره إلى شخص، فلا ينظر إليه.",
+      "chapter": 5,
+      "chapterTitle": "الطِّفْلُ الَّذِي احْتَرَمَ الْقُرْآنَ",
+      "storyExample": "فَهُوَ لَمْ يُرِدْ أَنْ يُدِيرَ ظَهْرَهُ لِمُعَلِّمِهِ."
+     },
+     {
+      "word": "الْإِذْنَ",
+      "definition": "أن يقول لك شخص: «نعم، تستطيع أن تفعل ذلك».",
+      "chapter": 5,
+      "chapterTitle": "الطِّفْلُ الَّذِي احْتَرَمَ الْقُرْآنَ",
+      "storyExample": "اطْلُبِ الْإِذْنَ مِنْ وَالِدَيْكَ، وَتَعَالَ إِلَى دُرُوسِي»."
+     },
+     {
+      "word": "صَارَ أَقْرَبَ",
+      "definition": "أصبح أكثر قربًا.",
+      "chapter": 5,
+      "chapterTitle": "الطِّفْلُ الَّذِي احْتَرَمَ الْقُرْآنَ",
+      "storyExample": "كَانَ تِلْمِيذًا جَيِّدًا جِدًّا، وَصَارَ أَقْرَبَ إِلَى اللهِ."
+     },
+     {
+      "word": "الْحَطَبَ",
+      "definition": "خشب يابس نحرقه للطبخ أو الدفء.",
+      "chapter": 6,
+      "chapterTitle": "الْحَطَبُ تَحْتَ الْمَطَرِ",
+      "storyExample": "فِي يَوْمٍ مِنَ الْأَيَّامِ، أَرْسَلَ أَحْمَدُ الْيَسَوِيُّ سُلَيْمَانَ وَأَصْدِقَاءَهُ لِيَجْمَعُوا الْحَطَبَ مِنَ الْحُقُولِ."
+     },
+     {
+      "word": "خَلَعَ",
+      "definition": "أخرج ثوبًا من جسمه.",
+      "chapter": 6,
+      "chapterTitle": "الْحَطَبُ تَحْتَ الْمَطَرِ",
+      "storyExample": "فَخَلَعَ مِعْطَفَهُ، وَلَفَّهُ حَوْلَ حَطَبِهِ."
+     },
+     {
+      "word": "لَفَّهُ",
+      "definition": "وضع الثوب حول الشيء من كل جهة.",
+      "chapter": 6,
+      "chapterTitle": "الْحَطَبُ تَحْتَ الْمَطَرِ",
+      "storyExample": "فَخَلَعَ مِعْطَفَهُ، وَلَفَّهُ حَوْلَ حَطَبِهِ."
+     },
+     {
+      "word": "وَاجِبَهُ",
+      "definition": "العمل الذي يجب عليه أن يفعله.",
+      "chapter": 6,
+      "chapterTitle": "الْحَطَبُ تَحْتَ الْمَطَرِ",
+      "storyExample": "رَأَى أَحْمَدُ الْيَسَوِيُّ أَنَّ الْوَلَدَ يَحْتَرِمُ وَاجِبَهُ احْتِرَامًا كَبِيرًا، وَيُحِبُّهُ."
+     },
+     {
+      "word": "تَعْلِيمَهُ",
+      "definition": "ما درسه وتعلّمه عند معلّمه.",
+      "chapter": 7,
+      "chapterTitle": "حَكِيمْ آتَا فِي خُوَارِزْمَ",
+      "storyExample": "وَبَعْدَ أَنْ أَنْهَى تَعْلِيمَهُ الصُّوفِيَّ، تَرَكَ حَكِيمْ آتَا مِنْطَقَةَ يَسِي، وَانْتَقَلَ إِلَى خُوَارِزْمَ."
+     },
+     {
+      "word": "مِنْطَقَةَ",
+      "definition": "أرض أو مكان واسع حول مدينة.",
+      "chapter": 7,
+      "chapterTitle": "حَكِيمْ آتَا فِي خُوَارِزْمَ",
+      "storyExample": "وَبَعْدَ أَنْ أَنْهَى تَعْلِيمَهُ الصُّوفِيَّ، تَرَكَ حَكِيمْ آتَا مِنْطَقَةَ يَسِي، وَانْتَقَلَ إِلَى خُوَارِزْمَ."
+     },
+     {
+      "word": "أَشْعَارًا",
+      "definition": "جمع شعر؛ كلام جميل له وزن وقافية.",
+      "chapter": 7,
+      "chapterTitle": "حَكِيمْ آتَا فِي خُوَارِزْمَ",
+      "storyExample": "وَمِثْلَ شَيْخِهِ أَحْمَدَ الْيَسَوِيِّ تَمَامًا، كَتَبَ حَكِيمْ آتَا أَيْضًا أَشْعَارًا بِاللُّغَةِ التُّرْكِيَّةِ."
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "type": "vocabulary-match",
+    "title": "تحدي المفردات",
+    "image": "",
+    "audioUrl": "",
+    "content": "طابق ٦ كلمات من الكتاب بمعانيها.",
+    "vocabularyPairs": [
+     {
+      "word": "التَّصَوُّفِ",
+      "meaning": "طريق يحاول فيه المسلم أن يكون قريبًا جدًّا من الله.",
+      "partOfSpeech": "noun",
+      "chapter": 1,
+      "context": "فِي التَّصَوُّفِ، يُحَاوِلُ النَّاسُ أَنْ يَكُونُوا قَرِيبِينَ جِدًّا مِنَ اللهِ."
+     },
+     {
+      "word": "الْمُرْشِدُ الرُّوحِيُّ",
+      "meaning": "معلّم يدلّ الناس على الطريق الصحيح في حياتهم ودينهم.",
+      "partOfSpeech": "phrase",
+      "chapter": 1,
+      "context": "وَكَلِمَةُ «بِيرْ» الْفَارِسِيَّةُ مَعْنَاهَا الشَّيْخُ الْكَبِيرُ، أَوِ الْمُرْشِدُ الرُّوحِيُّ الَّذِي يُسَاعِدُ النَّاسَ عَلَى أَنْ يَكُونُوا صَالِحِينَ فِي هَذِهِ الْحَيَاةِ، وَأَنْ يَجِدُوا السَّلَامَ بَعْدَ الْمَوْتِ."
+     },
+     {
+      "word": "هَدَفِهَا",
+      "meaning": "الغاية؛ الشيء الذي نريد أن نصل إليه.",
+      "partOfSpeech": "noun",
+      "chapter": 4,
+      "context": "تُسَاعِدُنَا الْحِكْمَةُ عَلَى فَهْمِ سَبَبِ أَعْمَالِنَا وَهَدَفِهَا."
+     },
+     {
+      "word": "الْإِذْنَ",
+      "meaning": "أن يقول لك شخص: «نعم، تستطيع أن تفعل ذلك».",
+      "partOfSpeech": "noun",
+      "chapter": 5,
+      "context": "اطْلُبِ الْإِذْنَ مِنْ وَالِدَيْكَ، وَتَعَالَ إِلَى دُرُوسِي»."
+     },
+     {
+      "word": "لَفَّهُ",
+      "meaning": "وضع الثوب حول الشيء من كل جهة.",
+      "partOfSpeech": "verb",
+      "chapter": 6,
+      "context": "فَخَلَعَ مِعْطَفَهُ، وَلَفَّهُ حَوْلَ حَطَبِهِ."
+     },
+     {
+      "word": "وَاجِبَهُ",
+      "meaning": "العمل الذي يجب عليه أن يفعله.",
+      "partOfSpeech": "noun",
+      "chapter": 6,
+      "context": "رَأَى أَحْمَدُ الْيَسَوِيُّ أَنَّ الْوَلَدَ يَحْتَرِمُ وَاجِبَهُ احْتِرَامًا كَبِيرًا، وَيُحِبُّهُ."
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "type": "exercises",
+    "title": "مراجعة اللغة",
+    "image": "",
+    "content": "راجع لغة الكتاب كله واستعملها.",
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-language-review-1-who",
+      "type": "drag-drop",
+      "title": "انْظُرْ: الْمُعَلِّمُ أَمِ التِّلْمِيذُ؟",
+      "instructions": "ضَعْ كُلَّ جُمْلَةٍ فِي مَجْمُوعَتِهَا.",
+      "question": "هَلِ الْجُمْلَةُ عَنْ أَحْمَدَ الْيَسَوِيِّ أَمْ عَنْ سُلَيْمَانَ؟",
+      "dragDropGroups": [
+       {
+        "group": "أَحْمَدُ الْيَسَوِيُّ",
+        "items": [
+         "بَدَأَ الطَّرِيقَةَ الْيَسَوِيَّةَ.",
+         "دَرَسَ عِنْدَ أَرْسَلَانَ بَابَا.",
+         "تُوُفِّيَ سَنَةَ ١١٦٦."
+        ]
+       },
+       {
+        "group": "سُلَيْمَانُ (حَكِيمْ آتَا)",
+        "items": [
+         "حَمَلَ الْمُصْحَفَ فَوْقَ رَأْسِهِ.",
+         "أَبْقَى الْحَطَبَ جَافًّا.",
+         "انْتَقَلَ إِلَى خُوَارِزْمَ."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "أَحْمَدُ الْيَسَوِيُّ": [
+        "بَدَأَ الطَّرِيقَةَ الْيَسَوِيَّةَ.",
+        "دَرَسَ عِنْدَ أَرْسَلَانَ بَابَا.",
+        "تُوُفِّيَ سَنَةَ ١١٦٦."
+       ],
+       "سُلَيْمَانُ (حَكِيمْ آتَا)": [
+        "حَمَلَ الْمُصْحَفَ فَوْقَ رَأْسِهِ.",
+        "أَبْقَى الْحَطَبَ جَافًّا.",
+        "انْتَقَلَ إِلَى خُوَارِزْمَ."
+       ]
+      },
+      "explanation": "الفصول ١–٢ عن المعلّم، والفصول ٥–٧ عن التلميذ.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "مَنْ فَعَلَ ذَلِكَ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-2-past",
+      "type": "multiple-choice",
+      "title": "انْظُرْ: الْمَاضِي مَعَ «هُوَ»",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "أَيُّ جُمْلَةٍ صَحِيحَةٌ؟",
+      "options": [
+       "خَلَعَ سُلَيْمَانُ مِعْطَفَهُ.",
+       "خَلَعَتْ سُلَيْمَانُ مِعْطَفَهُ.",
+       "خَلَعُوا سُلَيْمَانُ مِعْطَفَهُ."
+      ],
+      "correctAnswer": 0,
+      "explanation": "سليمان مذكر مفرد ← خَلَعَ. والفعل قبل الفاعل يبقى مفردًا.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "سُلَيْمَانُ: هُوَ أَمْ هِيَ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-3-was-doing",
+      "type": "true-false",
+      "title": "انْظُرْ: كَانَ + الْمُضَارِعُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "فِي «كَانَ طِفْلٌ وَاحِدٌ يَحْمِلُ الْمُصْحَفَ»، «كَانَ يَحْمِلُ» لِشَيْءٍ كَانَ يَحْدُثُ فِي الْمَاضِي.",
+      "correctAnswer": true,
+      "explanation": "صحيح. «كان + المضارع» لحدث مستمر في الماضي.",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الْخَامِسِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-4-linkers",
+      "type": "word-bank",
+      "title": "تَدَرَّبْ: أَدَوَاتُ الرَّبْطِ",
+      "instructions": "ضَعِ الْكَلِمَةَ الْمُنَاسِبَةَ فِي الْفَرَاغِ.",
+      "question": "أَيُّ كَلِمَةٍ تُنَاسِبُ؟",
+      "fillBlanksText": "أَحَبَّ النَّاسُ الْيَسَوِيَّ [blank] اسْتَعْمَلَ لُغَةً بَسِيطَةً. بَدَأَ الْمَطَرُ، [blank] لَفَّ سُلَيْمَانُ مِعْطَفَهُ حَوْلَ حَطَبِهِ. الْحَطَبُ الْآخَرُ كَانَ مُبْتَلًّا، [blank] حَطَبَهُ كَانَ جَافًّا.",
+      "wordBank": [
+       "لِأَنَّهُ",
+       "فَـ",
+       "لَكِنَّ",
+       "حَتَّى",
+       "عِنْدَمَا"
+      ],
+      "correctAnswer": [
+       "لِأَنَّهُ",
+       "فَـ",
+       "لَكِنَّ"
+      ],
+      "explanation": "«لأنّه» للسبب، و«فَـ» للنتيجة، و«لكنّ» لفكرة مختلفة.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "سَبَبٌ أَمْ نَتِيجَةٌ أَمْ فِكْرَةٌ مُخْتَلِفَةٌ؟"
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-5-forms",
+      "type": "choose-form",
+      "title": "تَدَرَّبْ: اخْتَرِ الصِّيغَةَ",
+      "instructions": "اخْتَرِ الصِّيغَةَ الصَّحِيحَةَ.",
+      "question": "أَيُّ صِيغَةٍ تُنَاسِبُ؟",
+      "formChoices": [
+       {
+        "sentence": "أَشْعَارُهُ [choice] «حِكْمَتْ».",
+        "options": [
+         "تُسَمَّى",
+         "يُسَمَّى",
+         "سَمَّى"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "[choice] كَانَ صَغِيرًا، انْتَقَلَ إِلَى يَسِي.",
+        "options": [
+         "عِنْدَمَا",
+         "ثُمَّ",
+         "لِذَلِكَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "لَيْسَ حَكِيمْ آتَا مَشْهُورًا [choice] مُعَلِّمِهِ.",
+        "options": [
+         "مِثْلَ",
+         "مِنْ",
+         "إِلَى"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "«تُسمّى» للأشعار (مؤنث)، و«عندما» للوقت، و«ليس … مثل» للمقارنة.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ارْجِعْ إِلَى الْفُصُولِ ١ وَ٢ وَ٨."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-6-fix",
+      "type": "error-correction",
+      "title": "تَدَرَّبْ: صَحِّحِ الْجُمَلَ",
+      "instructions": "فِي كُلِّ جُمْلَةٍ خَطَأٌ وَاحِدٌ. انْقُرِ الْخَطَأَ، ثُمَّ اخْتَرِ التَّصْحِيحَ.",
+      "question": "مَا الصِّيغَةُ الصَّحِيحَةُ؟",
+      "errorItems": [
+       {
+        "sentence": "كَانَ الْأَطْفَالُ ذَاهِبُونَ إِلَى الْمَسْجِدِ.",
+        "error": "ذَاهِبُونَ",
+        "options": [
+         "ذَاهِبِينَ",
+         "ذَهَبُوا",
+         "ذَاهِبٌ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "بَعْدَ أَنْهَى تَعْلِيمَهُ، انْتَقَلَ إِلَى خُوَارِزْمَ.",
+        "error": "أَنْهَى",
+        "options": [
+         "أَنْ أَنْهَى",
+         "يُنْهِي",
+         "إِنْهَاءَ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "لَيْسَ حَكِيمْ آتَا مَشْهُورٌ مِثْلَ مُعَلِّمِهِ.",
+        "error": "مَشْهُورٌ",
+        "options": [
+         "مَشْهُورًا",
+         "مَشْهُورِينَ",
+         "أَشْهَرُ"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "بعد «كان» يُنصب الخبر: ذاهبين. «بعد أن + الماضي». بعد «ليس» يُنصب الخبر: مشهورًا.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "رَاجِعْ: كَانَ، بَعْدَ أَنْ، لَيْسَ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-7-context",
+      "type": "word-bank",
+      "title": "اسْتَعْمِلْ: سِيَاقٌ جَدِيدٌ",
+      "instructions": "ضَعِ الْكَلِمَةَ الْمُنَاسِبَةَ فِي الْفَرَاغِ.",
+      "question": "هَلْ تَسْتَطِيعُ أَنْ تَسْتَعْمِلَ كَلِمَاتِ الْكِتَابِ فِي نَصٍّ جَدِيدٍ؟",
+      "fillBlanksText": "فِي مَدْرَسَتِنَا، الْأُسْتَاذُ دَمِيرْ [blank] حَكِيمٌ. يَشْرَحُ لَنَا دَائِمًا [blank] الْوَاجِبِ الْمَنْزِلِيِّ. نَطْلُبُ [blank] قَبْلَ أَنْ نَخْرُجَ مِنَ الصَّفِّ. وَلِكُلِّ طَالِبٍ [blank] صَغِيرٌ فِي الصَّفِّ.",
+      "wordBank": [
+       "مُرْشِدٌ",
+       "هَدَفَ",
+       "الْإِذْنَ",
+       "وَاجِبٌ",
+       "الْمَسْجِدِ",
+       "الْحَطَبَ"
+      ],
+      "correctAnswer": [
+       "مُرْشِدٌ",
+       "هَدَفَ",
+       "الْإِذْنَ",
+       "وَاجِبٌ"
+      ],
+      "explanation": "كلمات من الفصول ١ و٤ و٥ و٦ في سياق المدرسة.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "اقْرَأِ الْجُمْلَةَ كُلَّهَا قَبْلَ أَنْ تَخْتَارَ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-8-check",
+      "type": "error-correction",
+      "title": "اسْتَعْمِلْ: رَاجِعْ نَصًّا قَصِيرًا",
+      "instructions": "فِي كُلِّ جُمْلَةٍ خَطَأٌ وَاحِدٌ. انْقُرِ الْخَطَأَ، ثُمَّ اخْتَرِ التَّصْحِيحَ.",
+      "question": "مَاذَا يَجِبُ أَنْ يُغَيِّرَ الطَّالِبُ؟",
+      "errorItems": [
+       {
+        "sentence": "أَمْسِ، جَاءَتْ ضَيْفٌ إِلَى بَيْتِنَا.",
+        "error": "جَاءَتْ",
+        "options": [
+         "جَاءَ",
+         "يَجِيءُ",
+         "جِئْتُ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "كَانَتْ أُمِّي تَطْبُخُونَ عِنْدَمَا وَصَلَ الضَّيْفُ.",
+        "error": "تَطْبُخُونَ",
+        "options": [
+         "تَطْبُخُ",
+         "طَبَخَتْ",
+         "يَطْبُخُ"
+        ],
+        "answer": 0
+       },
+       {
+        "sentence": "كُنَّا سَعِيدُونَ جِدًّا بِهِ.",
+        "error": "سَعِيدُونَ",
+        "options": [
+         "سُعَدَاءَ",
+         "سَعِيدٌ",
+         "سَعِدْنَا"
+        ],
+        "answer": 0
+       }
+      ],
+      "correctAnswer": null,
+      "explanation": "ضيف مذكر ← جاء. أمّي ← تطبخ. بعد «كنّا» يُنصب الخبر: سعداء.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "رَاجِعْ: هُوَ، هِيَ، كَانَ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-language-review-9-transfer",
+      "type": "reflection",
+      "title": "اسْتَعْمِلْ: شَخْصٌ حَكِيمٌ أَعْرِفُهُ",
+      "instructions": "اكْتُبْ خَمْسَ جُمَلٍ عَنْ شَخْصٍ حَكِيمٍ تَعْرِفُهُ.",
+      "question": "مَاذَا يَفْعَلُ أَوْ يَقُولُ هَذَا الشَّخْصُ؟",
+      "correctAnswer": null,
+      "explanation": "استعمل «يُسمّي» و«عندما» و«لأنّ».",
+      "feedback": {
+       "correct": "اكْتُبْ خَمْسَ جُمَلٍ.",
+       "incorrect": ""
+      },
+      "discussionPrompts": [
+       {
+        "question": "«يُسَمِّيهِ النَّاسُ …»",
+        "mode": "Individual",
+        "example": "يُسَمِّيهِ النَّاسُ فِي حَيِّنَا «الْعَمَّ الْحَكِيمَ»."
+       },
+       {
+        "question": "«عِنْدَمَا كُنْتُ صَغِيرًا، كَانَ …»",
+        "mode": "Individual",
+        "example": "عِنْدَمَا كُنْتُ صَغِيرًا، كَانَ يَحْكِي لِي قِصَصًا."
+       },
+       {
+        "question": "«أُحِبُّهُ لِأَنَّهُ …»",
+        "mode": "Individual",
+        "example": "أُحِبُّهُ لِأَنَّهُ يَسْتَمِعُ إِلَى الْجَمِيعِ."
+       },
+       {
+        "question": "«يَقُولُ دَائِمًا: … »",
+        "mode": "Pair",
+        "example": "يَقُولُ دَائِمًا: «اعْرِفْ لِمَاذَا تَفْعَلُ الشَّيْءَ»."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "type": "final-challenge",
+    "title": "التحدي النهائي",
+    "image": "",
+    "content": "اجمع الكتاب كله في التحدي النهائي.",
+    "exercises": [
+     {
+      "id": "yesevi-a2-ar-final-1",
+      "type": "multiple-choice",
+      "title": "الصُّوفِيُّونَ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "مَاذَا يُحَاوِلُ النَّاسُ فِي التَّصَوُّفِ؟",
+      "options": [
+       "أَنْ يَكُونُوا قَرِيبِينَ جِدًّا مِنَ اللهِ",
+       "أَنْ يَكُونُوا أَغْنِيَاءَ",
+       "أَنْ يُسَافِرُوا دَائِمًا"
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل الأول: «فِي التَّصَوُّفِ، يُحَاوِلُ النَّاسُ أَنْ يَكُونُوا قَرِيبِينَ جِدًّا مِنَ اللهِ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الْأَوَّلِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-2",
+      "type": "matching",
+      "title": "الْكَلِمَاتُ وَمَعَانِيهَا",
+      "instructions": "صِلْ كُلَّ كَلِمَةٍ بِمَعْنَاهَا.",
+      "question": "مَا مَعْنَى الْكَلِمَاتِ؟",
+      "matchingHeadings": {
+       "left": "الْكَلِمَةُ",
+       "right": "الْمَعْنَى"
+      },
+      "matchingPairs": [
+       {
+        "left": "التَّصَوُّفُ",
+        "right": "طَرِيقٌ لِلْقُرْبِ مِنَ اللهِ"
+       },
+       {
+        "left": "الْهَدَفُ",
+        "right": "الشَّيْءُ الَّذِي نُرِيدُ أَنْ نَصِلَ إِلَيْهِ"
+       },
+       {
+        "left": "الْإِذْنُ",
+        "right": "أَنْ يَقُولَ لَكَ شَخْصٌ: «نَعَمْ، تَسْتَطِيعُ»"
+       },
+       {
+        "left": "الْوَاجِبُ",
+        "right": "عَمَلٌ يَجِبُ أَنْ تَفْعَلَهُ"
+       }
+      ],
+      "correctAnswer": {
+       "التَّصَوُّفُ": "طَرِيقٌ لِلْقُرْبِ مِنَ اللهِ",
+       "الْهَدَفُ": "الشَّيْءُ الَّذِي نُرِيدُ أَنْ نَصِلَ إِلَيْهِ",
+       "الْإِذْنُ": "أَنْ يَقُولَ لَكَ شَخْصٌ: «نَعَمْ، تَسْتَطِيعُ»",
+       "الْوَاجِبُ": "عَمَلٌ يَجِبُ أَنْ تَفْعَلَهُ"
+      },
+      "explanation": "كلمات من الفصول ١ و٤ و٥ و٦.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ارْجِعْ إِلَى الْمُعْجَمِ الرَّئِيسِيِّ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-3",
+      "type": "fill-blanks",
+      "title": "يَسِي الْيَوْمَ",
+      "instructions": "أَكْمِلِ الْجُمْلَةَ بِكَلِمَةٍ وَاحِدَةٍ.",
+      "question": "أَيْنَ مَدِينَةُ يَسِي الْيَوْمَ؟",
+      "fillBlanksText": "انْتَقَلَ إِلَى مَدِينَةِ يَسِي، وَهِيَ الْيَوْمَ فِي [blank].",
+      "correctAnswer": [
+       "كَازَاخِسْتَانَ"
+      ],
+      "explanation": "الفصل الثاني: «مَدِينَةِ يَسِي، وَهِيَ الْيَوْمَ فِي كَازَاخِسْتَانَ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الثَّانِي."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-4",
+      "type": "multiple-choice",
+      "title": "بِدُونِ الْحِكْمَةِ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "مَاذَا تَكُونُ الْقَوَاعِدُ وَالْوَاجِبَاتُ بِدُونِ الْحِكْمَةِ؟",
+      "options": [
+       "مُجَرَّدَ أَعْمَالٍ فَارِغَةٍ",
+       "مُهِمَّةً جِدًّا",
+       "سَهْلَةً"
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل الرابع: «وَبِدُونِهَا، تَكُونُ الْقَوَاعِدُ وَالْوَاجِبَاتُ مُجَرَّدَ أَعْمَالٍ فَارِغَةٍ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الرَّابِعِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-5",
+      "type": "matching",
+      "title": "الْأَشْخَاصُ وَالْأَعْمَالُ",
+      "instructions": "صِلْ كُلَّ شَخْصٍ بِمَا فَعَلَهُ.",
+      "question": "مَنْ فَعَلَ مَاذَا؟",
+      "matchingHeadings": {
+       "left": "مَنْ؟",
+       "right": "مَاذَا فَعَلَ؟"
+      },
+      "matchingPairs": [
+       {
+        "left": "أَحْمَدُ الْيَسَوِيُّ",
+        "right": "دَعَا الطِّفْلَ إِلَى دُرُوسِهِ"
+       },
+       {
+        "left": "سُلَيْمَانُ",
+        "right": "لَفَّ مِعْطَفَهُ حَوْلَ حَطَبِهِ"
+       },
+       {
+        "left": "أَرْسَلَانُ بَابَا",
+        "right": "عَلَّمَ أَحْمَدَ الْيَسَوِيَّ فِي يَسِي"
+       },
+       {
+        "left": "حَكِيمْ آتَا",
+        "right": "عَلَّمَ النَّاسَ فِي خُوَارِزْمَ"
+       }
+      ],
+      "correctAnswer": {
+       "أَحْمَدُ الْيَسَوِيُّ": "دَعَا الطِّفْلَ إِلَى دُرُوسِهِ",
+       "سُلَيْمَانُ": "لَفَّ مِعْطَفَهُ حَوْلَ حَطَبِهِ",
+       "أَرْسَلَانُ بَابَا": "عَلَّمَ أَحْمَدَ الْيَسَوِيَّ فِي يَسِي",
+       "حَكِيمْ آتَا": "عَلَّمَ النَّاسَ فِي خُوَارِزْمَ"
+      },
+      "explanation": "الفصول ٢ و٥ و٦ و٧.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ارْجِعْ إِلَى الْفُصُولِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-6",
+      "type": "true-false",
+      "title": "الطِّفْلُ نَفْسُهُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "الطِّفْلُ الَّذِي احْتَرَمَ الْقُرْآنَ كَانَ سُلَيْمَانَ.",
+      "correctAnswer": true,
+      "explanation": "صحيح. الفصل الخامس: «وَكَانَ اسْمُ هَذَا الطِّفْلِ سُلَيْمَانَ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الْخَامِسِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-7",
+      "type": "true-false",
+      "title": "الْأَشْعَارُ",
+      "instructions": "صَحِيحٌ أَمْ خَطَأٌ؟",
+      "question": "كَتَبَ حَكِيمْ آتَا أَشْعَارَهُ بِالْفَارِسِيَّةِ فَقَطْ.",
+      "correctAnswer": false,
+      "explanation": "خطأ. الفصل السابع: «كَتَبَ حَكِيمْ آتَا أَيْضًا أَشْعَارًا بِاللُّغَةِ التُّرْكِيَّةِ».",
+      "feedback": {
+       "correct": "صَحِيحٌ: الْجُمْلَةُ خَطَأٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ السَّابِعِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-8",
+      "type": "fill-blanks",
+      "title": "اسْمٌ جَدِيدٌ",
+      "instructions": "أَكْمِلِ الْجُمْلَةَ بِكَلِمَةٍ وَاحِدَةٍ.",
+      "question": "مَاذَا سَمَّى أَحْمَدُ الْيَسَوِيُّ سُلَيْمَانَ؟",
+      "fillBlanksText": "مِنَ الْآنَ، اسْمُكَ حَكِيمْ سُلَيْمَانْ (سُلَيْمَانُ [blank]).",
+      "correctAnswer": [
+       "الْحَكِيمُ"
+      ],
+      "explanation": "الفصل السادس: «مِنَ الْآنَ، اسْمُكَ حَكِيمْ سُلَيْمَانْ (سُلَيْمَانُ الْحَكِيمُ)».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ السَّادِسِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-9",
+      "type": "multiple-choice",
+      "title": "التَّوَاضُعُ",
+      "instructions": "اخْتَرِ الْجَوَابَ الصَّحِيحَ.",
+      "question": "مَاذَا يَقُولُ حَكِيمْ آتَا عَنِ التَّوَاضُعِ؟",
+      "options": [
+       "الْآخَرُونَ قَمْحٌ، وَنَحْنُ تِبْنٌ.",
+       "نَحْنُ قَمْحٌ، وَالْآخَرُونَ تِبْنٌ.",
+       "كُلُّ النَّاسِ تِبْنٌ."
+      ],
+      "correctAnswer": 0,
+      "explanation": "الفصل الثامن: «الْآخَرُونَ قَمْحٌ، وَنَحْنُ تِبْنٌ».",
+      "feedback": {
+       "correct": "صَحِيحٌ.",
+       "incorrect": "ارْجِعْ إِلَى الْفَصْلِ الثَّامِنِ."
+      }
+     },
+     {
+      "id": "yesevi-a2-ar-final-10",
+      "type": "sequencing",
+      "title": "قِصَّةُ سُلَيْمَانَ",
+      "instructions": "رَتِّبِ الْأَحْدَاثَ.",
+      "question": "مَاذَا حَدَثَ أَوَّلًا؟",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "حَمَلَ سُلَيْمَانُ الْمُصْحَفَ فَوْقَ رَأْسِهِ."
+       },
+       {
+        "id": "2",
+        "text": "جَاءَ سُلَيْمَانُ إِلَى مَدْرَسَةِ الْيَسَوِيِّ."
+       },
+       {
+        "id": "3",
+        "text": "أَبْقَى سُلَيْمَانُ الْحَطَبَ جَافًّا تَحْتَ الْمَطَرِ."
+       },
+       {
+        "id": "4",
+        "text": "سَمَّاهُ مُعَلِّمُهُ حَكِيمْ سُلَيْمَانْ."
+       },
+       {
+        "id": "5",
+        "text": "انْتَقَلَ إِلَى خُوَارِزْمَ بِاسْمِ حَكِيمْ آتَا."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "explanation": "الفصل ٥ ← الفصل ٥ ← الفصل ٦ ← الفصل ٦ ← الفصل ٧.",
+      "feedback": {
+       "correct": "أَحْسَنْتَ.",
+       "incorrect": "ابْدَأْ بِالْفَصْلِ الْخَامِسِ."
+      }
+     }
+    ]
+   }
+  ],
+  "teacherGuide": [],
+  "selfStudyGuide": []
+ }
 }

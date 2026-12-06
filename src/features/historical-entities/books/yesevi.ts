@@ -4,7 +4,7 @@ import type { EntityBookSet } from './index';
 
 // Places & People cards for Ahmed Yesevî (A1–B2). A1 and A2 share the simple cards; B1 and B2
 // share the full set. Pictures: Storage places-people/yesevi/ (shared ones from yunus/, gevherNesibe/, kasgarli/).
-// English only for now: the Arabic copy repeats the English until the Arabic edition arrives.
+// Arabic words and aliases (A1–B2) live in src/content/entityCards.json; the code copy is only the English fallback.
 // Copy never goes beyond the story. A card without a picture file shows a placeholder.
 
 type Text = { title: string; kindLabel: string; periodLabel: string; summary: string; more?: string };
