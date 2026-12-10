@@ -49,6 +49,7 @@ import {
   getStoryCollection,
   isArabicOnlyLevel,
   storyCatalog,
+  levelCover,
   type StoryCollectionId,
 } from '../../core/content/storyCatalog';
 
@@ -245,14 +246,19 @@ export const HomePage: React.FC<HomePageProps> = ({ onStart, onOpenTeacherGuide 
   };
 
   // English-only books, and levels without an Arabic edition yet, are not offered on the Arabic side.
+  // Each book shows the cover of the chosen level, so the shelf takes on that level's drawing style.
   const stories = useMemo(
     () =>
-      language === 'en'
+      (language === 'en'
         ? storyCatalog.map(story => ({ ...story, availableLevels: story.availableLevels.filter(option => !isArabicOnlyLevel(option)) }))
         : storyCatalog
             .filter(story => !story.englishOnly)
-            .map(story => (story.englishOnlyLevels?.length ? { ...story, availableLevels: story.availableLevels.filter(option => !story.englishOnlyLevels?.includes(option)) } : story)),
-    [language],
+            .map(story => (story.englishOnlyLevels?.length ? { ...story, availableLevels: story.availableLevels.filter(option => !story.englishOnlyLevels?.includes(option)) } : story))
+      ).map(story => {
+        const cover = story.availableLevels.includes(level) ? levelCover(story.id, level) : null;
+        return cover ? { ...story, image: cover.image, imageSmall: cover.imageSmall ?? story.imageSmall } : story;
+      }),
+    [language, level],
   );
   // A level appears in the picker only when at least one book of this language has it.
   const levelOptions = useMemo(() => LEVELS.filter(option => stories.some(story => story.availableLevels.includes(option))), [stories]);

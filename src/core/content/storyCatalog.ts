@@ -163,6 +163,21 @@ const covers: Record<string, { image: string; imageSmall?: string }> = {
   zeroWaste: { image: zeroWasteCover, imageSmall: zeroWasteCoverSmall },
 };
 
+// Covers per level on the home shelf: each one is a chapter picture of that level, so the shelf shows
+// the level's own drawing style. Levels without one (Pre-A1, A1, and books not listed) keep the book cover.
+const levelCoverFiles = import.meta.glob('../../assets/images/level-covers/*.webp', { eager: true, import: 'default' }) as Record<string, string>;
+const LEVEL_COVER_NAMES: Record<string, string> = { adam: 'adam', ibrahim: 'abraham', musa: 'moses', mecca: 'mecca', yunusEmre: 'yunus_emre' };
+const LEVEL_COVER_LEVELS: Level[] = ['A2', 'B1', 'B2'];
+
+/** The cover the home shelf shows for a book at the chosen level. */
+export const levelCover = (storyId: string, level: Level): { image: string; imageSmall?: string } | null => {
+  const name = LEVEL_COVER_NAMES[storyId];
+  if (!name || !LEVEL_COVER_LEVELS.includes(level)) return null;
+  const base = `../../assets/images/level-covers/${name}_${level.toLowerCase()}`;
+  const image = levelCoverFiles[`${base}.webp`];
+  return image ? { image, imageSmall: levelCoverFiles[`${base}_sm.webp`] } : null;
+};
+
 /** A book's cover picture (the content panel shows it too); a book without one gets the collection picture. */
 export const storyCover = (storyId: string): { image: string; imageSmall?: string; placeholder: boolean } =>
   covers[storyId] && covers[storyId].image !== scholarsIcon ? { ...covers[storyId], placeholder: false } : { image: scholarsIcon, placeholder: true };
