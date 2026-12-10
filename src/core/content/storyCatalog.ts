@@ -166,7 +166,7 @@ const covers: Record<string, { image: string; imageSmall?: string }> = {
 // Covers per level on the home shelf: each one is a chapter picture of that level, so the shelf shows
 // the level's own drawing style. Levels without one (Pre-A1, A1, and books not listed) keep the book cover.
 const levelCoverFiles = import.meta.glob('../../assets/images/level-covers/*.webp', { eager: true, import: 'default' }) as Record<string, string>;
-const LEVEL_COVER_NAMES: Record<string, string> = { adam: 'adam', ibrahim: 'abraham', musa: 'moses', mecca: 'mecca', yunusEmre: 'yunus_emre' };
+const LEVEL_COVER_NAMES: Record<string, string> = { adam: 'adam', ibrahim: 'abraham', musa: 'moses', mecca: 'mecca', yunusEmre: 'yunus_emre', zeroWaste: 'zero_waste' };
 const LEVEL_COVER_LEVELS: Level[] = ['A2', 'B1', 'B2'];
 
 /** The cover the home shelf shows for a book at the chosen level. */
