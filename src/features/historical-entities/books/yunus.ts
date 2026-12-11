@@ -36,8 +36,8 @@ const entities = [
     id: "yunus-sivas", kind: "city",
     aliases: { en: ["Sivas"], ar: ["سيواس","سيفاس"] },
     copy: {
-      en: { title: "Sivas", kindLabel: "City", periodLabel: "Central Anatolia", summary: "Sivas is a city in central Anatolia. After the battle of Kösedağ in 1243, the Mongols destroyed and robbed it.", more: "It stands on the Kızılırmak, the longest river in Türkiye." },
-      ar: { title: "سِيوَاس", kindLabel: "مَدِينَةٌ", periodLabel: "وَسَطُ الْأَنَاضُولِ", summary: "سِيوَاسُ مَدِينَةٌ فِي وَسَطِ الْأَنَاضُولِ. بَعْدَ مَعْرَكَةِ كُوسَه دَاغ عَامَ أَلْفٍ وَمِئَتَيْنِ وَثَلَاثَةٍ وَأَرْبَعِينَ، دَمَّرَهَا الْمُغُولُ وَنَهَبُوهَا.", more: "وَتَقَعُ عَلَى نَهْرِ قِزِلْ إِرْمَاق، أَطْوَلِ نَهْرٍ فِي تُرْكِيَا." },
+      en: { title: "Sivas", kindLabel: "City", periodLabel: "Central Anatolia", summary: "Sivas is a city in central Anatolia. After the battle of Kösedağ in 1243, the Mongols destroyed it.", more: "It stands on the Kızılırmak, the longest river in Türkiye." },
+      ar: { title: "سِيوَاس", kindLabel: "مَدِينَةٌ", periodLabel: "وَسَطُ الْأَنَاضُولِ", summary: "سِيوَاسُ مَدِينَةٌ فِي وَسَطِ الْأَنَاضُولِ. بَعْدَ مَعْرَكَةِ كُوسَه دَاغ عَامَ أَلْفٍ وَمِئَتَيْنِ وَثَلَاثَةٍ وَأَرْبَعِينَ، دَمَّرَهَا الْمُغُولُ.", more: "وَتَقَعُ عَلَى نَهْرِ قِزِلْ إِرْمَاق، أَطْوَلِ نَهْرٍ فِي تُرْكِيَا." },
     },
     focus: medPoint(39.75, 37.02, CITY_ZOOM),
     picture: { folder: "yunus", name: "sivas" },
@@ -47,8 +47,8 @@ const entities = [
     id: "yunus-kayseri", kind: "city",
     aliases: { en: ["Kayseri"], ar: ["قيصري"] },
     copy: {
-      en: { title: "Kayseri", kindLabel: "City", periodLabel: "Central Anatolia", summary: "Kayseri is an old city in central Anatolia. After the battle of Kösedağ in 1243, the Mongols destroyed and robbed it.", more: "It lies at the foot of Mount Erciyes, a high old volcano." },
-      ar: { title: "قَيْصَرِي", kindLabel: "مَدِينَةٌ", periodLabel: "وَسَطُ الْأَنَاضُولِ", summary: "قَيْصَرِي مَدِينَةٌ قَدِيمَةٌ فِي وَسَطِ الْأَنَاضُولِ. بَعْدَ مَعْرَكَةِ كُوسَه دَاغ عَامَ أَلْفٍ وَمِئَتَيْنِ وَثَلَاثَةٍ وَأَرْبَعِينَ، دَمَّرَهَا الْمُغُولُ وَنَهَبُوهَا.", more: "وَتَقَعُ عِنْدَ سَفْحِ جَبَلِ أَرْجِيَسَ، وَهُوَ بُرْكَانٌ قَدِيمٌ عَالٍ." },
+      en: { title: "Kayseri", kindLabel: "City", periodLabel: "Central Anatolia", summary: "Kayseri is an old city in central Anatolia. After the battle of Kösedağ in 1243, the Mongols destroyed it.", more: "It lies at the foot of Mount Erciyes, a high old volcano." },
+      ar: { title: "قَيْصَرِي", kindLabel: "مَدِينَةٌ", periodLabel: "وَسَطُ الْأَنَاضُولِ", summary: "قَيْصَرِي مَدِينَةٌ قَدِيمَةٌ فِي وَسَطِ الْأَنَاضُولِ. بَعْدَ مَعْرَكَةِ كُوسَه دَاغ عَامَ أَلْفٍ وَمِئَتَيْنِ وَثَلَاثَةٍ وَأَرْبَعِينَ، دَمَّرَهَا الْمُغُولُ.", more: "وَتَقَعُ عِنْدَ سَفْحِ جَبَلِ أَرْجِيَسَ، وَهُوَ بُرْكَانٌ قَدِيمٌ عَالٍ." },
     },
     focus: medPoint(38.72, 35.49, CITY_ZOOM),
     picture: { folder: "yunus", name: "kayseri" },
@@ -58,8 +58,8 @@ const entities = [
     id: "yunus-erzincan", kind: "city",
     aliases: { en: ["Erzincan"], ar: ["أرزنجان","إرزنجان"] },
     copy: {
-      en: { title: "Erzincan", kindLabel: "City", periodLabel: "Eastern Anatolia", summary: "Erzincan is a city in eastern Anatolia. After the battle of Kösedağ in 1243, the Mongols destroyed and robbed it.", more: "It lies in a green plain between high mountains, near the Euphrates River." },
-      ar: { title: "أَرْزِنْجَان", kindLabel: "مَدِينَةٌ", periodLabel: "شَرْقُ الْأَنَاضُولِ", summary: "أَرْزِنْجَانُ مَدِينَةٌ فِي شَرْقِ الْأَنَاضُولِ. بَعْدَ مَعْرَكَةِ كُوسَه دَاغ عَامَ أَلْفٍ وَمِئَتَيْنِ وَثَلَاثَةٍ وَأَرْبَعِينَ، دَمَّرَهَا الْمُغُولُ وَنَهَبُوهَا.", more: "وَتَقَعُ فِي سَهْلٍ أَخْضَرَ بَيْنَ جِبَالٍ عَالِيَةٍ، قُرْبَ نَهْرِ الْفُرَاتِ." },
+      en: { title: "Erzincan", kindLabel: "City", periodLabel: "Eastern Anatolia", summary: "Erzincan is a city in eastern Anatolia. After the battle of Kösedağ in 1243, the Mongols destroyed it.", more: "It lies in a green plain between high mountains, near the Euphrates River." },
+      ar: { title: "أَرْزِنْجَان", kindLabel: "مَدِينَةٌ", periodLabel: "شَرْقُ الْأَنَاضُولِ", summary: "أَرْزِنْجَانُ مَدِينَةٌ فِي شَرْقِ الْأَنَاضُولِ. بَعْدَ مَعْرَكَةِ كُوسَه دَاغ عَامَ أَلْفٍ وَمِئَتَيْنِ وَثَلَاثَةٍ وَأَرْبَعِينَ، دَمَّرَهَا الْمُغُولُ.", more: "وَتَقَعُ فِي سَهْلٍ أَخْضَرَ بَيْنَ جِبَالٍ عَالِيَةٍ، قُرْبَ نَهْرِ الْفُرَاتِ." },
     },
     focus: medPoint(39.75, 39.49, CITY_ZOOM),
     picture: { folder: "yunus", name: "erzincan" },
