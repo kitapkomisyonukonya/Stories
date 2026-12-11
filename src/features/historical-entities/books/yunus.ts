@@ -222,8 +222,8 @@ const entities = [
     id: "yunus-madrasa", kind: "landmark", tr: "Medrese",
     aliases: { en: ["madrasa"], ar: ["مدارس","المدرسة الدينية"] },
     copy: {
-      en: { title: "Madrasa", kindLabel: "School", periodLabel: "Islamic education", summary: "A madrasa was a school for the Islamic sciences. Some sources say that Yunus Emre studied at a madrasa.", more: "The Seljuks built many fine stone madrasas in Anatolia." },
-      ar: { title: "الْمَدْرَسَةُ", kindLabel: "مَدْرَسَةٌ", periodLabel: "التَّعْلِيمُ الْإِسْلَامِيُّ", summary: "الْمَدْرَسَةُ مَكَانٌ لِتَعْلِيمِ الْعُلُومِ الْإِسْلَامِيَّةِ. وَتَذْكُرُ بَعْضُ الْمَصَادِرِ أَنَّ يُونُسَ إِمْرَه دَرَسَ فِي مَدْرَسَةٍ.", more: "وَقَدْ بَنَى السَّلَاجِقَةُ فِي الْأَنَاضُولِ مَدَارِسَ جَمِيلَةً كَثِيرَةً مِنَ الْحَجَرِ." },
+      en: { title: "Madrasa", kindLabel: "School", periodLabel: "Schools in Islamic history", summary: "In Islamic history, “madrasa” is the general name for schools. Some sources say that Yunus Emre studied at a madrasa.", more: "The Seljuks built many fine stone madrasas in Anatolia." },
+      ar: { title: "الْمَدْرَسَةُ", kindLabel: "مَدْرَسَةٌ", periodLabel: "الْمَدَارِسُ فِي التَّارِيخِ الْإِسْلَامِيِّ", summary: "فِي التَّارِيخِ الْإِسْلَامِيِّ، «الْمَدْرَسَةُ» اسْمٌ عَامٌّ لِلْمَدَارِسِ. وَتَذْكُرُ بَعْضُ الْمَصَادِرِ أَنَّ يُونُسَ إِمْرَه دَرَسَ فِي مَدْرَسَةٍ.", more: "وَقَدْ بَنَى السَّلَاجِقَةُ فِي الْأَنَاضُولِ مَدَارِسَ جَمِيلَةً كَثِيرَةً مِنَ الْحَجَرِ." },
     },
     picture: { folder: "yunus", name: "madrasa" },
     sources: ["TDV İslâm Ansiklopedisi: Medrese"],
@@ -419,8 +419,8 @@ const a1Card = (baseId: string, en: CardWords): HistoricalEntity => {
 };
 
 const a1Entities: HistoricalEntity[] = [
-  a1Card("yunus-anatolia", { title: "Anatolia", kindLabel: "Land", periodLabel: "Today, a part of Türkiye", summary: "Anatolia is a big land. Today, it is a part of Türkiye. Yunus Emre was born here in 1240.", more: "There are many old cities in Anatolia." }),
-  a1Card("yunus-madrasa", { title: "Madrasa", kindLabel: "School", periodLabel: "A school for Islam", summary: "A madrasa was a school. Students learned about Islam there. When Yunus was young, he went to a madrasa.", more: "You can see many old madrasas in Türkiye today." }),
+  a1Card("yunus-anatolia", { title: "Anatolia", kindLabel: "Land", periodLabel: "The Asian part of Türkiye", summary: "Anatolia is a big land. Today, it is the Asian part of Türkiye. Yunus Emre was born here in 1240.", more: "There are many old cities in Anatolia." }),
+  a1Card("yunus-madrasa", { title: "Madrasa", kindLabel: "School", periodLabel: "Schools in Islamic history", summary: "In Islamic history, “madrasa” is the general name for schools. When Yunus was young, he went to a madrasa.", more: "You can see many old madrasas in Türkiye today." }),
   a1Card("yunus-tekke", { title: "Dervish house", kindLabel: "Building", periodLabel: "The life of dervishes", summary: "A dervish house was a home for dervishes. They lived and learned there with a teacher. Yunus lived at the dervish house of Taptuk Emre.", more: "Dervish houses gave food to poor people." }),
   a1Card("yunus-yunus-emre", { title: "Yunus Emre", kindLabel: "Poet and dervish", periodLabel: "1240–1320", summary: "Yunus Emre was a great Turkish poet. He was a dervish, too. He wrote poems in easy Turkish about love for Allah.", more: "People read his poems today, too." }),
   a1Card("yunus-taptuk-emre", { title: "Taptuk Emre", kindLabel: "Teacher of dervishes", periodLabel: "The 1200s", summary: "Taptuk Emre was the teacher of Yunus Emre. Yunus worked at his dervish house for 40 years.", more: "In his poems, Yunus talks about his teacher with love." }),

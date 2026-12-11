@@ -84,7 +84,7 @@ const entities = [
   }),
   card({
     id: "yesevi-a-anatolia", kind: "region", tr: "Anadolu", aliases: ["Anatolia"],
-    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "Türkiye today", summary: "Anatolia is a big land far to the west of Turkestan. Turkic people there deeply love Ahmed Yesevî." },
+    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "The Asian part of Türkiye", summary: "Anatolia is a big land far to the west of Turkestan. Turkic people there deeply love Ahmed Yesevî." },
     focus: medFeature('anatolia', 39, 33.5, 1),
     picture: pic("anatolia", "yunus"), sources: ["TDV İslâm Ansiklopedisi: Anadolu"],
   }),
@@ -192,7 +192,7 @@ const entities = [
   }),
   card({
     id: "yesevi-anatolia", kind: "region", tr: "Anadolu", aliases: ["Anatolia"],
-    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "Türkiye today", summary: "The Yesevî path spread as far as Anatolia. Great thinkers who followed it built a civilization of wisdom in Anatolia." },
+    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "The Asian part of Türkiye", summary: "The Yesevî path spread as far as Anatolia. Great thinkers who followed it built a civilization of wisdom in Anatolia." },
     focus: medFeature('anatolia', 39, 33.5, 1),
     picture: pic("anatolia", "yunus"), sources: ["TDV İslâm Ansiklopedisi: Anadolu"],
   }),

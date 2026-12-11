@@ -18,7 +18,7 @@ const pic = (name: string, folder = "ahilik") => ({ folder, name });
 const entities = [
   card({
     id: "ahilik-a1-anatolia", kind: "region", tr: "Anadolu", aliases: ["Anatolia"],
-    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "Türkiye today", summary: "Anatolia is a big land. The Ahî Organization started here about seven hundred years ago.", more: "Today, Anatolia is a part of Türkiye." },
+    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "The Asian part of Türkiye", summary: "Anatolia is a big land. The Ahî Organization started here about seven hundred years ago.", more: "Today, Anatolia is the Asian part of Türkiye." },
     focus: medFeature('anatolia', 39, 33.5, 1),
     picture: pic("anatolia", "yunus"), sources: ["TDV İslâm Ansiklopedisi: Anadolu"],
   }),
