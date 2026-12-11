@@ -124,8 +124,8 @@ const entities = [
     id: "yunus-turkestan", kind: "region", tr: "Türkistan",
     aliases: { en: ["Turkestan"], ar: ["تركستان"] },
     copy: {
-      en: { title: "Turkestan", kindLabel: "Region", periodLabel: "Central Asia", summary: "Turkestan means \"the land of the Turks\". It was the name of a large part of Central Asia, and under Mongol pressure, sheikhs came from here to Anatolia.", more: "Ahmed Yesevi, a famous Turkish Sufi, lived in Turkestan." },
-      ar: { title: "تُرْكِسْتَان", kindLabel: "مِنْطَقَةٌ", periodLabel: "آسِيَا الْوُسْطَى", summary: "اسْمُ تُرْكِسْتَانَ يَعْنِي «بِلَادَ التُّرْكِ»، وَكَانَ يُطْلَقُ عَلَى جُزْءٍ كَبِيرٍ مِنْ آسِيَا الْوُسْطَى. وَمِنْهَا جَاءَ شُيُوخٌ إِلَى الْأَنَاضُولِ تَحْتَ ضَغْطِ الْمُغُولِ.", more: "وَعَاشَ فِيهَا الصُّوفِيُّ التُّرْكِيُّ الْمَشْهُورُ أَحْمَدُ يَسَوِي." },
+      en: { title: "Turkestan", kindLabel: "Region", periodLabel: "Central Asia", summary: "Turkestan means \"the land of the Turks\". It was the name of a large part of Central Asia. Under Mongol pressure, Turkic tribes, scholars, and Sufi dervishes migrated from here to Anatolia.", more: "Ahmed Yesevi, a famous Turkish Sufi, lived in Turkestan." },
+      ar: { title: "تُرْكِسْتَان", kindLabel: "مِنْطَقَةٌ", periodLabel: "آسِيَا الْوُسْطَى", summary: "اسْمُ تُرْكِسْتَانَ يَعْنِي «بِلَادَ التُّرْكِ»، وَكَانَ يُطْلَقُ عَلَى جُزْءٍ كَبِيرٍ مِنْ آسِيَا الْوُسْطَى. وَتَحْتَ ضَغْطِ الْمُغُولِ، هَاجَرَتْ مِنْهَا إِلَى الْأَنَاضُولِ قَبَائِلُ تُرْكِيَّةٌ وَعُلَمَاءُ وَدَرَاوِيشُ صُوفِيُّونَ.", more: "وَعَاشَ فِيهَا الصُّوفِيُّ التُّرْكِيُّ الْمَشْهُورُ أَحْمَدُ يَسَوِي." },
     },
     focus: medFeature('turkestan', 42.5, 68, 1, { view: { north: 52, west: 22, widthDegrees: 62 } }),
     picture: { folder: "yunus", name: "turkestan" },
@@ -135,8 +135,8 @@ const entities = [
     id: "yunus-khorasan", kind: "region", tr: "Horasan",
     aliases: { en: ["Khorasan"], ar: ["خراسان"] },
     copy: {
-      en: { title: "Khorasan", kindLabel: "Region", periodLabel: "North-east Iran and Central Asia", summary: "Khorasan is a large old land in north-east Iran and the areas near it. Under Mongol pressure, sheikhs came from here to Anatolia.", more: "Nishapur, Merv and Herat were some of its great old cities." },
-      ar: { title: "خُرَاسَان", kindLabel: "مِنْطَقَةٌ", periodLabel: "شَمَالُ شَرْقِ إِيرَانَ وَآسِيَا الْوُسْطَى", summary: "خُرَاسَانُ أَرْضٌ قَدِيمَةٌ وَاسِعَةٌ فِي شَمَالِ شَرْقِ إِيرَانَ وَمَا حَوْلَهَا. وَمِنْهَا جَاءَ شُيُوخٌ إِلَى الْأَنَاضُولِ تَحْتَ ضَغْطِ الْمُغُولِ.", more: "وَمِنْ مُدُنِهَا الْكَبِيرَةِ الْقَدِيمَةِ نَيْسَابُورُ وَمَرْوُ وَهَرَاةُ." },
+      en: { title: "Khorasan", kindLabel: "Region", periodLabel: "North-east Iran and Central Asia", summary: "Khorasan is a large old land in north-east Iran and the areas near it. Under Mongol pressure, Turkic tribes, scholars, and Sufi dervishes migrated from here to Anatolia.", more: "Nishapur, Merv and Herat were some of its great old cities." },
+      ar: { title: "خُرَاسَان", kindLabel: "مِنْطَقَةٌ", periodLabel: "شَمَالُ شَرْقِ إِيرَانَ وَآسِيَا الْوُسْطَى", summary: "خُرَاسَانُ أَرْضٌ قَدِيمَةٌ وَاسِعَةٌ فِي شَمَالِ شَرْقِ إِيرَانَ وَمَا حَوْلَهَا. وَتَحْتَ ضَغْطِ الْمُغُولِ، هَاجَرَتْ مِنْهَا إِلَى الْأَنَاضُولِ قَبَائِلُ تُرْكِيَّةٌ وَعُلَمَاءُ وَدَرَاوِيشُ صُوفِيُّونَ.", more: "وَمِنْ مُدُنِهَا الْكَبِيرَةِ الْقَدِيمَةِ نَيْسَابُورُ وَمَرْوُ وَهَرَاةُ." },
     },
     focus: medFeature('khorasan', 36, 60, 1, { view: { north: 52, west: 22, widthDegrees: 62 } }),
     picture: { folder: "yunus", name: "khorasan" },
@@ -157,8 +157,8 @@ const entities = [
     id: "yunus-transoxiana", kind: "region", tr: "Maveraünnehir",
     aliases: { en: ["Transoxiana"], ar: ["ما وراء النهر"] },
     copy: {
-      en: { title: "Transoxiana", kindLabel: "Region", periodLabel: "Central Asia", summary: "Transoxiana is the land between two great rivers of Central Asia, the Amu Darya and the Syr Darya. Under Mongol pressure, sheikhs came from here to Anatolia.", more: "Bukhara and Samarkand are its most famous cities." },
-      ar: { title: "مَا وَرَاءَ النَّهْرِ", kindLabel: "مِنْطَقَةٌ", periodLabel: "آسِيَا الْوُسْطَى", summary: "مَا وَرَاءَ النَّهْرِ هِيَ الْأَرْضُ الَّتِي تَقَعُ بَيْنَ نَهْرَيْ جَيْحُونَ وَسَيْحُونَ فِي آسِيَا الْوُسْطَى. وَمِنْهَا جَاءَ شُيُوخٌ إِلَى الْأَنَاضُولِ تَحْتَ ضَغْطِ الْمُغُولِ.", more: "وَأَشْهَرُ مُدُنِهَا بُخَارَى وَسَمَرْقَنْدُ." },
+      en: { title: "Transoxiana", kindLabel: "Region", periodLabel: "Central Asia", summary: "Transoxiana is the land between two great rivers of Central Asia, the Amu Darya and the Syr Darya. Under Mongol pressure, Turkic tribes, scholars, and Sufi dervishes migrated from here to Anatolia.", more: "Bukhara and Samarkand are its most famous cities." },
+      ar: { title: "مَا وَرَاءَ النَّهْرِ", kindLabel: "مِنْطَقَةٌ", periodLabel: "آسِيَا الْوُسْطَى", summary: "مَا وَرَاءَ النَّهْرِ هِيَ الْأَرْضُ الَّتِي تَقَعُ بَيْنَ نَهْرَيْ جَيْحُونَ وَسَيْحُونَ فِي آسِيَا الْوُسْطَى. وَتَحْتَ ضَغْطِ الْمُغُولِ، هَاجَرَتْ مِنْهَا إِلَى الْأَنَاضُولِ قَبَائِلُ تُرْكِيَّةٌ وَعُلَمَاءُ وَدَرَاوِيشُ صُوفِيُّونَ.", more: "وَأَشْهَرُ مُدُنِهَا بُخَارَى وَسَمَرْقَنْدُ." },
     },
     focus: medFeature('transoxiana', 40, 65.5, 1, { view: { north: 52, west: 22, widthDegrees: 62 } }),
     picture: { folder: "yunus", name: "transoxiana" },
@@ -168,8 +168,8 @@ const entities = [
     id: "yunus-khwarezm", kind: "region", tr: "Harezm",
     aliases: { en: ["Khwarezm"], ar: ["خوارزم"] },
     copy: {
-      en: { title: "Khwarezm", kindLabel: "Region", periodLabel: "Central Asia", summary: "Khwarezm is an old land on the lower Amu Darya River, south of the Aral Sea. Under Mongol pressure, sheikhs came from here to Anatolia.", more: "It was a land of rich oases in the middle of a desert." },
-      ar: { title: "خُوَارِزْم", kindLabel: "مِنْطَقَةٌ", periodLabel: "آسِيَا الْوُسْطَى", summary: "خُوَارِزْمُ أَرْضٌ قَدِيمَةٌ عَلَى الْمَجْرَى الْأَدْنَى لِنَهْرِ جَيْحُونَ، جَنُوبَ بَحْرِ آرَالَ. وَمِنْهَا جَاءَ شُيُوخٌ إِلَى الْأَنَاضُولِ تَحْتَ ضَغْطِ الْمُغُولِ.", more: "وَكَانَتْ أَرْضَ وَاحَاتٍ غَنِيَّةٍ وَسَطَ الصَّحْرَاءِ." },
+      en: { title: "Khwarezm", kindLabel: "Region", periodLabel: "Central Asia", summary: "Khwarezm is an old land on the lower Amu Darya River, south of the Aral Sea. Under Mongol pressure, Turkic tribes, scholars, and Sufi dervishes migrated from here to Anatolia.", more: "It was a land of rich oases in the middle of a desert." },
+      ar: { title: "خُوَارِزْم", kindLabel: "مِنْطَقَةٌ", periodLabel: "آسِيَا الْوُسْطَى", summary: "خُوَارِزْمُ أَرْضٌ قَدِيمَةٌ عَلَى الْمَجْرَى الْأَدْنَى لِنَهْرِ جَيْحُونَ، جَنُوبَ بَحْرِ آرَالَ. وَتَحْتَ ضَغْطِ الْمُغُولِ، هَاجَرَتْ مِنْهَا إِلَى الْأَنَاضُولِ قَبَائِلُ تُرْكِيَّةٌ وَعُلَمَاءُ وَدَرَاوِيشُ صُوفِيُّونَ.", more: "وَكَانَتْ أَرْضَ وَاحَاتٍ غَنِيَّةٍ وَسَطَ الصَّحْرَاءِ." },
     },
     focus: medFeature('khwarezm', 42.2, 60.2, 1, { view: { north: 52, west: 22, widthDegrees: 62 } }),
     picture: { folder: "yunus", name: "khwarezm" },
