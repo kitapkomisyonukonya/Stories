@@ -276,10 +276,10 @@ const entities = [
     id: "yunus-saru-saltuk", kind: "person", tr: "Sarı Saltuk",
     aliases: { en: ["Saru Saltuk"], ar: ["سارو سالتوك"] },
     copy: {
-      en: { title: "Saru Saltuk", kindLabel: "Dervish", periodLabel: "13th century", summary: "Saru Saltuk was a Turkish dervish. He lived at the same time as Yunus Emre.", more: "Stories say that he traveled west to the Balkans with groups of Turkmen." },
-      ar: { title: "سَارُو سَالْتُوك", kindLabel: "دَرْوِيشٌ", periodLabel: "الْقَرْنُ الثَّالِثَ عَشَرَ", summary: "كَانَ سَارُو سَالْتُوك دَرْوِيشًا تُرْكِيًّا، وَعَاشَ فِي زَمَنِ يُونُسَ إِمْرَه.", more: "وَتَرْوِي الْحِكَايَاتُ أَنَّهُ سَافَرَ غَرْبًا إِلَى الْبَلْقَانِ مَعَ جَمَاعَاتٍ مِنَ التُّرْكُمَانِ." },
+      en: { title: "Saru Saltuk", kindLabel: "Dervish", periodLabel: "13th century", summary: "Saru Saltuk was a 13th-century Turkish dervish who played a key role in spreading Islam and Turkish culture in the Balkans. He lived in the same era as Yunus Emre.", more: "Stories say that he traveled west to the Balkans with groups of Turkmen." },
+      ar: { title: "سَارُو سَالْتُوك", kindLabel: "دَرْوِيشٌ", periodLabel: "الْقَرْنُ الثَّالِثَ عَشَرَ", summary: "كَانَ سَارُو سَالْتُوك دَرْوِيشًا تُرْكِيًّا فِي الْقَرْنِ الثَّالِثَ عَشَرَ، وَكَانَ لَهُ دَوْرٌ كَبِيرٌ فِي نَشْرِ الْإِسْلَامِ وَالثَّقَافَةِ التُّرْكِيَّةِ فِي الْبَلْقَانِ. وَعَاشَ فِي عَصْرِ يُونُسَ إِمْرَه.", more: "وَتَرْوِي الْحِكَايَاتُ أَنَّهُ سَافَرَ غَرْبًا إِلَى الْبَلْقَانِ مَعَ جَمَاعَاتٍ مِنَ التُّرْكُمَانِ." },
     },
-    focus: medFeature('anatolia', 41, 36, 1.4, { arrows: [{ from: [39.6, 31.5], to: [44.3, 28.3] }] }),
+    focus: medPoint(44.9, 28.7, 1.3),
     picture: { folder: "yunus", name: "saru-saltuk" },
     sources: ["TDV İslâm Ansiklopedisi: Sarı Saltuk"],
   }),
