@@ -265,7 +265,7 @@ export const api = {
   askNewBook: (number: number, text: string, choice: { model: WriterModel; effort: WriterEffort }) =>
     request<{ asked: boolean }>(`/panel-api/new-book/${number}/ask`, { method: 'POST', body: { text, ...choice } }),
   feedback: () => request<{ entries: FeedbackItem[] }>('/panel-api/feedback'),
-  stats: (site?: StatsSite) => request<{ site: StatsSite; here: StatsSite; days: StatsDay[] }>(`/panel-api/stats${site ? `?site=${site}` : ''}`),
+  stats: (site?: StatsSite) => request<{ site: StatsSite; here: StatsSite; days: StatsDay[]; summaryUrl?: string | null }>(`/panel-api/stats${site ? `?site=${site}` : ''}`),
   removeFeedback: (path: string) => request<{ entries: FeedbackItem[] }>('/panel-api/feedback/remove', { method: 'POST', body: { path } }),
   sendNotice: (body: { title: { en: string; ar: string }; text: { en: string; ar: string }; link: string }) =>
     request<{ sent: ('en' | 'ar')[]; topicBase: string }>('/panel-api/push/send', { method: 'POST', body }),

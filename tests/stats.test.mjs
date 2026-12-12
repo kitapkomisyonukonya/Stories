@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { Readable } from 'node:stream';
-import { addHit, createStats, dayOf, emptyDay, mergeDays, STATS_PREFIX } from '../deploy/stats.mjs';
+import { addHit, createStats, dayOf, emptyDay, mergeDays, STATS_PREFIX, summaryNameFor } from '../deploy/stats.mjs';
 import { createFakeStorage } from '../deploy/panel/fakes.mjs';
 
 const post = (body, ip = '10.0.0.1') => {
@@ -91,4 +91,24 @@ test('merging keeps maps and hour arrays', () => {
   mergeDays(a, b);
   mergeDays(a, b);
   assert.deepEqual([a.hours[5], a.os.ios, a.visits], [4, 6, 8]);
+});
+
+test('the summary file holds the added-up day totals', async () => {
+  const storage = createFakeStorage();
+  const at = new Date('2026-12-12T09:00:00Z');
+  const one = createStats({ storage, site: 'preview', server: 'a', now: () => at });
+  const two = createStats({ storage, site: 'preview', server: 'b', now: () => at, summaryName: 'abc' });
+  await one.handleHit(post({ hits: [{ k: 'visit', new: true }] }), response());
+  await two.handleHit(post({ hits: [{ k: 'visit' }] }, '10.0.0.2'), response());
+  await one.flush();
+  await two.publish();
+  const summary = await storage.readJson('usage-stats/abc.json');
+  assert.equal(summary.days.length, 1);
+  assert.deepEqual([summary.days[0].day, summary.days[0].visits, summary.days[0].newDevices], ['2026-12-12', 2, 1]);
+});
+
+test('the summary name is unguessable without the secret and missing without one', () => {
+  assert.equal(summaryNameFor('preview', ''), null);
+  assert.match(summaryNameFor('preview', 'x'), /^[0-9a-f]{40}$/);
+  assert.notEqual(summaryNameFor('preview', 'x'), summaryNameFor('live', 'x'));
 });

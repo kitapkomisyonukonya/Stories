@@ -9,10 +9,21 @@ import { createHash, randomUUID } from 'node:crypto';
  * file, so two servers never overwrite each other; the panel adds the files up. Nothing that
  * names a person or a device is kept: no address, no cookie, no id. The short-term limit below
  * keeps a one-way hash of the sender's address in memory for ten minutes, then forgets it.
- * panel-state/ is closed to browsers by the Storage rules.
+ * panel-state/ is closed to browsers by the Storage rules. Every ten minutes the added-up day
+ * totals (the panel's numbers, no more) are also written to an unlisted file (SUMMARY_PREFIX below).
  */
 
 export const STATS_PREFIX = 'panel-state/stats/';
+/**
+ * Day totals of all servers, added up, readable without the panel at usage-stats/<name>.json.
+ * The name is a hash of the panel's GitHub token, so it cannot be guessed, and storage.rules
+ * allows reading that folder's files but not listing it: only someone given the address reads it.
+ * The panel's "İstatistikler" page shows the address to signed-in team members.
+ */
+export const SUMMARY_PREFIX = 'usage-stats/';
+export const summaryNameFor = (site, secret) => (secret ? createHash('sha256').update(`usage-stats:${site}:${secret}`).digest('hex').slice(0, 40) : null);
+export const summaryUrlFor = (bucket, name) => (name ? `https://firebasestorage.googleapis.com/v0/b/${bucket}/o/${encodeURIComponent(`${SUMMARY_PREFIX}${name}.json`)}?alt=media` : null);
+const SUMMARY_MS = 10 * 60 * 1000;
 const BODY_LIMIT = 8 * 1024;
 const MAX_HITS = 40;
 const WINDOW_MS = 10 * 60 * 1000;
@@ -141,7 +152,7 @@ const readBody = req =>
 
 export const siteOf = (env = process.env) => (String(env.K_SERVICE || 'stories-preview').includes('preview') ? 'preview' : 'live');
 
-export const createStats = ({ storage, site = siteOf(), server = randomUUID().slice(0, 12), now = () => new Date() } = {}) => {
+export const createStats = ({ storage, site = siteOf(), server = randomUUID().slice(0, 12), now = () => new Date(), summaryName = null } = {}) => {
   const days = new Map();
   const dirty = new Set();
   const recent = new Map();
@@ -241,10 +252,24 @@ export const createStats = ({ storage, site = siteOf(), server = randomUUID().sl
     return { site: wanted, days: result };
   };
 
+  /** Writes usage-stats/<name>.json: the same day totals the panel shows, nothing else. */
+  let lastSummary = 0;
+  const publish = async () => {
+    if (!storage || !summaryName) return;
+    lastSummary = now().getTime();
+    try {
+      const { days: list } = await report();
+      await storage.writeJson(`${SUMMARY_PREFIX}${summaryName}.json`, { site, updatedAt: now().toISOString(), days: list });
+    } catch (error) {
+      console.error('[Stats] summary not saved:', error.message);
+    }
+  };
+
   const timer = setInterval(() => {
-    if (dirty.size) void flush();
+    if (now().getTime() - lastSummary >= SUMMARY_MS) void publish();
+    else if (dirty.size) void flush();
   }, FLUSH_MS);
   timer.unref?.();
 
-  return { handleHit, report, flush, site };
+  return { handleHit, report, flush, publish, site };
 };

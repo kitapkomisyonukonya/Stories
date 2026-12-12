@@ -11,8 +11,14 @@ service firebase.storage {
     // Rules add up (one allow is enough), so a separate "deny" block cannot close a folder that a
     // catch-all opens. The folder is checked here instead: tts-state/ holds the build state of the
     // narration steps and panel-state/ the content panel's team list; neither is ever public.
+    // usage-stats/ holds the added-up usage counts under an unguessable name (deploy/stats.mjs):
+    // a file there can be read by whoever has its address, but the folder cannot be listed.
+    match /usage-stats/{file} {
+      allow get: if true;
+      allow list, write: if false;
+    }
     match /{folder}/{rest=**} {
-      allow get, list: if folder != 'tts-state' && folder != 'panel-state';
+      allow get, list: if folder != 'tts-state' && folder != 'panel-state' && folder != 'usage-stats';
       allow write: if false;
     }
     match /{file} {

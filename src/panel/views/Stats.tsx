@@ -104,6 +104,7 @@ export const Stats = () => {
   const [here, setHere] = useState<StatsSite>('preview');
   const [all, setAll] = useState<StatsDay[] | null>(null);
   const [period, setPeriod] = useState<number | null>(30);
+  const [summaryUrl, setSummaryUrl] = useState<string | null>(null);
 
   const load = (wanted: StatsSite | '' = site) => {
     setAll(null);
@@ -112,6 +113,7 @@ export const Stats = () => {
       .then(result => {
         setAll(result.days);
         setHere(result.here);
+        setSummaryUrl(result.summaryUrl ?? null);
         if (!wanted) setSite(result.site);
       })
       .catch(error => {
@@ -207,6 +209,11 @@ export const Stats = () => {
           <p className="small muted stats-since">
             Sayım başlangıcı: {dayText(all[0].day)}. Ana ekrana toplam ekleme (başlangıçtan beri): <b>{number(allInstalls)}</b>
           </p>
+          {summaryUrl && site === here && (
+            <p className="small muted stats-since">
+              Girişsiz okuma adresi (sadece günlük toplamlar, 10 dakikada bir güncellenir; kimseyle paylaşma): <code style={{ userSelect: 'all', wordBreak: 'break-all' }}>{summaryUrl}</code>
+            </p>
+          )}
           <div className="grid four stats-tiles">
             <div className="stat">
               <b>{number(sum(days, 'installs'))}</b>
