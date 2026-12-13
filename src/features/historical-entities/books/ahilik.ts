@@ -18,7 +18,7 @@ const pic = (name: string, folder = "ahilik") => ({ folder, name });
 const entities = [
   card({
     id: "ahilik-a1-anatolia", kind: "region", tr: "Anadolu", aliases: ["Anatolia"],
-    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "The Asian part of Türkiye", summary: "Anatolia is a big land. The Ahî Organization started here about seven hundred years ago.", more: "Today, Anatolia is the Asian part of Türkiye." },
+    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "The Asian part of Türkiye", summary: "Anatolia is a big land. Today, it is the Asian part of Türkiye. The Ahî Organization started here about seven hundred years ago.", more: "There are many old cities in Anatolia." },
     focus: medFeature('anatolia', 39, 33.5, 1),
     picture: pic("anatolia", "yunus"), sources: ["TDV İslâm Ansiklopedisi: Anadolu"],
   }),
@@ -30,7 +30,7 @@ const entities = [
   }),
   card({
     id: "ahilik-anatolia", kind: "region", tr: "Anadolu", aliases: ["Anatolia"],
-    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "13th century", summary: "The Ahî organization first appeared in Anatolia in the 13th century. Its zaviyes were schools for the people of Anatolia.", more: "Ibn Battuta said that all the world’s beauties were found together in one place in Anatolia." },
+    en: { title: "Anatolia", kindLabel: "Land", periodLabel: "13th century", summary: "Anatolia is the Asian part of Türkiye today. The Ahî organization first appeared in Anatolia in the 13th century. Its zaviyes were schools for the people of Anatolia.", more: "Ibn Battuta said that all the world’s beauties were found together in one place in Anatolia." },
     focus: medFeature('anatolia', 39, 33.5, 1),
     picture: pic("anatolia", "yunus"), sources: ["TDV İslâm Ansiklopedisi: Anadolu"],
   }),
