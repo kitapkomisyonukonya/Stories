@@ -14,7 +14,7 @@
     "id": 1,
     "type": "story",
     "title": "A Group for Workers",
-    "content": "Seven hundred years ago, there was a special group in Anatolia. Its name was the Ahî Organization. It was a group for workers and masters. The group helped workers in both work and daily life. This group taught people to be good and kind. At work, older workers taught new learners, and everyone worked well together.\n\nIt visited the shops and checked their work. It also checked things, chose good prices, and helped with work problems. When people had a problem, the Ahîs helped them. The organization was very important in the early years of the Ottomans, too.",
+    "content": "Seven hundred years ago, there was an important group in Anatolia. Its name was the Ahî Organization. It was a group for workers and shopkeepers. The masters in this group were the Ahîs. They taught young people jobs.\n\nThe Ahîs helped young learners at work and in daily life. In the shops, they taught them skills. They also taught young learners to be honest, kind, and helpful. Everyone worked together as a good team.\n\nThe Ahîs visited shops and checked the products. The prices were good for everyone. They also helped workers with their problems. This organization was also very important in the early years of the Ottoman Empire.",
     "vocabulary": [
      {
       "word": "organization",
@@ -43,6 +43,10 @@
      {
       "word": "daily",
       "definition": "Every day."
+     },
+     {
+      "word": "shopkeepers",
+      "definition": "People who have a shop."
      }
     ],
     "hotspots": [
@@ -50,15 +54,15 @@
       "id": "h1-1",
       "x": 35,
       "y": 46,
-      "title": "A Special Group",
-      "description": "Seven hundred years ago, there was a special group in Anatolia: the Ahî Organization."
+      "title": "An Important Group",
+      "description": "Seven hundred years ago, there was an important group in Anatolia: the Ahî Organization."
      },
      {
       "id": "h1-2",
       "x": 68,
       "y": 50,
       "title": "Checking the Shops",
-      "description": "It visited the shops and checked their work."
+      "description": "The Ahîs visited shops and checked the products."
      }
     ],
     "exercises": [
@@ -72,8 +76,8 @@
        {
         "group": "True",
         "items": [
-         "The group visited the shops.",
-         "Older workers taught new learners."
+         "The Ahîs visited shops.",
+         "The Ahîs taught young people jobs."
         ]
        },
        {
@@ -85,16 +89,16 @@
       ],
       "correctAnswer": {
        "True": [
-        "The group visited the shops.",
-        "Older workers taught new learners."
+        "The Ahîs visited shops.",
+        "The Ahîs taught young people jobs."
        ],
        "False": [
         "The group was only for rich people."
        ]
       },
-      "explanation": "Chapter 1 says: “It was a group for workers and masters.” “At work, older workers taught new learners.” “It visited the shops and checked their work.”",
+      "explanation": "Chapter 1 says: “It was a group for workers and shopkeepers.” “They taught young people jobs.” “The Ahîs visited shops and checked the products.”",
       "feedback": {
-       "correct": "Yes! It was a group for workers and masters.",
+       "correct": "Yes! It was a group for workers and shopkeepers.",
        "incorrect": "Read the first paragraph of Chapter 1 again."
       }
      }
@@ -105,7 +109,7 @@
       "type": "multiple-choice",
       "title": "Look: … Years Ago",
       "instructions": "Choose the right answer.",
-      "question": "“Seven hundred years ago, there was a special group in Anatolia.” When was it?",
+      "question": "“Seven hundred years ago, there was an important group in Anatolia.” When was it?",
       "options": [
        "700 years before today",
        "700 years after today",
@@ -126,7 +130,7 @@
       "question": "Which form tells the past?",
       "formChoices": [
        {
-        "sentence": "It [choice] the shops.",
+        "sentence": "The Ahîs [choice] shops.",
         "options": [
          "visited",
          "visits"
@@ -134,7 +138,7 @@
         "answer": 0
        },
        {
-        "sentence": "It [choice] their work.",
+        "sentence": "They [choice] the products.",
         "options": [
          "checked",
          "checks"
@@ -142,7 +146,7 @@
         "answer": 0
        },
        {
-        "sentence": "When people had a problem, the Ahîs [choice] them.",
+        "sentence": "They also [choice] workers with their problems.",
         "options": [
          "helped",
          "help"
@@ -154,7 +158,7 @@
       "explanation": "Many verbs add -ed in the past: visit → visited, check → checked, help → helped.",
       "feedback": {
        "correct": "Correct.",
-       "incorrect": "Read the second paragraph of Chapter 1."
+       "incorrect": "Read the third paragraph of Chapter 1."
       }
      },
      {
@@ -187,12 +191,12 @@
      "kind": "guess",
      "question": "Guess first: Who was the Ahî Organization for?",
      "options": [
-      "workers and masters",
+      "workers and shopkeepers",
       "kings",
       "children"
      ],
      "answer": 0,
-     "quote": "It was a group for workers and masters."
+     "quote": "It was a group for workers and shopkeepers."
     },
     "iCan": [
      "I can tell about the Ahî Organization.",
@@ -576,7 +580,7 @@
     "id": 4,
     "type": "story",
     "title": "Bad Shoes",
-    "content": "There was a shoemaker in a small town. He wanted to earn more money. So he used cheap leather for his shoes. The shoes looked nice, but they were not strong.\n\nPeople bought them. After only two or three weeks, the shoes were already broken. The customers were very angry. They went to the Ahî leader. “Look at these shoes!” they said. “They are new, but they are broken.”",
+    "content": "There was a shoemaker in a small town. He wanted to earn more money. So he used cheap leather for his shoes. The shoes looked nice, but they were not strong.\n\nPeople bought them. Only two or three weeks later, the shoes looked very old. The customers were very angry. They went to the Ahî leader. “Look at these shoes!” they said. “They are new, but we can’t wear them!”",
     "vocabulary": [
      {
       "word": "shoemaker",
@@ -625,14 +629,14 @@
       "type": "multiple-choice",
       "title": "Bad Shoes",
       "instructions": "Choose the best answer.",
-      "question": "When were the shoes broken?",
+      "question": "When did the shoes look very old?",
       "options": [
        "after only two or three weeks",
        "after two or three years",
        "on the first day"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 4: “After only two or three weeks, the shoes were already broken.”",
+      "explanation": "Chapter 4: “Only two or three weeks later, the shoes looked very old.”",
       "feedback": {
        "correct": "Yes! After only two or three weeks.",
        "incorrect": "Read the second paragraph of Chapter 4 again."
@@ -682,7 +686,7 @@
         "answer": 0
        },
        {
-        "sentence": "“They are new, [choice] they are broken.”",
+        "sentence": "“They are new, [choice] we can’t wear them!”",
         "options": [
          "but",
          "so"
@@ -929,7 +933,7 @@
      "groupSize": "3–4",
      "steps": [
       "The group chooses roles: the shoemaker, two customers and the Ahî leader.",
-      "The customers say: “Look at these shoes! They are new, but they are broken.”",
+      "The customers say: “Look at these shoes! They are new, but we can’t wear them!”",
       "The leader throws the shoes on the “roof” and says the warning.",
       "The group acts the story for the class."
      ],
@@ -942,7 +946,7 @@
     "id": 6,
     "type": "story",
     "title": "Not Ready Yet",
-    "content": "In a town in Anatolia, a young Ahî learner made nice things from glass with his master. One day, he said, “My master, I think I am ready to open my own shop.” But his master answered, “You are not ready yet.”\n\nThe young learner did not listen. He moved to a different city and opened a shop there. He made glass cups. But after a short time, all the cups broke. Nobody wanted his cups, and he lost all his money. He went back to his master and said, “I am sorry.” His kind master forgave him.",
+    "content": "In a town in Anatolia, a young Ahî learner made nice things from glass with his master. One day, he said, “My master, I think I am ready to open my own shop.” But his master answered, “You are not ready yet.”\n\nThe young learner did not listen. He moved to a different city and opened a shop there. He made glass cups. Soon, all the cups broke. Nobody wanted his cups, and he lost all his money. He went back to his master and said, “I am sorry.” His kind master helped him again.",
     "vocabulary": [
      {
       "word": "glass",
@@ -953,8 +957,8 @@
       "definition": "Go into pieces."
      },
      {
-      "word": "forgive",
-      "definition": "Stop being angry with someone."
+      "word": "again",
+      "definition": "One more time."
      }
     ],
     "hotspots": [
@@ -1109,15 +1113,15 @@
     "id": 7,
     "type": "story",
     "title": "The Secret of the Glass",
-    "content": "They worked together again for a long time. One day, the master said, “Now you are ready. Come with me.” They went into a dark room. A little light came in through a small hole in the ceiling.\n\nThe master held a hot glass cup in the light. Inside it, there was a very small air bubble. The master blew on it, “Püf!”, and the bubble was gone.\n\nNow the apprentice understood. “My cups broke because of the bubbles!” he said. He thanked his master and opened a very good shop. In Turkish, people call the secret of a job “püf noktası”.",
+    "content": "They worked together again for a long time. One day, the master said, “Now you are ready. Come with me.” They went into a dark room. There was a small hole at the top, and a little light came in.\n\nThe master held a hot glass cup in the light. Inside it, there was a very small air bubble. The master blew on it, “Püf!”, and the bubble was gone.\n\nNow the apprentice understood. “My cups broke because of the bubbles!” he said. He thanked his master and opened a very good shop. In Turkish, people call the secret of a job “püf noktası”.",
     "vocabulary": [
      {
       "word": "hole",
       "definition": "An open place in something."
      },
      {
-      "word": "ceiling",
-      "definition": "The top part of a room, over your head."
+      "word": "top",
+      "definition": "The highest part of something."
      },
      {
       "word": "bubble",
@@ -1138,7 +1142,7 @@
       "x": 35,
       "y": 46,
       "title": "A Dark Room",
-      "description": "A little light came in through a small hole in the ceiling."
+      "description": "There was a small hole at the top, and a little light came in."
      },
      {
       "id": "h7-2",
@@ -1193,20 +1197,20 @@
       "title": "Practise: The Dark Room",
       "instructions": "Fill the gaps with the words.",
       "question": "What happened in the room?",
-      "fillBlanksText": "A little light came in [blank] a small hole in the ceiling. The master [blank] a hot glass cup in the light. Then he [blank] on the bubble.",
+      "fillBlanksText": "There was a small hole at the [blank], and a little light came in. The master [blank] a hot glass cup in the light. Then he [blank] on the bubble.",
       "wordBank": [
-       "through",
+       "top",
        "held",
        "blew",
        "on",
        "holds"
       ],
       "correctAnswer": [
-       "through",
+       "top",
        "held",
        "blew"
       ],
-      "explanation": "Through = in one side and out the other. Hold → held, blow → blew in the past.",
+      "explanation": "At the top = in the highest part. Hold → held, blow → blew in the past.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Read the first two paragraphs of Chapter 7."
@@ -1297,9 +1301,9 @@
        "labelSide": "bottom",
        "name": "Anatolia",
        "kind": "Land",
-       "text": "Seven hundred years ago, there was a special group in Anatolia. Its name was the Ahî Organization.",
+       "text": "Seven hundred years ago, there was an important group in Anatolia. Its name was the Ahî Organization.",
        "teacherNote": "Chapter 1. Anatolia is the Asian part of Türkiye today.",
-       "question": "What was the name of the special group?"
+       "question": "What was the name of the important group?"
       },
       {
        "id": "ottomans",
@@ -1312,7 +1316,7 @@
        "labelSide": "left",
        "name": "The Ottomans",
        "kind": "State",
-       "text": "The Ahî Organization was very important in the early years of the Ottomans, too.",
+       "text": "The Ahî Organization was very important in the early years of the Ottoman Empire.",
        "teacherNote": "Chapter 1. The early Ottoman lands were in north-west Anatolia.",
        "question": "When was the organization important for the Ottomans?"
       }
@@ -1413,7 +1417,7 @@
        "in Egypt"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 1: “Seven hundred years ago, there was a special group in Anatolia.”",
+      "explanation": "Chapter 1: “Seven hundred years ago, there was an important group in Anatolia.”",
       "feedback": {
        "correct": "Yes. In Anatolia.",
        "incorrect": "Read the first paragraph of Chapter 1."
@@ -1527,7 +1531,7 @@
       "pronunciation": "/ˈwɜːrkər/",
       "chapter": 1,
       "chapterTitle": "A Group for Workers",
-      "storyExample": "It was a group for workers and masters.",
+      "storyExample": "It was a group for workers and shopkeepers.",
       "category": "Work"
      },
      {
@@ -1538,7 +1542,7 @@
       "pronunciation": "/ˈmæstər/",
       "chapter": 1,
       "chapterTitle": "A Group for Workers",
-      "storyExample": "It was a group for workers and masters.",
+      "storyExample": "The masters in this group were the Ahîs.",
       "category": "Work"
      },
      {
@@ -1549,7 +1553,7 @@
       "pronunciation": "/tʃek/",
       "chapter": 1,
       "chapterTitle": "A Group for Workers",
-      "storyExample": "It visited the shops and checked their work.",
+      "storyExample": "The Ahîs visited shops and checked the products.",
       "category": "Actions"
      },
      {
@@ -1560,7 +1564,7 @@
       "pronunciation": "/praɪs/",
       "chapter": 1,
       "chapterTitle": "A Group for Workers",
-      "storyExample": "It also checked things, chose good prices, and helped with work problems.",
+      "storyExample": "The prices were good for everyone.",
       "category": "Money"
      },
      {
@@ -1571,7 +1575,7 @@
       "pronunciation": "/ˈlɜːrnər/",
       "chapter": 1,
       "chapterTitle": "A Group for Workers",
-      "storyExample": "At work, older workers taught new learners, and everyone worked well together.",
+      "storyExample": "The Ahîs helped young learners at work and in daily life.",
       "category": "People"
      },
      {
@@ -1582,7 +1586,7 @@
       "pronunciation": "/ˈdeɪli/",
       "chapter": 1,
       "chapterTitle": "A Group for Workers",
-      "storyExample": "The group helped workers in both work and daily life.",
+      "storyExample": "The Ahîs helped young learners at work and in daily life.",
       "category": "Life"
      },
      {
@@ -1824,18 +1828,18 @@
       "pronunciation": "/breɪk/",
       "chapter": 6,
       "chapterTitle": "Not Ready Yet",
-      "storyExample": "But after a short time, all the cups broke.",
+      "storyExample": "Soon, all the cups broke.",
       "category": "Actions"
      },
      {
-      "word": "forgive",
-      "definition": "Stop being angry with someone.",
-      "partOfSpeech": "verb",
+      "word": "again",
+      "definition": "One more time.",
+      "partOfSpeech": "adverb",
       "level": "A1",
-      "pronunciation": "/fərˈɡɪv/",
+      "pronunciation": "/əˈɡen/",
       "chapter": 6,
       "chapterTitle": "Not Ready Yet",
-      "storyExample": "His kind master forgave him.",
+      "storyExample": "His kind master helped him again.",
       "category": "Values"
      },
      {
@@ -1846,18 +1850,18 @@
       "pronunciation": "/hoʊl/",
       "chapter": 7,
       "chapterTitle": "The Secret of the Glass",
-      "storyExample": "A little light came in through a small hole in the ceiling.",
+      "storyExample": "There was a small hole at the top, and a little light came in.",
       "category": "Things"
      },
      {
-      "word": "ceiling",
-      "definition": "The top part of a room, over your head.",
+      "word": "top",
+      "definition": "The highest part of something.",
       "partOfSpeech": "noun",
       "level": "A1",
-      "pronunciation": "/ˈsiːlɪŋ/",
+      "pronunciation": "/tɑːp/",
       "chapter": 7,
       "chapterTitle": "The Secret of the Glass",
-      "storyExample": "A little light came in through a small hole in the ceiling.",
+      "storyExample": "There was a small hole at the top, and a little light came in.",
       "category": "Places"
      },
      {
@@ -1908,7 +1912,7 @@
       "meaning": "A person who does a job.",
       "partOfSpeech": "noun",
       "chapter": 1,
-      "context": "It was a group for workers and masters."
+      "context": "It was a group for workers and shopkeepers."
      },
      {
       "word": "honest",
@@ -1976,7 +1980,7 @@
          "taught",
          "threw",
          "broke",
-         "forgave"
+         "lost"
         ]
        }
       ],
@@ -1991,10 +1995,10 @@
         "taught",
         "threw",
         "broke",
-        "forgave"
+        "lost"
        ]
       },
-      "explanation": "Many verbs add -ed: visit → visited, check → checked. Some verbs change: teach → taught, throw → threw, break → broke, forgive → forgave.",
+      "explanation": "Many verbs add -ed: visit → visited, check → checked. Some verbs change: teach → taught, throw → threw, break → broke, lose → lost.",
       "feedback": {
        "correct": "Well done. You found the two kinds of past.",
        "incorrect": "Say the verb today: visit, teach … Does it add -ed or change?"
@@ -2167,11 +2171,11 @@
       "title": "A Group for Workers",
       "instructions": "Write one word.",
       "question": "What did the group visit?",
-      "fillBlanksText": "It visited the [blank] and checked their work.",
+      "fillBlanksText": "The Ahîs visited [blank] and checked the products.",
       "correctAnswer": [
        "shops"
       ],
-      "explanation": "Chapter 1: “It visited the shops and checked their work.”",
+      "explanation": "Chapter 1: “The Ahîs visited shops and checked the products.”",
       "feedback": {
        "correct": "Yes. The shops.",
        "incorrect": "Read the second paragraph of Chapter 1."
@@ -2229,13 +2233,13 @@
        },
        {
         "left": "the kind master",
-        "right": "He forgave the young learner."
+        "right": "He helped the young learner again."
        }
       ],
       "correctAnswer": {
        "the shoemaker": "He used cheap leather.",
        "the Ahî leader": "He threw the shoes on the roof.",
-       "the kind master": "He forgave the young learner."
+       "the kind master": "He helped the young learner again."
       },
       "explanation": "Chapter 4: the shoemaker. Chapter 5: the Ahî leader. Chapter 6: the kind master.",
       "feedback": {
@@ -2281,12 +2285,12 @@
       "instructions": "Choose the answer.",
       "question": "How did light come into the dark room?",
       "options": [
-       "through a small hole in the ceiling",
+       "through a small hole at the top",
        "through a big door",
        "through a window"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 7: “A little light came in through a small hole in the ceiling.”",
+      "explanation": "Chapter 7: “There was a small hole at the top, and a little light came in.”",
       "feedback": {
        "correct": "Yes. Through a small hole.",
        "incorrect": "Read the first paragraph of Chapter 7."

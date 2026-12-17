@@ -154,11 +154,11 @@ const entities = [
 
 const CHAPTERS: Record<number, string[]> = {
   1: ['gevher-complex', 'gevher-kayseri', 'gevher-anatolia', 'gevher-konya', 'gevher-anatolian-seljuks', 'gevher-giyaseddin-keyhusrev-i', 'gevher-gevher-nesibe-sultan', 'gevher-europe', 'gevher-mahmud-ii', 'gevher-imperial-medical-school'],
-  2: ['gevher-gevher-nesibe-sultan', 'gevher-kilicarslan-ii', 'gevher-giyaseddin-keyhusrev-i', 'gevher-kayseri'],
+  2: ['gevher-kilicarslan-ii', 'gevher-giyaseddin-keyhusrev-i', 'gevher-kayseri'],
   3: ['gevher-gevher-nesibe-sultan'],
   4: ['gevher-giyaseddin-keyhusrev-i', 'gevher-giyasiye', 'gevher-sifaiye', 'gevher-complex', 'gevher-gevher-nesibe-sultan'],
   5: ['gevher-giyasiye', 'gevher-sifaiye', 'gevher-keykavus-hospital', 'gevher-sivas'],
-  6: ['gevher-sadreddin-konevi', 'gevher-mevlana', 'gevher-ekmeleddin-nahcuvani', 'gevher-ibn-sina', 'gevher-hippocrates'],
+  6: ['gevher-sadreddin-konevi', 'gevher-ibn-sina', 'gevher-hippocrates'],
   7: ['gevher-complex'],
   8: [],
   9: ['gevher-ibn-sina'],
@@ -176,10 +176,10 @@ const a1Card = (baseId: string, en: Text, aliasesEn: string[]): HistoricalEntity
 };
 
 const a1Entities: HistoricalEntity[] = [
-  a1Card('gevher-complex', { title: 'The Gevher Nesibe Hospital and Medical School', kindLabel: 'Hospital and school', periodLabel: '1205–1206', summary: 'This old building in Kayseri was both a hospital and a school. It was the first place in the world with both.', more: 'Today, it is the Museum of the Seljuk Civilization.' }, ['Gevher Nesibe Hospital and Medical School', 'Gevher Nesibe Hospital', 'Twin Madrasas']),
+  a1Card('gevher-complex', { title: 'The Gevher Nesibe Hospital and Medical School', kindLabel: 'Hospital and school', periodLabel: '1205–1206', summary: 'This old building in Kayseri was both a hospital and a school. It is the oldest hospital from the Islamic period in Anatolia. It is also one of the first medical schools in the world.', more: 'Today, it is the Museum of the Seljuk Civilization.' }, ['Gevher Nesibe Hospital and Medical School', 'Gevher Nesibe Hospital', 'Twin Madrasas']),
   a1Card('gevher-kayseri', { title: 'Kayseri', kindLabel: 'City', periodLabel: 'Anatolia', summary: 'Kayseri is a city in Anatolia. The Gevher Nesibe Hospital and Medical School is here.', more: 'It is the oldest Seljuk hospital in Anatolia.' }, ['Kayseri']),
   a1Card('gevher-anatolia', { title: 'Anatolia', kindLabel: 'Land', periodLabel: 'The Asian part of Türkiye', summary: 'Anatolia is a big land. Today, it is the Asian part of Türkiye. Kayseri is a city in Anatolia.', more: 'There are many old cities in Anatolia.' }, ['Anatolia']),
-  a1Card('gevher-europe', { title: 'Europe', kindLabel: 'Land', periodLabel: 'Today and in history', summary: 'Europe is a big land. In Europe, similar schools started more than 300 years later.' }, ['Europe']),
+  a1Card('gevher-europe', { title: 'Europe', kindLabel: 'Land', periodLabel: 'Today and in history', summary: 'Europe is a continent north of the Mediterranean Sea and west of Asia.' }, ['Europe']),
   a1Card('gevher-gevher-nesibe-sultan', { title: 'Gevher Nesibe', kindLabel: 'Seljuk princess', periodLabel: 'The 1100s', summary: 'Gevher Nesibe was a Seljuk princess. She became very sick and died at a young age.', more: 'Her last wish was a hospital, free for everyone.' }, ['Gevher Nesibe']),
   a1Card('gevher-kilicarslan-ii', { title: 'Kılıçarslan II', kindLabel: 'Seljuk sultan', periodLabel: 'The 1100s', summary: 'Sultan Kılıçarslan II was a Seljuk sultan. He was the father of Gevher Nesibe.' }, ['Kılıçarslan II']),
   a1Card('gevher-giyaseddin-keyhusrev-i', { title: 'Gıyâseddin Keyhusrev I', kindLabel: 'Seljuk sultan', periodLabel: 'The early 1200s', summary: 'Sultan Gıyâseddin Keyhusrev I was the brother of Gevher Nesibe.', more: 'He kept his promise and built two buildings next to each other.' }, ['Gıyâseddin Keyhusrev I']),
@@ -193,12 +193,12 @@ const a1Entities: HistoricalEntity[] = [
 const A1_CHAPTERS: Record<number, string[]> = {
   1: ['gevher-a1-kayseri', 'gevher-a1-anatolia', 'gevher-a1-complex', 'gevher-a1-europe'],
   2: ['gevher-a1-gevher-nesibe-sultan', 'gevher-a1-kilicarslan-ii', 'gevher-a1-giyaseddin-keyhusrev-i', 'gevher-a1-kayseri'],
-  3: ['gevher-a1-gevher-nesibe-sultan'],
+  3: [],
   4: ['gevher-a1-giyaseddin-keyhusrev-i', 'gevher-a1-giyasiye', 'gevher-a1-sifaiye', 'gevher-a1-gevher-nesibe-sultan'],
   5: ['gevher-a1-giyasiye', 'gevher-a1-sifaiye'],
   6: ['gevher-a1-ibn-sina', 'gevher-a1-hippocrates'],
   7: ['gevher-a1-ibn-sina', 'gevher-a1-farabi', 'gevher-a1-kayseri'],
-  8: ['gevher-a1-gevher-nesibe-sultan', 'gevher-a1-complex'],
+  8: ['gevher-a1-gevher-nesibe-sultan'],
 };
 
 
@@ -381,7 +381,7 @@ const B1_CHAPTERS: Record<number, string[]> = {
   3: ["gevher-b-gevher-nesibe-sultan"],
   4: ["gevher-b-complex", "gevher-b-gevher-nesibe-sultan", "gevher-b-giyaseddin-keyhusrev-i", "gevher-b-giyasiye", "gevher-b-sifaiye"],
   5: ["gevher-b-sivas", "gevher-b-keykavus-hospital", "gevher-b-giyasiye", "gevher-b-sifaiye"],
-  6: ["gevher-b-sadreddin-konevi", "gevher-b-ekmeleddin-nahcuvani", "gevher-b-mevlana", "gevher-b-kutbuddin-shirazi", "gevher-b-ibn-sina", "gevher-b-er-razi", "gevher-b-hippocrates", "gevher-b-galen", "gevher-b-giyasiye", "gevher-b-sifaiye"],
+  6: ["gevher-b-sadreddin-konevi", "gevher-b-kutbuddin-shirazi", "gevher-b-ibn-sina", "gevher-b-er-razi", "gevher-b-hippocrates", "gevher-b-galen", "gevher-b-giyasiye", "gevher-b-sifaiye"],
   7: ["gevher-b-complex"],
   8: [],
   9: ["gevher-b-ibn-sina", "gevher-b-biruni"],
@@ -395,7 +395,7 @@ const B2_CHAPTERS: Record<number, string[]> = {
   3: ["gevher-b-gevher-nesibe-sultan"],
   4: ["gevher-b-complex", "gevher-b-gevher-nesibe-sultan", "gevher-b-giyaseddin-keyhusrev-i", "gevher-b-giyasiye", "gevher-b-sifaiye"],
   5: ["gevher-b-sivas", "gevher-b-keykavus-hospital", "gevher-b-giyasiye", "gevher-b-sifaiye"],
-  6: ["gevher-b-sadreddin-konevi", "gevher-b-ekmeleddin-nahcuvani", "gevher-b-mevlana", "gevher-b-kutbuddin-shirazi", "gevher-b-abdullatif-baghdadi", "gevher-b-ibn-sina", "gevher-b-er-razi", "gevher-b-hippocrates", "gevher-b-galen", "gevher-b-kayseri", "gevher-b-giyasiye", "gevher-b-sifaiye"],
+  6: ["gevher-b-sadreddin-konevi", "gevher-b-kutbuddin-shirazi", "gevher-b-abdullatif-baghdadi", "gevher-b-ibn-sina", "gevher-b-er-razi", "gevher-b-hippocrates", "gevher-b-galen", "gevher-b-kayseri", "gevher-b-giyasiye", "gevher-b-sifaiye"],
   7: ["gevher-b-complex"],
   8: [],
   9: ["gevher-b-ibn-sina", "gevher-b-biruni"],

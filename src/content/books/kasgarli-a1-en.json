@@ -14,7 +14,7 @@
     "id": 1,
     "type": "story",
     "title": "A Very Old Dictionary",
-    "content": "Mahmud Kashgari wrote a very old book. It is called Dîvânu Lugâti’t-Türk. It is the oldest dictionary of the Turkish language. He started to write it in 1072 and finished it in 1074. In 1077, he gave it to the Caliph in Baghdad.\n\nMahmud wrote the book in Arabic. He wanted to teach Turkish to Arab people. He also wanted to show everybody something: Turkish is a rich and beautiful language. Today, there is only one copy of the book. It is in Istanbul, in the Millet Library.",
+    "content": "Mahmud Kashgari wrote a very old book. Its name is Dîvânu Lugâti’t-Türk. It is the oldest dictionary of the Turkish language. He started writing it in 1072 and finished it in 1074. In 1077, he gave it to the Caliph in Baghdad.\n\nMahmud wrote the book in Arabic. He wanted to teach Turkish to Arab people. He also wanted to show that Turkish is a rich and beautiful language. Today, there is only one copy of the book. It is in Istanbul, in the Millet Library.",
     "vocabulary": [
      {
       "word": "dictionary",
@@ -113,7 +113,7 @@
        "In 1074,": "he finished it.",
        "In 1077,": "he gave it to the Caliph."
       },
-      "explanation": "“He started to write it in 1072 and finished it in 1074. In 1077, he gave it to the Caliph in Baghdad.”",
+      "explanation": "“He started writing it in 1072 and finished it in 1074. In 1077, he gave it to the Caliph in Baghdad.”",
       "feedback": {
        "correct": "Good. You found the years.",
        "incorrect": "Read the first paragraph of Chapter 1."
@@ -135,7 +135,7 @@
         "answer": 0
        },
        {
-        "sentence": "He also [choice] show everybody something.",
+        "sentence": "He also [choice] show that Turkish is a rich and beautiful language.",
         "options": [
          "wanted to",
          "want"
@@ -198,7 +198,7 @@
     "id": 2,
     "type": "story",
     "title": "Who Was Mahmud?",
-    "content": "Mahmud was born in 1008 in Barsgan. Today, Barsgan is in Kyrgyzstan. His family was from the Karakhanids. It was an important family.\n\nHe lived in Kashgar for many years and died there in 1105. Kashgar is a very old city in East Turkestan. That is why people call him Kashgari, “the man from Kashgar”. In his book, Mahmud also writes about himself. He speaks Turkish very well. He is also very good at throwing a spear.",
+    "content": "Mahmud was born in 1008 in Barsgan. Today, Barsgan is in Kyrgyzstan. His family was from the Karakhanids. They were a very important family.\n\nHe lived in Kashgar for many years and died there in 1105. Kashgar is a very old city in East Turkestan. That is why people call him Kashgari, “the man from Kashgar”. In his book, Mahmud also writes about himself. He spoke Turkish very well. He was also very good at throwing a spear.",
     "vocabulary": [
      {
       "word": "spear",
@@ -234,7 +234,7 @@
        "cooking"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 2: “He is also very good at throwing a spear.”",
+      "explanation": "Chapter 2: “He was also very good at throwing a spear.”",
       "feedback": {
        "correct": "Yes! He is very good at throwing a spear.",
        "incorrect": "Read the second paragraph of Chapter 2 again."
@@ -516,7 +516,7 @@
     "id": 4,
     "type": "story",
     "title": "What Is in the Book?",
-    "content": "The dictionary has about 9,000 Turkish words. It also has very old Turkish poems and sayings. You can find the names of many places and people in it, too. It even tells old stories from the Turkish world.\n\nFrom this book, we can learn about the daily life of the Turks. What did they eat? What did they wear? What games did they play? The book is like a big window to Turkish culture.",
+    "content": "The dictionary has about 8,000 Turkish words. It also has very old Turkish poems and sayings. You can find the names of many places and people in it, too. It even tells old stories from the Turkish world.\n\nFrom this book, we can learn about the daily life of the Turks. What did they eat? What did they wear? What games did they play? The book is like a big window to Turkish culture.",
     "vocabulary": [
      {
       "word": "poem",
@@ -533,7 +533,7 @@
       "x": 35,
       "y": 46,
       "title": "Words and Poems",
-      "description": "The dictionary has about 9,000 Turkish words. It also has very old Turkish poems and sayings."
+      "description": "The dictionary has about 8,000 Turkish words. It also has very old Turkish poems and sayings."
      },
      {
       "id": "h4-2",
@@ -616,7 +616,7 @@
         "what they wore"
        ]
       },
-      "explanation": "“The dictionary has about 9,000 Turkish words. It also has very old Turkish poems and sayings.” “What did they eat? What did they wear?”",
+      "explanation": "“The dictionary has about 8,000 Turkish words. It also has very old Turkish poems and sayings.” “What did they eat? What did they wear?”",
       "feedback": {
        "correct": "Good.",
        "incorrect": "Read Chapter 4 again."
@@ -683,12 +683,12 @@
      "kind": "guess",
      "question": "Guess first: How many Turkish words are in the dictionary?",
      "options": [
-      "about 9,000",
+      "about 8,000",
       "about 90",
       "about 900,000"
      ],
      "answer": 0,
-     "quote": "The dictionary has about 9,000 Turkish words."
+     "quote": "The dictionary has about 8,000 Turkish words."
     },
     "iCan": [
      "I can tell what is in the book.",
@@ -701,7 +701,7 @@
     "id": 5,
     "type": "story",
     "title": "A Problem with a Date",
-    "content": "There is an old story about a calendar in the book.\n\nA long time ago, there was a Turkish khan. He wanted to know the date of an old war. But nobody knew the right year. So the khan called all his people to a big meeting. This kind of meeting was a kurultay.\n\nAt the meeting, the khan said, “We can make a calendar. We can give a name to every year. Then we can find old dates.”",
+    "content": "There is an old story about a calendar in the book.\n\nA long time ago, there was a Turkish khan. He wanted to know the date of an old war. But nobody knew the right year. So the khan called all his people to a big meeting. The name of this big meeting was kurultay.\n\nAt the meeting, the khan said, “We can make a calendar. We can give a name to every year. Then we can remember important dates.”",
     "vocabulary": [
      {
       "word": "calendar",
@@ -737,7 +737,7 @@
       "x": 68,
       "y": 50,
       "title": "A Kurultay",
-      "description": "The khan called all his people to a big meeting. This kind of meeting was a kurultay."
+      "description": "The khan called all his people to a big meeting. The name of this big meeting was kurultay."
      }
     ],
     "exercises": [
@@ -753,7 +753,7 @@
        "to start a new war"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 5: “We can make a calendar. We can give a name to every year. Then we can find old dates.”",
+      "explanation": "Chapter 5: “We can make a calendar. We can give a name to every year. Then we can remember important dates.”",
       "feedback": {
        "correct": "Yes! A calendar with a name for every year.",
        "incorrect": "Read the last paragraph of Chapter 5 again."
@@ -785,20 +785,20 @@
       "title": "Practise: We Can …",
       "instructions": "Fill the gaps with the words.",
       "question": "What did the khan say?",
-      "fillBlanksText": "“We [blank] make a calendar. We can give a [blank] to every year. Then we can [blank] old dates.”",
+      "fillBlanksText": "“We [blank] make a calendar. We can give a [blank] to every year. Then we can [blank] important dates.”",
       "wordBank": [
        "can",
        "name",
-       "find",
+       "remember",
        "cans",
-       "found"
+       "remembered"
       ],
       "correctAnswer": [
        "can",
        "name",
-       "find"
+       "remember"
       ],
-      "explanation": "Can + verb (no -s, no to): we can make, we can find.",
+      "explanation": "Can + verb (no -s, no to): we can make, we can remember.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Read the last paragraph of Chapter 5."
@@ -852,7 +852,7 @@
     "id": 6,
     "type": "story",
     "title": "Twelve Animals and a River",
-    "content": "The people loved the khan’s idea, too, and they named the years in this way:\n\nOne day, the khan went hunting with his people. They pushed many wild animals to a big river in the Ili Valley. The water was fast and dangerous. Only twelve animals got to the other side.\n\nThe rat arrived first. So the first year is the Year of the Rat. Then come the Ox, the Leopard, the Rabbit and the Crocodile. After them come the Snake, the Horse, the Sheep and the Monkey. The last three are the Rooster, the Dog and the Pig. After the twelfth year, the Year of the Rat comes again.",
+    "content": "The people loved the khan’s idea, too, and they named the years in this way:\n\nOne day, the khan went hunting with his people. They chased many wild animals into a big river in the Ili Valley. The water was fast and dangerous. Only twelve animals swam to the other side.\n\nThe rat arrived first. So the first year is the Year of the Rat. Then come the Ox, the Leopard, the Rabbit and the Crocodile. After them come the Snake, the Horse, the Sheep and the Monkey. The last three are the Rooster, the Dog and the Pig. After the twelfth year, the Year of the Rat comes again.",
     "vocabulary": [
      {
       "word": "dangerous",
@@ -885,7 +885,7 @@
       "x": 35,
       "y": 46,
       "title": "A Dangerous River",
-      "description": "The water was fast and dangerous. Only twelve animals got to the other side."
+      "description": "The water was fast and dangerous. Only twelve animals swam to the other side."
      },
      {
       "id": "h6-2",
@@ -968,24 +968,24 @@
         "answer": 0
        },
        {
-        "sentence": "They [choice] many wild animals to a big river.",
+        "sentence": "They [choice] many wild animals into a big river.",
         "options": [
-         "pushed",
-         "push"
+         "chased",
+         "chase"
         ],
         "answer": 0
        },
        {
         "sentence": "Only twelve animals [choice] to the other side.",
         "options": [
-         "got",
-         "get"
+         "swam",
+         "swim"
         ],
         "answer": 0
        }
       ],
       "correctAnswer": null,
-      "explanation": "Go → went, get → got: they change. Push → pushed: it adds -ed.",
+      "explanation": "Go → went, swim → swam: they change. Chase → chased: it adds -d.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Read the second paragraph of Chapter 6."
@@ -1053,7 +1053,7 @@
     "id": 7,
     "type": "story",
     "title": "A New Day",
-    "content": "The old Turks thought about the animal of every year. The ox likes to fight with its horns. So they said, “There will be wars in the Year of the Ox.” Snakes and crocodiles live near water. So they said, “There will be a lot of rain in the Year of the Snake.”\n\nFor the old Turks, the new year started on March 21st. They had a big celebration on this day. Its name was Nowruz, and it means “new day”. Many people still celebrate Nowruz today.",
+    "content": "The early Turks watched the animals to understand each year. The ox likes to fight with its horns. So they said, “There will be wars in the Year of the Ox.” Snakes and crocodiles live near water. So they said, “There will be a lot of rain in the Year of the Snake.”\n\nFor the early Turks, the new year started on March 21st. They had a big celebration on this day. Its name was Nowruz, and it means “new day”. Many people still celebrate Nowruz today.",
     "vocabulary": [
      {
       "word": "ox",
@@ -1094,7 +1094,7 @@
       "type": "matching",
       "title": "A New Day",
       "instructions": "Match the year with the words.",
-      "question": "What did the old Turks say?",
+      "question": "What did the early Turks say?",
       "matchingHeadings": {
        "left": "Year",
        "right": "They said …"
@@ -1198,14 +1198,14 @@
     ],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess first: When did the new year start for the old Turks?",
+     "question": "Guess first: When did the new year start for the early Turks?",
      "options": [
       "on March 21st",
       "on January 1st",
       "on June 21st"
      ],
      "answer": 0,
-     "quote": "For the old Turks, the new year started on March 21st."
+     "quote": "For the early Turks, the new year started on March 21st."
     },
     "iCan": [
      "I can tell about Nowruz.",
@@ -1218,7 +1218,7 @@
     "id": 8,
     "type": "story",
     "title": "The First Map with Japan",
-    "content": "There is a map with many colors in Mahmud’s book. On it, the mountains are red, the seas are green, the rivers are blue, and the deserts are yellow. Balasagun, a city of the Turks, is in the middle of the map.\n\nThe map also shows Japan. It is the first world map with Japan on it! The next map with Japan came 400 years later. In 2024, UNESCO celebrated this great book. It is a real treasure of the Turkish language.",
+    "content": "There is a colorful map in Mahmud’s book. On it, the mountains are red, the seas are green, the rivers are blue, and the deserts are yellow. Balasagun, a city of the Turks, is in the middle of the map.\n\nThe map also shows Japan. It is the first world map with Japan on it! People drew the next map with Japan 400 years later. In 2024, UNESCO celebrated this great book. It is a real treasure of the Turkish language.",
     "vocabulary": [
      {
       "word": "map",
@@ -1496,9 +1496,9 @@
        "labelSide": "top",
        "name": "The Ili Valley",
        "kind": "Valley",
-       "text": "People pushed many wild animals to a big river in the Ili Valley. Only twelve animals got to the other side.",
+       "text": "People chased many wild animals into a big river in the Ili Valley. Only twelve animals swam to the other side.",
        "teacherNote": "Chapter 6. This is the story of the twelve-animal calendar.",
-       "question": "How many animals got to the other side?"
+       "question": "How many animals swam to the other side?"
       },
       {
        "id": "baghdad",
@@ -1722,9 +1722,9 @@
       "instructions": "Is it true or false?",
       "question": "The dictionary has about 900 Turkish words.",
       "correctAnswer": false,
-      "explanation": "Chapter 4: “The dictionary has about 9,000 Turkish words.”",
+      "explanation": "Chapter 4: “The dictionary has about 8,000 Turkish words.”",
       "feedback": {
-       "correct": "Yes, it is false. It has about 9,000.",
+       "correct": "Yes, it is false. It has about 8,000.",
        "incorrect": "Read the first paragraph of Chapter 4."
       }
      },
@@ -1740,7 +1740,7 @@
        "a big map"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 5: “So the khan called all his people to a big meeting. This kind of meeting was a kurultay.”",
+      "explanation": "Chapter 5: “So the khan called all his people to a big meeting. The name of this big meeting was kurultay.”",
       "feedback": {
        "correct": "Yes. A big meeting.",
        "incorrect": "Read the second paragraph of Chapter 5."
@@ -1814,7 +1814,7 @@
       "pronunciation": "/spɪr/",
       "chapter": 2,
       "chapterTitle": "Who Was Mahmud?",
-      "storyExample": "He is also very good at throwing a spear.",
+      "storyExample": "He was also very good at throwing a spear.",
       "category": "Things"
      },
      {
@@ -1946,7 +1946,7 @@
       "pronunciation": "/ˈkʊrʊltaɪ/",
       "chapter": 5,
       "chapterTitle": "A Problem with a Date",
-      "storyExample": "This kind of meeting was a kurultay.",
+      "storyExample": "The name of this big meeting was kurultay.",
       "category": "History"
      },
      {
@@ -2067,7 +2067,7 @@
       "pronunciation": "/mæp/",
       "chapter": 8,
       "chapterTitle": "The First Map with Japan",
-      "storyExample": "There is a map with many colors in Mahmud’s book.",
+      "storyExample": "There is a colorful map in Mahmud’s book.",
       "category": "Places"
      },
      {
@@ -2289,20 +2289,20 @@
       "title": "Practise: Can and Will",
       "instructions": "Fill the gaps with the words.",
       "question": "Now or in the future?",
-      "fillBlanksText": "“We [blank] make a calendar.” “There [blank] be wars in the Year of the Ox.” Many people [blank] celebrate Nowruz today.",
+      "fillBlanksText": "“We [blank] make a calendar. We can give a [blank] to every year. Then we can [blank] important dates.”",
       "wordBank": [
        "can",
-       "will",
-       "still",
+       "name",
+       "remember",
        "cans",
-       "was"
+       "remembered"
       ],
       "correctAnswer": [
        "can",
-       "will",
-       "still"
+       "name",
+       "remember"
       ],
-      "explanation": "Can + verb: it is possible. There will be: the future. Still = it did not stop.",
+      "explanation": "Can + verb (no -s, no to): we can make, we can remember.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Find these words in Chapters 5 and 7."
@@ -2476,7 +2476,7 @@
        "to name his children"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 5: “We can give a name to every year. Then we can find old dates.”",
+      "explanation": "Chapter 5: “We can give a name to every year. Then we can remember important dates.”",
       "feedback": {
        "correct": "Yes. To find old dates.",
        "incorrect": "Read the last paragraph of Chapter 5."
@@ -2487,9 +2487,9 @@
       "type": "true-false",
       "title": "The River",
       "instructions": "Is it true or false?",
-      "question": "All the animals got to the other side of the river.",
+      "question": "All the animals swam to the other side of the river.",
       "correctAnswer": false,
-      "explanation": "Chapter 6: “Only twelve animals got to the other side.”",
+      "explanation": "Chapter 6: “Only twelve animals swam to the other side.”",
       "feedback": {
        "correct": "Yes, it is false. Only twelve animals got there.",
        "incorrect": "Read the second paragraph of Chapter 6."

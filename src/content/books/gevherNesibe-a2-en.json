@@ -14,7 +14,7 @@
         "id": 1,
         "type": "story",
         "title": "A Hospital Ahead of Its Time",
-        "content": "Did you know that the Gevher Nesibe Hospital and Medical School in Kayseri is the oldest Seljuk hospital in Anatolia that is still standing? It is also the first place in the world with a hospital and a medical school together. It was built in 1205–1206.\n\nIn the 13th century, medical education in Anatolia had two parts: classroom education and practical training. But European universities started this kind of education much later, in the 16th and 17th centuries. The Ottoman Sultan Mahmud II built the Imperial Medical School. This school opened more than 600 years after the medical school in Kayseri.\n\nWhen the hospital opened, Konya was the capital city of the Anatolian Seljuk State. At that time, people accepted Kayseri as the second capital. They also knew the city as the center of scientists. The Anatolian Seljuk ruler, Gıyâseddin Keyhusrev I, built this medical center for his sister, Gevher Nesibe Sultan. Today, this old building is the Museum of the Seljuk Civilization.",
+        "content": "Did you know that the Gevher Nesibe Hospital and Medical School in Kayseri is the oldest Seljuk hospital in Anatolia that is still standing? It is also one of the first places in the world with a hospital and a medical school together. It was built in 1205–1206.\n\nIn the 13th century, medical education in Anatolia had two parts: classroom education and practical training. But European universities started this kind of education much later, in the 16th and 17th centuries. The Ottoman Sultan Mahmud II built the Imperial Medical School. This school opened more than 600 years after the medical school in Kayseri.\n\nWhen the hospital opened, Konya was the capital city of the Anatolian Seljuk State. At that time, people accepted Kayseri as the second capital. They also knew the city as the center of scientists. The Anatolian Seljuk ruler, Gıyâseddin Keyhusrev I, built this medical center for his sister, Gevher Nesibe Sultan. Today, this old building is the Museum of the Seljuk Civilization.",
         "vocabulary": [
           {
             "word": "Gevher Nesibe Hospital and Medical School",
@@ -95,17 +95,17 @@
             "type": "multiple-choice",
             "title": "First in the World",
             "instructions": "Read the question. Choose the answer from Chapter 1.",
-            "question": "What makes the Gevher Nesibe Hospital and Medical School the first in the world?",
+            "question": "What makes the Gevher Nesibe Hospital and Medical School special?",
             "options": [
               "It was the biggest hospital in Europe.",
               "It had a hospital and a medical school together.",
               "It was the first school for girls."
             ],
             "correctAnswer": 1,
-            "explanation": "Chapter 1 says: “It is also the first place in the world with a hospital and a medical school together.”",
+            "explanation": "Chapter 1 says: “It is also one of the first places in the world with a hospital and a medical school together.”",
             "feedback": {
               "correct": "Yes! Students learned and helped patients in one place.",
-              "incorrect": "Read the first paragraph of Chapter 1 again. Find the words “the first place in the world”."
+              "incorrect": "Read the first paragraph of Chapter 1 again. Find the words “one of the first places in the world”."
             }
           }
         ],
@@ -189,10 +189,6 @@
         "title": "A Princess and a Commander",
         "content": "Gevher Nesibe Sultan was the daughter of Kılıçarslan II and the sister of Gıyâseddin Keyhusrev I. People tell a famous story about her. When she was a young girl, she loved a young commander. But her brother, Sultan Gıyâseddin Keyhusrev I, did not want this marriage. He wanted his sister to marry a palace official. However, Gevher Nesibe did not accept this.\n\nTo separate them from each other, the Sultan sent the young commander away to war. Some time later, the commander died in battle. Gevher Nesibe became very sad and got a bad illness. At that time, Kayseri did not have a good hospital, so she died at a young age. Before her death, her brother said sorry to her and asked for her last wish.",
         "vocabulary": [
-          {
-            "word": "Gevher Nesibe Sultan",
-            "definition": "__historical_entity__:gevher-gevher-nesibe-sultan"
-          },
           {
             "word": "Kılıçarslan II",
             "definition": "__historical_entity__:gevher-kilicarslan-ii"
@@ -678,7 +674,7 @@
         "id": 5,
         "type": "story",
         "title": "Learning Beside the Patients",
-        "content": "Students studied in two buildings. They learned lessons at the Gıyâsiye and worked with real patients at the Şifâiye. History books show that the buildings had a heating system under the floor. It used hot steam from a bathhouse near the school. Students probably lived in small rooms inside the school.\n\nIn the summer, lessons were in the large open gardens. Doctors also saw sick people there every day. The hospital also had two general doctors, two surgeons, and a pharmacist. This team was very similar to the team at the Keykâvus Hospital in Sivas.",
+        "content": "Students studied in two buildings. They had lessons at the Gıyâsiye and worked with real patients at the Şifâiye. History books show that the buildings had a heating system under the floor. It used hot steam from a bathhouse near the school. Students probably lived in small rooms inside the school.\n\nIn the summer, lessons were in the large open gardens. Doctors also saw sick people there every day. The hospital also had two doctors, two surgeons, and a pharmacist. This team was very similar to the team at the Keykâvus Hospital in Sivas.",
         "vocabulary": [
           {
             "word": "Gıyâsiye",
@@ -739,7 +735,7 @@
             "matchingPairs": [
               {
                 "left": "the Gıyâsiye",
-                "right": "They learned lessons."
+                "right": "They had lessons."
               },
               {
                 "left": "the Şifâiye",
@@ -747,15 +743,15 @@
               },
               {
                 "left": "the open gardens",
-                "right": "They had lessons in the summer."
+                "right": "Lessons were there in the summer."
               }
             ],
             "correctAnswer": {
-              "the Gıyâsiye": "They learned lessons.",
+              "the Gıyâsiye": "They had lessons.",
               "the Şifâiye": "They worked with real patients.",
-              "the open gardens": "They had lessons in the summer."
+              "the open gardens": "Lessons were there in the summer."
             },
-            "explanation": "Chapter 5 says: “They learned lessons at the Gıyâsiye and worked with real patients at the Şifâiye.” It also says: “In the summer, lessons were in the large open gardens.”",
+            "explanation": "Chapter 5 says: “They had lessons at the Gıyâsiye and worked with real patients at the Şifâiye.” It also says: “In the summer, lessons were in the large open gardens.”",
             "feedback": {
               "correct": "Well done! Students learned in class, at the patients’ side and in the gardens.",
               "incorrect": "Read Chapter 5 again. Find the names Gıyâsiye and Şifâiye, then the word “summer”."
@@ -859,19 +855,11 @@
         "id": 6,
         "type": "story",
         "title": "Great Teachers and Books",
-        "content": "Many famous scientists and doctors taught at this school. One of them was Sadreddin Konevî. Another doctor was Mevlânâ’s close friend and personal doctor, Ekmeleddin al-Nahcuvânî. There was also a famous eye doctor. At the school, these scientists taught philosophy, religion, languages, and how the human body works. Students read the most important medical books of that time, especially the books of Ibn Sînâ. They also read books by ancient Greek doctors like Hippocrates. For their practice, students learned at the patients’ bedside in the hospital.",
+        "content": "Many famous scientists and doctors taught at this school. One of them was the famous doctor Ebubekir Sadreddin Konevî. Another famous scholar at this school was Qutb al-Din al-Shirazi. There was also a famous eye doctor. At the school, these scientists taught philosophy, religion, languages, and how the human body works. Students read the most important medical books of that time, especially the books of Ibn Sînâ. They also read books by ancient Greek doctors like Hippocrates. For their practice, students learned at the patients’ bedside in the hospital.",
         "vocabulary": [
           {
             "word": "Sadreddin Konevî",
             "definition": "__historical_entity__:gevher-sadreddin-konevi"
-          },
-          {
-            "word": "Mevlânâ",
-            "definition": "__historical_entity__:gevher-mevlana"
-          },
-          {
-            "word": "Ekmeleddin al-Nahcuvânî",
-            "definition": "__historical_entity__:gevher-ekmeleddin-nahcuvani"
           },
           {
             "word": "Ibn Sînâ",
@@ -882,8 +870,8 @@
             "definition": "__historical_entity__:gevher-hippocrates"
           },
           {
-            "word": "close friend",
-            "definition": "A very good friend you know well."
+            "word": "scholar",
+            "definition": "A person who studies a subject and knows a lot about it."
           },
           {
             "word": "philosophy",
@@ -947,7 +935,7 @@
                 "right": "It gives the first person from a group."
               },
               {
-                "left": "Another doctor was …",
+                "left": "Another famous scholar was …",
                 "right": "It adds one more person."
               },
               {
@@ -957,10 +945,10 @@
             ],
             "correctAnswer": {
               "One of them was …": "It gives the first person from a group.",
-              "Another doctor was …": "It adds one more person.",
+              "Another famous scholar was …": "It adds one more person.",
               "There was also …": "It adds one more thing at the end."
             },
-            "explanation": "Chapter 6 lists famous teachers: “One of them was Sadreddin Konevî. Another doctor was Mevlânâ’s close friend … There was also a famous eye doctor.” One of, another and also help us list people one by one.",
+            "explanation": "Chapter 6 lists famous teachers: “One of them was the famous doctor Ebubekir Sadreddin Konevî. Another famous scholar at this school was Qutb al-Din al-Shirazi. There was also a famous eye doctor.” One of, another and also help us list people one by one.",
             "feedback": {
               "correct": "Good. One of them → another → also.",
               "incorrect": "Read the first sentences of Chapter 6 again. Which phrase starts the list, and which add more?"
@@ -1014,10 +1002,10 @@
         ],
         "beforeYouRead": {
           "kind": "guess",
-          "question": "Guess first: One teacher was the close friend of a famous person. Who?",
-          "options": ["Hippocrates", "Mevlânâ", "Sultan Mahmud II"],
+          "question": "Guess first: One famous teacher at the school had another job too. What was it?",
+          "options": ["a sultan", "a doctor", "a soldier"],
           "answer": 1,
-          "quote": "Another doctor was Mevlânâ’s close friend and personal doctor"
+          "quote": "One of them was the famous doctor Ebubekir Sadreddin Konevî."
         },
         "iCan": [
           "I can name some teachers and books of the school.",
@@ -1029,7 +1017,7 @@
         "id": 7,
         "type": "story",
         "title": "Inside the Buildings",
-        "content": "A long hall connects the two buildings. Each building has a courtyard with a pool and many rooms. All the doors are small and open into covered walkways. None of the rooms have fireplaces. There was no kitchen space inside the center. This shows that people brought food from an outdoor kitchen.\n\nThe Gevher Nesibe Hospital had three rooms for operations, and two surgeons worked there. Small windows at the top of these rooms gave a little light. Doctors probably did eye operations here.",
+        "content": "A long hall connects the two buildings. Each building has a courtyard with a pool and many rooms. All the doors are small and open into covered walkways. None of the rooms have fireplaces. There was no kitchen space inside the center. This shows that people brought food from a kitchen outside the building.\n\nThe Gevher Nesibe Hospital had three rooms for operations, and two surgeons worked there. Small windows at the top of these rooms gave a little light. Doctors probably did eye operations here.",
         "vocabulary": [
           {
             "word": "Gevher Nesibe Hospital",
@@ -1424,7 +1412,7 @@
         "id": 10,
         "type": "story",
         "title": "Music Therapy at the Dârüşşifâ",
-        "content": "Ibn Sînâ wrote a book about health. In this book, he said that doctors must make patients’ minds and hearts stronger. He believed that good words from loved ones and music could help sick people. The scientist Al-Razi also said that doctors should help sad and stressed patients with music. At the same time, the scientist Fârâbî studied how music changed human feelings. He showed that music gave people joy, fear, or comfort. He also showed the best time of the day for each type of music. So, doctors used music to help patients at the Gevher Nesibe Hospital.",
+        "content": "Ibn Sînâ wrote a book about medicine. In this book, he said that doctors must support patients’ minds and hearts. He believed that kind words from loved ones and music could help patients feel better. The scientist Al-Razi also said that doctors should help sad and stressed patients with music. At the same time, the scientist Fârâbî studied how music changed human feelings. He showed that music gave people joy, fear, or comfort. He also showed the best time of the day for each type of music. So, doctors used music to help patients at the Gevher Nesibe Hospital.",
         "vocabulary": [
           {
             "word": "Ibn Sînâ",
@@ -1461,7 +1449,7 @@
             "x": 15,
             "y": 85,
             "title": "Mind and Heart",
-            "description": "Ibn Sînâ said that doctors must make patients’ minds and hearts stronger."
+            "description": "Ibn Sînâ said that doctors must support patients’ minds and hearts."
           },
           {
             "id": "gevhernesibe-a2-en-h10b",
@@ -1485,7 +1473,7 @@
             "matchingPairs": [
               {
                 "left": "Ibn Sînâ",
-                "right": "Good words and music could help sick people."
+                "right": "Kind words and music could help patients feel better."
               },
               {
                 "left": "Al-Razi",
@@ -1497,11 +1485,11 @@
               }
             ],
             "correctAnswer": {
-              "Ibn Sînâ": "Good words and music could help sick people.",
+              "Ibn Sînâ": "Kind words and music could help patients feel better.",
               "Al-Razi": "Doctors should help sad and stressed patients with music.",
               "Fârâbî": "Music changed human feelings."
             },
-            "explanation": "Chapter 10: Ibn Sînâ “believed that good words from loved ones and music could help sick people.” Al-Razi “said that doctors should help sad and stressed patients with music.” Fârâbî “studied how music changed human feelings.”",
+            "explanation": "Chapter 10: Ibn Sînâ “believed that kind words from loved ones and music could help patients feel better.” Al-Razi “said that doctors should help sad and stressed patients with music.” Fârâbî “studied how music changed human feelings.”",
             "feedback": {
               "correct": "Well done! Three great scientists believed music could help people.",
               "incorrect": "Read Chapter 10 again. Find each name and read the words after it."
@@ -1522,11 +1510,11 @@
             "matchingPairs": [
               {
                 "left": "he said that",
-                "right": "doctors must make patients’ minds and hearts stronger."
+                "right": "doctors must support patients’ minds and hearts."
               },
               {
                 "left": "He believed that",
-                "right": "good words from loved ones and music could help sick people."
+                "right": "kind words from loved ones and music could help patients feel better."
               },
               {
                 "left": "He showed that",
@@ -1534,8 +1522,8 @@
               }
             ],
             "correctAnswer": {
-              "he said that": "doctors must make patients’ minds and hearts stronger.",
-              "He believed that": "good words from loved ones and music could help sick people.",
+              "he said that": "doctors must support patients’ minds and hearts.",
+              "He believed that": "kind words from loved ones and music could help patients feel better.",
               "He showed that": "music gave people joy, fear, or comfort."
             },
             "explanation": "“Said that”, “believed that” and “showed that” + a full sentence tell us what a person said, thought or proved. The chapter uses them for Ibn Sînâ and Fârâbî.",
@@ -1552,7 +1540,7 @@
             "question": "What comes after could and should?",
             "formChoices": [
               {
-                "sentence": "He believed that good words from loved ones and music could [choice] sick people.",
+                "sentence": "He believed that kind words from loved ones and music could [choice] patients feel better.",
                 "options": ["helped", "help", "helping"],
                 "answer": 1
               },
@@ -1602,10 +1590,10 @@
         ],
         "beforeYouRead": {
           "kind": "guess",
-          "question": "Guess first: Who wrote a book about health?",
+          "question": "Guess first: Who wrote a book about medicine?",
           "options": ["Hippocrates", "Mevlânâ", "Ibn Sînâ"],
           "answer": 2,
-          "quote": "Ibn Sînâ wrote a book about health."
+          "quote": "Ibn Sînâ wrote a book about medicine."
         },
         "iCan": [
           "I can say what three scientists believed about music.",
@@ -1617,7 +1605,7 @@
         "id": 11,
         "type": "story",
         "title": "A Legacy That Lives On",
-        "content": "In history, there were many hospitals and medical schools. But they were not in the same building. The Gevher Nesibe Hospital was the first school and hospital together. It was more advanced than the first famous medical universities in Europe. This school and hospital used the knowledge of many centuries. They show the great success of scientists in the Islamic world.\n\nGevher Nesibe Sultan never married the love of her life. But people loved her very much, and everyone remembers her today.",
+        "content": "In history, there were many hospitals and medical schools. But they were not in the same building. The Gevher Nesibe Hospital was one of the first medical schools and hospitals together. It was more advanced than the first famous medical universities in Europe. This school and hospital used the knowledge of many centuries. They show the great success of scientists in the Islamic world.\n\nGevher Nesibe Sultan never married the love of her life. But people loved her very much, and everyone remembers her today.",
         "vocabulary": [
           {
             "word": "Gevher Nesibe Hospital",
@@ -1646,7 +1634,7 @@
             "x": 50,
             "y": 30,
             "title": "School and Hospital Together",
-            "description": "The Gevher Nesibe Hospital was the first school and hospital together."
+            "description": "The Gevher Nesibe Hospital was one of the first medical schools and hospitals together."
           },
           {
             "id": "gevhernesibe-a2-en-h11b",
@@ -2412,17 +2400,17 @@
             "category": "Describing"
           },
           {
-            "word": "close friend",
-            "definition": "A very good friend you know well.",
+            "word": "scholar",
+            "definition": "A person who studies a subject and knows a lot about it.",
             "partOfSpeech": "noun",
             "level": "A2",
-            "pronunciation": "/kloʊs frend/",
-            "wordFamily": ["friend", "friendly", "friendship"],
-            "collocations": ["a close friend of …", "my close friend"],
-            "synonyms": ["best friend"],
+            "pronunciation": "/ˈskɑːlər/",
+            "wordFamily": ["school", "scholarship"],
+            "collocations": ["a famous scholar", "a great scholar"],
+            "synonyms": ["expert"],
             "chapter": 6,
             "chapterTitle": "Great Teachers and Books",
-            "storyExample": "Another doctor was Mevlânâ’s close friend and personal doctor, Ekmeleddin al-Nahcuvânî.",
+            "storyExample": "Another famous scholar at this school was Qutb al-Din al-Shirazi.",
             "category": "People"
           },
           {
@@ -2720,7 +2708,7 @@
             "type": "multiple-choice",
             "title": "Look: Must and Should",
             "instructions": "Read the sentences. Then choose the best answer.",
-            "question": "Chapter 3: “Nobody should pay any money. This place must be free for everyone.” Chapter 10: “… doctors must make patients’ minds and hearts stronger.” What do “should” and “must” do here?",
+            "question": "Chapter 3: “Nobody should pay any money. This place must be free for everyone.” Chapter 10: “… doctors must support patients’ minds and hearts.” What do “should” and “must” do here?",
             "options": ["They tell us what happened in the past.", "They say what is right or necessary.", "They ask a question."],
             "correctAnswer": 1,
             "explanation": "“Must” and “should” say what is necessary or right. “Must” is very strong: The hospital must be free. “Should” gives a rule or good advice: Nobody should pay. After must and should, use the base verb: must be, should pay, must make.",
@@ -2948,14 +2936,14 @@
             "type": "multiple-choice",
             "title": "Where Was the Food?",
             "instructions": "Choose the best answer.",
-            "question": "Why do we think that people brought food from an outdoor kitchen?",
+            "question": "Why do we think that people brought food from a kitchen outside the building?",
             "options": [
               "There was no kitchen space inside the center.",
               "The patients did not eat.",
               "The kitchen was in the garden pool."
             ],
             "correctAnswer": 0,
-            "explanation": "Chapter 7 says: “There was no kitchen space inside the center. This shows that people brought food from an outdoor kitchen.”",
+            "explanation": "Chapter 7 says: “There was no kitchen space inside the center. This shows that people brought food from a kitchen outside the building.”",
             "feedback": {
               "correct": "Yes. There was no kitchen inside, so the food came from outside.",
               "incorrect": "Read the end of the first paragraph of Chapter 7. Find the word “kitchen”."
@@ -2966,9 +2954,9 @@
             "type": "true-false",
             "title": "The Hospital Team",
             "instructions": "Is the sentence true or false?",
-            "question": "The hospital had two general doctors, two surgeons and a pharmacist.",
+            "question": "The hospital had two doctors, two surgeons and a pharmacist.",
             "correctAnswer": true,
-            "explanation": "Chapter 5 says: “The hospital also had two general doctors, two surgeons, and a pharmacist.”",
+            "explanation": "Chapter 5 says: “The hospital also had two doctors, two surgeons, and a pharmacist.”",
             "feedback": {
               "correct": "Right, it is true. This team was very similar to the team in Sivas.",
               "incorrect": "Read the second paragraph of Chapter 5 again. Find the word “team”."
@@ -3060,9 +3048,9 @@
             "title": "In One Building",
             "instructions": "Complete the sentence from Chapter 11 with one word: together, apart, again or later.",
             "question": "What was new about the Gevher Nesibe Hospital?",
-            "fillBlanksText": "The Gevher Nesibe Hospital was the first school and hospital [blank].",
+            "fillBlanksText": "The Gevher Nesibe Hospital was one of the first medical schools and hospitals [blank].",
             "correctAnswer": ["together"],
-            "explanation": "Chapter 11 says: “In history, there were many hospitals and medical schools. But they were not in the same building. The Gevher Nesibe Hospital was the first school and hospital together.”",
+            "explanation": "Chapter 11 says: “In history, there were many hospitals and medical schools. But they were not in the same building. The Gevher Nesibe Hospital was one of the first medical schools and hospitals together.”",
             "feedback": {
               "correct": "Yes. The school and the hospital worked together.",
               "incorrect": "Read the first paragraph of Chapter 11. Were other schools and hospitals in the same building?"
