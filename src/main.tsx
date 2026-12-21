@@ -17,7 +17,7 @@ import { SkipLink } from './components/ui/SkipLink';
 import { JournalLinks } from './components/seyahatname/JournalLinks';
 import { UserRoleProvider } from './contexts/UserRoleContext';
 import { ClassModeProvider } from './contexts/ClassModeContext';
-import { registerServiceWorker } from './lib/pwa';
+import { fullResetIfNeeded, registerServiceWorker } from './lib/pwa';
 import { applyHomeScreenName } from './lib/homeScreenName';
 import { InstallCenter } from './components/layout/InstallCenter';
 import { startTelemetry } from './lib/telemetry';
@@ -78,7 +78,7 @@ window.setTimeout(() => {
 // The SCORM edition runs inside an LMS: no service worker and no reports to our server.
 if (SCORM) {
   startScorm();
-} else {
+} else if (!fullResetIfNeeded()) {
   registerServiceWorker();
   startTelemetry();
   startStats();

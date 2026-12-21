@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { reloadFresh } from './freshReload';
 
 const AWAY_BEFORE_CHECK_MS = 30_000;
 
@@ -26,6 +27,12 @@ const watchForNewBuild = (registration: () => ServiceWorkerRegistration | undefi
       // Offline: keep the build that is running.
     }
   };
+  // Right after start nothing is lost by a reload; a page restored from the back/forward cache
+  // runs whatever build it had, so it asks again too.
+  void check();
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) void check();
+  });
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') {
       hiddenAt = Date.now();
@@ -33,6 +40,51 @@ const watchForNewBuild = (registration: () => ServiceWorkerRegistration | undefi
       void check();
     }
   });
+};
+
+// Raise this value to make every browser drop its stored app once (service worker and caches) and
+// load the platform from scratch on its next visit. Reading progress (localStorage) is kept.
+// Opening any address with ?yenile does the same at once, for a reader who still sees an old page.
+const FULL_RESET_ID = '2026-12-21';
+const FULL_RESET_KEY = 'stories_full_reset';
+
+/** Drops the stored app and reloads, once per FULL_RESET_ID or when the address asks with ?yenile. True while it runs. */
+export const fullResetIfNeeded = () => {
+  if (!import.meta.env.PROD || typeof window === 'undefined') return false;
+  const url = new URL(window.location.href);
+  const asked = url.searchParams.has('yenile');
+  let done: string | null = null;
+  try {
+    done = localStorage.getItem(FULL_RESET_KEY);
+  } catch {
+    return false; // storage blocked: no way to remember the reset, so no loop risk is taken
+  }
+  if (!asked && done === FULL_RESET_ID) return false;
+  try {
+    localStorage.setItem(FULL_RESET_KEY, FULL_RESET_ID);
+  } catch {
+    return false;
+  }
+  if (asked) {
+    url.searchParams.delete('yenile');
+    window.history.replaceState(null, '', url.toString());
+  }
+  // A first visit has nothing stored: nothing to drop.
+  if (!asked && done === null && !navigator.serviceWorker?.controller) return false;
+  void (async () => {
+    try {
+      const registrations = (await navigator.serviceWorker?.getRegistrations()) ?? [];
+      await Promise.all(registrations.map(registration => registration.unregister()));
+      if ('caches' in window) {
+        const keys = await caches.keys();
+        await Promise.all(keys.filter(key => key.startsWith('stories-')).map(key => caches.delete(key)));
+      }
+    } catch {
+      // Whatever could not be dropped, the fresh reload below still asks the server for the page.
+    }
+    reloadFresh();
+  })();
+  return true;
 };
 
 /** Registers the service worker in production builds; the dev server keeps working without it. */

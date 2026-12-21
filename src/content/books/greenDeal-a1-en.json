@@ -14,7 +14,7 @@
     "id": 1,
     "type": "story",
     "title": "A Green Plan for Europe",
-    "content": "The European Union (EU) is a group of countries in Europe. The European Commission works for the EU. On 11 December 2019, it presented a new plan to the world. The name of the plan is the European Green Deal.\n\nToday, cars and factories send bad gases into the air. These gases make our world hot. The Green Deal wants a clean world. The EU wants net zero in 2050. Gas goes into the air. Then the same amount of gas comes out of the air.\n\nThe plan also says, “Use less, and throw away less.” People can use old things again.",
+    "content": "The European Union (EU) is a group of countries in Europe. On 11 December 2019, the EU brought a new plan to the world. The name of the plan is the Green Deal.\n\nToday, cars and factories produce bad gases, and these gases go into the air. This makes our world hot, so the Green Deal plans no pollution in the air in 2050.\n\nThe plan also says, “Use less, and throw away less.” People can use old things again.",
     "vocabulary": [
      {
       "word": "plan",
@@ -33,10 +33,6 @@
       "definition": "Something like air; we cannot see it."
      },
      {
-      "word": "net zero",
-      "definition": "Same gas in and out of the air."
-     },
-     {
       "word": "throw away",
       "definition": "Put in the trash; not keep."
      }
@@ -47,14 +43,14 @@
       "x": 35,
       "y": 46,
       "title": "A New Plan",
-      "description": "On 11 December 2019, the European Commission presented a new plan to the world: the Green Deal."
+      "description": "On 11 December 2019, the EU brought a new plan to the world: the Green Deal."
      },
      {
       "id": "h1-2",
       "x": 68,
       "y": 50,
       "title": "Bad Gases",
-      "description": "Cars and factories send bad gases into the air. These gases make our world hot."
+      "description": "Cars and factories produce bad gases, and these gases go into the air. This makes our world hot."
      }
     ],
     "exercises": [
@@ -88,7 +84,7 @@
         "The Green Deal is a plan for one city."
        ]
       },
-      "explanation": "Chapter 1 says: “The European Union (EU) is a group of countries in Europe.” “These gases make our world hot.”",
+      "explanation": "Chapter 1 says: “The European Union (EU) is a group of countries in Europe.” “This makes our world hot.”",
       "feedback": {
        "correct": "Yes! The EU is a group of countries.",
        "incorrect": "Read the first two paragraphs of Chapter 1 again."
@@ -99,30 +95,30 @@
      {
       "id": "greenDeal-a1-language-1-wants",
       "type": "multiple-choice",
-      "title": "Look: The EU Wants …",
+      "title": "Look: The Green Deal Plans …",
       "instructions": "Choose the right answer.",
-      "question": "“The EU wants net zero in 2050.” Why is it “wants”, not “want”?",
+      "question": "“The Green Deal plans no pollution in the air in 2050.” Why is it “plans”, not “plan”?",
       "options": [
-       "The EU is one thing.",
-       "The EU is many people.",
+       "The Green Deal is one thing.",
+       "The Green Deal is many things.",
        "It is in the past."
       ],
       "correctAnswer": 0,
-      "explanation": "One person or one thing (he, she, it, the EU) + verb + -s: wants, works, says.",
+      "explanation": "One person or one thing (he, she, it, the Green Deal) + verb + -s: plans, makes, says.",
       "feedback": {
-       "correct": "Yes. The EU is one thing, so we say “wants”.",
+       "correct": "Yes. The Green Deal is one thing, so we say “plans”.",
        "incorrect": "Read the second paragraph of Chapter 1 again."
       }
      },
      {
       "id": "greenDeal-a1-language-1-practise",
       "type": "choose-form",
-      "title": "Practise: Works, Make, Says",
+      "title": "Practise: Makes, Produce, Says",
       "instructions": "Choose the right form.",
       "question": "Which form is right?",
       "formChoices": [
        {
-        "sentence": "The European Commission [choice] for the EU.",
+        "sentence": "This [choice] our world hot.",
         "options": [
          "works",
          "work"
@@ -130,7 +126,7 @@
         "answer": 0
        },
        {
-        "sentence": "These gases [choice] our world hot.",
+        "sentence": "Cars and factories [choice] bad gases.",
         "options": [
          "make",
          "makes"
@@ -147,7 +143,7 @@
        }
       ],
       "correctAnswer": null,
-      "explanation": "One thing: works, says. Many things: make.",
+      "explanation": "One thing: makes, says. Many things: produce.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Read Chapter 1 again."
@@ -188,11 +184,11 @@
       "a shop"
      ],
      "answer": 0,
-     "quote": "The name of the plan is the European Green Deal."
+     "quote": "The name of the plan is the Green Deal."
     },
     "iCan": [
      "I can say what the Green Deal is.",
-     "I can use wants and says.",
+     "I can use plans and says.",
      "I can say how I use less."
     ],
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/greenDeal%2Fa2%2Fimages%2Fgreen_deal_a2_ch1.jpeg?alt=media&token=bd95d953-64f2-42c7-9e5a-8994aa3359f7"
@@ -201,7 +197,7 @@
     "id": 2,
     "type": "story",
     "title": "Three Big Goals",
-    "content": "The Green Deal has three big goals.\n\nGoal 1 is about the climate. Our world is getting hotter. This is a big problem for all countries. The EU wants 55% less harmful gas in 2030. It wants net zero in 2050.\n\nGoal 2 is about nature. Water and trees are very important. We should not cut down too many trees. We should not use too much water. Plants and animals need a safe home. All people need clean water, clean air and good food.\n\nGoal 3 is about work and money. The EU wants new green companies. Then people can have jobs, and nature can stay safe.",
+    "content": "The Green Deal has three big goals.\n\nGoal 1 is about the climate. Our world is getting hotter. This is a big problem for all countries. The EU wants 55% less bad gas in 2030.\n\nGoal 2 is about nature. Water and trees are very important. We should not cut too many trees. We should not use too much water. Plants and animals need a safe home. All people need clean water, clean air and good food.\n\nGoal 3 is about work. The EU wants new green factories. Green factories do not harm nature and they make clean energy. These factories give new jobs to people, and nature stays safe.",
     "vocabulary": [
      {
       "word": "goal",
@@ -214,10 +210,6 @@
      {
       "word": "nature",
       "definition": "Trees, flowers, animals, rivers and mountains."
-     },
-     {
-      "word": "company",
-      "definition": "A business, like a shop or factory."
      }
     ],
     "hotspots": [
@@ -226,7 +218,7 @@
       "x": 35,
       "y": 46,
       "title": "Goal 1: Climate",
-      "description": "Our world is getting hotter. The EU wants 55% less harmful gas in 2030."
+      "description": "Our world is getting hotter. The EU wants 55% less bad gas in 2030."
      },
      {
       "id": "h2-2",
@@ -258,15 +250,15 @@
        },
        {
         "left": "Goal 3",
-        "right": "work and money"
+        "right": "work"
        }
       ],
       "correctAnswer": {
        "Goal 1": "the climate",
        "Goal 2": "nature",
-       "Goal 3": "work and money"
+       "Goal 3": "work"
       },
-      "explanation": "Chapter 2: “Goal 1 is about the climate.” “Goal 2 is about nature.” “Goal 3 is about work and money.”",
+      "explanation": "Chapter 2: “Goal 1 is about the climate.” “Goal 2 is about nature.” “Goal 3 is about work.”",
       "feedback": {
        "correct": "Great! You know the three goals.",
        "incorrect": "Read Chapter 2 again. Find “Goal 1”, “Goal 2” and “Goal 3”."
@@ -279,7 +271,7 @@
       "type": "multiple-choice",
       "title": "Look: Should Not",
       "instructions": "Choose the right answer.",
-      "question": "“We should not cut down too many trees.” What does this mean?",
+      "question": "“We should not cut too many trees.” What does this mean?",
       "options": [
        "It is not good to do it.",
        "It is good to do it.",
@@ -344,7 +336,7 @@
        {
         "question": "“We should not …”",
         "mode": "Individual",
-        "example": "We should not cut down too many trees."
+        "example": "We should not cut too many trees."
        }
       ]
      }
@@ -371,7 +363,7 @@
     "id": 3,
     "type": "story",
     "title": "Why Do We Need It?",
-    "content": "Why is the Green Deal important? Our world is in danger. There is a lot of pollution in the air and in the water. The climate is changing, too.\n\nFor many years, people used oil, gas and coal for energy. Cars, homes and factories use them every day. But they produce harmful gases, and they are bad for nature. And one day, there will be no more oil, gas and coal. We cannot use them like this for a long time.\n\nEnergy is a big problem today, too. There are wars in some places. Some products from other countries cannot arrive on time. As a result, energy becomes very expensive.",
+    "content": "Why is the Green Deal important? Our world is in danger. There is a lot of pollution in the air, in the water and in the soil. The weather is changing, too.\n\nFor many years, people used oil, gas and coal for energy. Cars, homes and factories use them every day. But they make bad gases, and they are bad for nature. They will also end one day because they are limited. So, we need new energy sources.\n\nEnergy is a big problem today because of the wars in some countries. Oil, gas and coal cannot come on time, so energy is very expensive.",
     "vocabulary": [
      {
       "word": "danger",
@@ -404,14 +396,14 @@
       "x": 35,
       "y": 46,
       "title": "Pollution",
-      "description": "There is a lot of pollution in the air and in the water. The climate is changing, too."
+      "description": "There is a lot of pollution in the air, in the water and in the soil. The weather is changing, too."
      },
      {
       "id": "h3-2",
       "x": 68,
       "y": 50,
       "title": "Oil, Gas and Coal",
-      "description": "For many years, people used oil, gas and coal for energy. But they produce harmful gases."
+      "description": "For many years, people used oil, gas and coal for energy. But they make bad gases."
      }
     ],
     "exercises": [
@@ -449,7 +441,7 @@
         "wars"
        ]
       },
-      "explanation": "Chapter 3: “For many years, people used oil, gas and coal for energy.” “There is a lot of pollution.” “There are wars in some places.”",
+      "explanation": "Chapter 3: “For many years, people used oil, gas and coal for energy.” “There is a lot of pollution in the air, in the water and in the soil.” “Energy is a big problem today because of the wars in some countries.”",
       "feedback": {
        "correct": "Yes! Oil, gas and coal give energy.",
        "incorrect": "Read the second paragraph of Chapter 3 again."
@@ -462,17 +454,17 @@
       "type": "multiple-choice",
       "title": "Look: There Is, There Are",
       "instructions": "Choose the right answer.",
-      "question": "“There are wars in some places.” Why is it “are”?",
+      "question": "“There is a lot of pollution in the air.” Why is it “is”?",
       "options": [
-       "Wars = more than one.",
-       "Wars = one thing.",
+       "Pollution = one thing; we do not count it.",
+       "Pollution = many things.",
        "It is in the past."
       ],
       "correctAnswer": 0,
-      "explanation": "There is + one thing, or pollution, water, money. There are + two or more things (wars).",
+      "explanation": "There is + one thing, or pollution, water, money. There are + two or more things (wars, jobs).",
       "feedback": {
-       "correct": "Yes. Wars are more than one.",
-       "incorrect": "Read the last paragraph of Chapter 3."
+       "correct": "Yes. We do not count pollution, so we say “is”.",
+       "incorrect": "Read the first paragraph of Chapter 3."
       }
      },
      {
@@ -491,7 +483,7 @@
         "answer": 0
        },
        {
-        "sentence": "There [choice] wars in some places.",
+        "sentence": "There [choice] wars in some countries.",
         "options": [
          "are",
          "is"
@@ -499,7 +491,7 @@
         "answer": 0
        },
        {
-        "sentence": "One day, there [choice] be no more oil.",
+        "sentence": "To do this, there [choice] be new jobs.",
         "options": [
          "will",
          "is"
@@ -576,7 +568,7 @@
     "id": 4,
     "type": "story",
     "title": "Energy from the Wind and the Sun",
-    "content": "Now many countries use energy from the wind and the sun. This energy never ends, and it is often cheaper. With it, countries do not need expensive oil and gas.\n\nFactories need a lot of energy. They need clean energy at a good price. The EU wants this change to be fast. Countries need a big plan. They also need a lot of money for new clean machines.",
+    "content": "Now many countries use energy from the wind and the sun. This energy never ends. It is often cheaper, so countries do not need expensive oil and gas.\n\nFactories need clean energy at a good price. And, countries need a plan for new clean energy and machines.",
     "vocabulary": [
      {
       "word": "wind",
@@ -585,10 +577,6 @@
      {
       "word": "price",
       "definition": "How much money something is."
-     },
-     {
-      "word": "money",
-      "definition": "We pay for things with it."
      }
     ],
     "hotspots": [
@@ -597,14 +585,14 @@
       "x": 35,
       "y": 46,
       "title": "Wind and Sun",
-      "description": "Energy from the wind and the sun never ends, and it is often cheaper."
+      "description": "Energy from the wind and the sun never ends. It is often cheaper."
      },
      {
       "id": "h4-2",
       "x": 68,
       "y": 50,
       "title": "Factories",
-      "description": "Factories need a lot of energy. They need clean energy at a good price."
+      "description": "Factories need clean energy at a good price."
      }
     ],
     "exercises": [
@@ -620,7 +608,7 @@
        "It makes bad gases."
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 4: “This energy never ends, and it is often cheaper.”",
+      "explanation": "Chapter 4: “This energy never ends. It is often cheaper.”",
       "feedback": {
        "correct": "Yes! It never ends.",
        "incorrect": "Read the first paragraph of Chapter 4 again."
@@ -652,20 +640,20 @@
       "title": "Practise: Need",
       "instructions": "Fill the gaps with the words.",
       "question": "What do factories and countries need?",
-      "fillBlanksText": "Factories need a lot of [blank]. Countries need a big [blank]. They also need a lot of [blank] for new clean machines.",
+      "fillBlanksText": "Factories need clean [blank] at a good [blank]. Countries need a [blank] for new clean energy and machines.",
       "wordBank": [
        "energy",
+       "price",
        "plan",
-       "money",
        "wind",
-       "price"
+       "money"
       ],
       "correctAnswer": [
        "energy",
-       "plan",
-       "money"
+       "price",
+       "plan"
       ],
-      "explanation": "Need + a thing: need energy, need a plan, need money.",
+      "explanation": "Need + a thing: need clean energy, need a plan.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Read the second paragraph of Chapter 4."
@@ -719,7 +707,7 @@
     "id": 5,
     "type": "story",
     "title": "New Machines for Clean Energy",
-    "content": "In 20 or 30 years, the world can reach net zero. Then there will be new jobs, new machines and new kinds of energy. Some countries start early and work fast. They can be the best in the world at clean energy.\n\nThe EU has a law for this. Its name is the Net-Zero Industry Act. With this law, factories in Europe can make batteries, solar panels, and wind turbines. They can also make machines to take harmful gas out of the air.",
+    "content": "In 20 or 30 years, we can stop all pollution in the world. To do this, there will be new jobs, new machines and new kinds of energy. Some countries started this change early and work fast. So, they will be the leader in the world at clean energy.\n\nThe EU has a law for this. With this law, factories in Europe can make batteries, solar panels and wind turbines. They can also make machines. These machines take bad gases out of the air.",
     "vocabulary": [
      {
       "word": "machine",
@@ -743,15 +731,15 @@
       "id": "h5-1",
       "x": 35,
       "y": 46,
-      "title": "Net Zero",
-      "description": "In 20 or 30 years, the world can reach net zero. Then there will be new jobs and new machines."
+      "title": "No Pollution",
+      "description": "In 20 or 30 years, we can stop all pollution in the world. There will be new jobs and new machines."
      },
      {
       "id": "h5-2",
       "x": 68,
       "y": 50,
       "title": "A Law",
-      "description": "The EU has a law for this. Its name is the Net-Zero Industry Act."
+      "description": "The EU has a law for this. With this law, factories in Europe can make batteries."
      }
     ],
     "exercises": [
@@ -772,7 +760,7 @@
        {
         "group": "False",
         "items": [
-         "The Net-Zero Industry Act is a game."
+         "The EU has no law for this."
         ]
        }
       ],
@@ -782,12 +770,12 @@
         "Factories in Europe can make batteries."
        ],
        "False": [
-        "The Net-Zero Industry Act is a game."
+        "The EU has no law for this."
        ]
       },
-      "explanation": "Chapter 5 says: “Then there will be new jobs, new machines and new kinds of energy.” “With this law, factories in Europe can make batteries, solar panels, and wind turbines.”",
+      "explanation": "Chapter 5 says: “To do this, there will be new jobs, new machines and new kinds of energy.” “The EU has a law for this.”",
       "feedback": {
-       "correct": "Yes! It is a law, not a game.",
+       "correct": "Yes! The EU has a law for this.",
        "incorrect": "Read Chapter 5 again."
       }
      }
@@ -798,7 +786,7 @@
       "type": "multiple-choice",
       "title": "Look: There Will Be",
       "instructions": "Choose the right answer.",
-      "question": "“Then there will be new jobs.” When is it?",
+      "question": "“To do this, there will be new jobs.” When is it?",
       "options": [
        "in the future",
        "today",
@@ -814,12 +802,12 @@
      {
       "id": "greenDeal-a1-language-5-practise",
       "type": "choose-form",
-      "title": "Practise: Can, Will, The Best",
+      "title": "Practise: Can, Will, Started",
       "instructions": "Choose the right word.",
       "question": "Which word goes in the gap?",
       "formChoices": [
        {
-        "sentence": "In 20 or 30 years, the world [choice] reach net zero.",
+        "sentence": "In 20 or 30 years, we [choice] stop all pollution in the world.",
         "options": [
          "can",
          "is"
@@ -827,7 +815,7 @@
         "answer": 0
        },
        {
-        "sentence": "Then there [choice] be new jobs.",
+        "sentence": "To do this, there [choice] be new jobs.",
         "options": [
          "will",
          "are"
@@ -835,7 +823,7 @@
         "answer": 0
        },
        {
-        "sentence": "They can be the [choice] in the world at clean energy.",
+        "sentence": "Some countries [choice] this change early.",
         "options": [
          "best",
          "good"
@@ -844,7 +832,7 @@
        }
       ],
       "correctAnswer": null,
-      "explanation": "Can and will + verb: can be, will be. Good → better → the best.",
+      "explanation": "Can and will + verb: can stop, will be. Start → started in the past.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Read the first paragraph of Chapter 5."
@@ -857,7 +845,7 @@
       "instructions": "Tell your partner about the future.",
       "question": "What will there be in 2050?",
       "correctAnswer": null,
-      "explanation": "Use there will be and the best.",
+      "explanation": "Use there will be and will be.",
       "feedback": {
        "correct": "Say two sentences.",
        "incorrect": ""
@@ -869,9 +857,9 @@
         "example": "In 2050, there will be more solar panels."
        },
        {
-        "question": "“I can be the best at …”",
+        "question": "“One day, I will be …”",
         "mode": "Pair",
-        "example": "I can be the best at drawing."
+        "example": "One day, I will be a teacher."
        }
       ]
      }
@@ -885,7 +873,7 @@
       "plastic bags"
      ],
      "answer": 0,
-     "quote": "With this law, factories in Europe can make batteries, solar panels, and wind turbines."
+     "quote": "With this law, factories in Europe can make batteries, solar panels and wind turbines."
     },
     "iCan": [
      "I can tell about new machines for clean energy.",
@@ -898,8 +886,12 @@
     "id": 6,
     "type": "story",
     "title": "Repair and Reuse",
-    "content": "The EU has new rules for green products, too. Here are two examples.\n\nRule 1: Big companies in the EU mustn’t throw away unsold clothes. Sometimes people do not buy some clothes, but the companies mustn’t throw them away. That is waste.\n\nRule 2: It is easy to find parts for machines. Then people can repair their old things and use them again.\n\nSoon, there will be rules like these for a lot of things.",
+    "content": "The EU has new rules for green items, too. Here are two examples.\n\nRule 1: Big companies in the EU mustn’t throw away new clothes. Sometimes people do not buy some clothes, but the companies mustn’t throw them away. That is waste.\n\nRule 2: It is easy to find parts for machines. Then people can repair their old things and use them again.\n\nSoon, there will be rules like these for a lot of things.",
     "vocabulary": [
+     {
+      "word": "company",
+      "definition": "A business, like a shop or factory."
+     },
      {
       "word": "rule",
       "definition": "It tells you what you must do."
@@ -923,7 +915,7 @@
       "x": 35,
       "y": 46,
       "title": "Rule 1",
-      "description": "Big companies in the EU mustn’t throw away unsold clothes. That is waste."
+      "description": "Big companies in the EU mustn’t throw away new clothes. That is waste."
      },
      {
       "id": "h6-2",
@@ -944,7 +936,7 @@
        {
         "group": "Rule 1",
         "items": [
-         "Companies mustn’t throw away unsold clothes."
+         "Companies mustn’t throw away new clothes."
         ]
        },
        {
@@ -957,7 +949,7 @@
       ],
       "correctAnswer": {
        "Rule 1": [
-        "Companies mustn’t throw away unsold clothes."
+        "Companies mustn’t throw away new clothes."
        ],
        "Rule 2": [
         "It is easy to find parts for machines.",
@@ -996,7 +988,7 @@
       "title": "Practise: Rules",
       "instructions": "Fill the gaps with the words.",
       "question": "What are the rules?",
-      "fillBlanksText": "Big companies [blank] throw away unsold clothes. That is [blank]. People can [blank] their old things and use them again.",
+      "fillBlanksText": "Big companies [blank] throw away new clothes. That is [blank]. People can [blank] their old things and use them again.",
       "wordBank": [
        "mustn’t",
        "waste",
@@ -1045,12 +1037,12 @@
      "kind": "guess",
      "question": "Guess first: What mustn’t big companies throw away?",
      "options": [
-      "unsold clothes",
+      "new clothes",
       "old paper",
       "bad food"
      ],
      "answer": 0,
-     "quote": "Big companies in the EU mustn’t throw away unsold clothes."
+     "quote": "Big companies in the EU mustn’t throw away new clothes."
     },
     "iCan": [
      "I can tell the two new rules.",
@@ -1077,7 +1069,7 @@
     "id": 7,
     "type": "story",
     "title": "Smart Shopping and Green Jobs",
-    "content": "Shoppers are important, too. Before they buy something, they need clear information. Look at a new TV. It has an energy label. The label tells you about the TV’s energy use. Then you can choose the green one.\n\nJobs are changing, too. There are more green jobs every year. People need new skills for these jobs. Countries need to offer training for these people.",
+    "content": "Shoppers are important, too. Before they buy something, they need information about it. Look at a new TV. It has an energy label. The label tells you about the TV’s energy. Then you can choose the green one.\n\nJobs are changing, too. There are more green jobs every year. Workers need new skills for these jobs. Because of this, countries should give training to them.",
     "vocabulary": [
      {
       "word": "information",
@@ -1102,14 +1094,14 @@
       "x": 35,
       "y": 46,
       "title": "An Energy Label",
-      "description": "A new TV has an energy label. The label tells you about the TV’s energy use."
+      "description": "A new TV has an energy label. The label tells you about the TV’s energy."
      },
      {
       "id": "h7-2",
       "x": 68,
       "y": 50,
       "title": "Green Jobs",
-      "description": "There are more green jobs every year. People need new skills for these jobs."
+      "description": "There are more green jobs every year. Workers need new skills for these jobs."
      }
     ],
     "exercises": [
@@ -1130,7 +1122,7 @@
        },
        {
         "id": "3",
-        "text": "The label tells the shopper about the TV’s energy use."
+        "text": "The label tells the shopper about the TV’s energy."
        },
        {
         "id": "4",
@@ -1177,7 +1169,7 @@
       "question": "Which word goes in the gap?",
       "formChoices": [
        {
-        "sentence": "[choice] they buy something, they need clear information.",
+        "sentence": "[choice] they buy something, they need information about it.",
         "options": [
          "Before",
          "Then"
@@ -1248,7 +1240,7 @@
     "id": 8,
     "type": "story",
     "title": "Learning and Working Together",
-    "content": "Education is a big part of the Green Deal. All people can learn green skills and computer skills. Then we can all help our world.\n\nCountries, companies and people can all help. Climate change is a problem for every country. Countries should work together.\n\nTürkiye has a Green Deal plan, too. Türkiye made it in 2021. Türkiye wants net zero in 2053.",
+    "content": "So, education is a big part of the Green Deal. All people should learn green skills to work and live for a clean world.\n\nCountries should work together to build a green future. Türkiye has a Green Deal plan, too. Türkiye made it in 2021.",
     "vocabulary": [
      {
       "word": "education",
@@ -1265,14 +1257,14 @@
       "x": 35,
       "y": 46,
       "title": "Education",
-      "description": "Education is a big part of the Green Deal. All people can learn green skills and computer skills."
+      "description": "So, education is a big part of the Green Deal. All people should learn green skills to work and live for a clean world."
      },
      {
       "id": "h8-2",
       "x": 68,
       "y": 50,
       "title": "Türkiye",
-      "description": "Türkiye has a Green Deal plan, too. Türkiye wants net zero in 2053."
+      "description": "Türkiye has a Green Deal plan, too. Türkiye made it in 2021."
      }
     ],
     "exercises": [
@@ -1281,16 +1273,16 @@
       "type": "multiple-choice",
       "title": "Learning and Working Together",
       "instructions": "Choose the best answer.",
-      "question": "Who can help?",
+      "question": "What should countries do?",
       "options": [
-       "countries, companies and people",
-       "only countries",
-       "only children"
+       "work together to build a green future",
+       "use more coal",
+       "throw away old things"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 8: “Countries, companies and people can all help.”",
+      "explanation": "Chapter 8: “Countries should work together to build a green future.”",
       "feedback": {
-       "correct": "Yes! We can all help.",
+       "correct": "Yes! Countries should work together.",
        "incorrect": "Read the second paragraph of Chapter 8 again."
       }
      }
@@ -1299,16 +1291,16 @@
      {
       "id": "greenDeal-a1-language-8-made",
       "type": "multiple-choice",
-      "title": "Look: Made and Wants",
+      "title": "Look: Made and Has",
       "instructions": "Choose the right answer.",
-      "question": "“Türkiye made it in 2021. Türkiye wants net zero in 2053.” Which verb tells the past?",
+      "question": "“Türkiye has a Green Deal plan, too. Türkiye made it in 2021.” Which verb tells the past?",
       "options": [
        "made",
-       "wants",
-       "has"
+       "has",
+       "should"
       ],
       "correctAnswer": 0,
-      "explanation": "Make → made (past). Wants and has tell about now.",
+      "explanation": "Make → made (past). Has tells about now.",
       "feedback": {
        "correct": "Yes. “Made” tells the past.",
        "incorrect": "Read the last paragraph of Chapter 8."
@@ -1317,7 +1309,7 @@
      {
       "id": "greenDeal-a1-language-8-practise",
       "type": "choose-form",
-      "title": "Practise: Should, Can",
+      "title": "Practise: Should, Has, Made",
       "instructions": "Choose the right word.",
       "question": "Which word goes in the gap?",
       "formChoices": [
@@ -1330,10 +1322,10 @@
         "answer": 0
        },
        {
-        "sentence": "All people [choice] learn green skills.",
+        "sentence": "Türkiye [choice] a Green Deal plan, too.",
         "options": [
-         "can",
-         "cans"
+         "has",
+         "have"
         ],
         "answer": 0
        },
@@ -1347,7 +1339,7 @@
        }
       ],
       "correctAnswer": null,
-      "explanation": "Should and can never take -s. Make → made in the past.",
+      "explanation": "Should never takes -s. Türkiye is one: has. Make → made in the past.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Read Chapter 8 again."
@@ -1384,7 +1376,7 @@
      "question": "Guess first: When did Türkiye make its Green Deal plan?",
      "options": [
       "in 2021",
-      "in 2053",
+      "in 2050",
       "in 2019"
      ],
      "answer": 0,
@@ -1392,7 +1384,7 @@
     },
     "iCan": [
      "I can tell about learning and working together.",
-     "I can understand made and wants.",
+     "I can understand made and has.",
      "I can write how we can help."
     ],
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/greenDeal%2Fa2%2Fimages%2Fgreen_deal_a2_ch8.jpeg?alt=media&token=62e32790-a16d-4fa2-b6f8-5a3e3700b9e7"
@@ -1407,21 +1399,21 @@
       "chapter": 1,
       "label": "11 December",
       "value": "2019",
-      "title": "The European Commission shows the Green Deal.",
-      "text": "The EU wants net zero in 2050."
+      "title": "The EU brings the Green Deal to the world.",
+      "text": "The Green Deal plans no pollution in the air in 2050."
      },
      {
       "chapter": 2,
       "label": "In",
       "value": "2030",
-      "title": "The EU wants 55% less harmful gas.",
-      "text": "The Green Deal has three big goals: climate, nature, and work and money."
+      "title": "The EU wants 55% less bad gas.",
+      "text": "The Green Deal has three big goals: climate, nature and work."
      },
      {
       "chapter": 3,
       "label": "Today",
       "value": "Danger",
-      "title": "There is a lot of pollution in the air and in the water.",
+      "title": "There is a lot of pollution in the air, in the water and in the soil.",
       "text": "Oil, gas and coal make bad gases."
      },
      {
@@ -1434,30 +1426,30 @@
      {
       "chapter": 5,
       "label": "In 20 or 30 years",
-      "value": "Net zero",
+      "value": "No pollution",
       "title": "There will be new jobs and new machines.",
-      "text": "The Net-Zero Industry Act helps factories in Europe."
+      "text": "An EU law helps factories in Europe."
      },
      {
       "chapter": 6,
       "label": "New",
       "value": "Rules",
-      "title": "Big companies mustn’t throw away unsold clothes.",
+      "title": "Big companies mustn’t throw away new clothes.",
       "text": "People can repair their old things."
      },
      {
       "chapter": 7,
       "label": "In the shops",
       "value": "Labels",
-      "title": "An energy label tells you about a TV’s energy use.",
+      "title": "An energy label tells you about a TV’s energy.",
       "text": "There are more green jobs every year."
      },
      {
       "chapter": 8,
       "label": "Türkiye",
-      "value": "2021 · 2053",
+      "value": "2021",
       "title": "Türkiye made a Green Deal plan in 2021.",
-      "text": "Türkiye wants net zero in 2053."
+      "text": "Countries should work together to build a green future."
      }
     ]
    },
@@ -1474,14 +1466,14 @@
       "type": "multiple-choice",
       "title": "The Plan",
       "instructions": "Choose the answer.",
-      "question": "When did the European Commission show the Green Deal?",
+      "question": "When did the EU bring the Green Deal to the world?",
       "options": [
        "on 11 December 2019",
        "in 2050",
        "in 2021"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 1: “On 11 December 2019, it presented a new plan to the world.”",
+      "explanation": "Chapter 1: “On 11 December 2019, the EU brought a new plan to the world.”",
       "feedback": {
        "correct": "Yes. On 11 December 2019.",
        "incorrect": "Read the first paragraph of Chapter 1."
@@ -1492,9 +1484,9 @@
       "type": "true-false",
       "title": "Goal 1",
       "instructions": "Is it true or false?",
-      "question": "The EU wants 55% less harmful gas in 2030.",
+      "question": "The EU wants 55% less bad gas in 2030.",
       "correctAnswer": true,
-      "explanation": "Chapter 2: “The EU wants 55% less harmful gas in 2030.”",
+      "explanation": "Chapter 2: “The EU wants 55% less bad gas in 2030.”",
       "feedback": {
        "correct": "Yes, it is true.",
        "incorrect": "Read the Goal 1 paragraph of Chapter 2."
@@ -1507,12 +1499,12 @@
       "instructions": "Choose the answer.",
       "question": "Where is there a lot of pollution?",
       "options": [
-       "in the air and in the water",
+       "in the air, in the water and in the soil",
        "only in shops",
        "only in schools"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 3: “There is a lot of pollution in the air and in the water.”",
+      "explanation": "Chapter 3: “There is a lot of pollution in the air, in the water and in the soil.”",
       "feedback": {
        "correct": "Yes. In the air and in the water.",
        "incorrect": "Read the first paragraph of Chapter 3."
@@ -1525,7 +1517,7 @@
       "instructions": "Is it true or false?",
       "question": "Energy from the wind and the sun is always expensive.",
       "correctAnswer": false,
-      "explanation": "Chapter 4: “This energy never ends, and it is often cheaper.”",
+      "explanation": "Chapter 4: “This energy never ends. It is often cheaper.”",
       "feedback": {
        "correct": "Yes, it is false. It is often cheaper.",
        "incorrect": "Read the first paragraph of Chapter 4."
@@ -1552,19 +1544,19 @@
      {
       "id": "greenDeal-a1-kc-6",
       "type": "multiple-choice",
-      "title": "Türkiye",
+      "title": "Green Skills",
       "instructions": "Choose the answer.",
-      "question": "When does Türkiye want net zero?",
+      "question": "What should all people learn?",
       "options": [
-       "in 2053",
-       "in 2021",
-       "in 2030"
+       "green skills",
+       "how to make coal",
+       "how to throw things away"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 8: “Türkiye wants net zero in 2053.”",
+      "explanation": "Chapter 8: “All people should learn green skills to work and live for a clean world.”",
       "feedback": {
-       "correct": "Yes. In 2053.",
-       "incorrect": "Read the last paragraph of Chapter 8."
+       "correct": "Yes. Green skills.",
+       "incorrect": "Read the first paragraph of Chapter 8."
       }
      }
     ]
@@ -1584,7 +1576,7 @@
       "pronunciation": "/plæn/",
       "chapter": 1,
       "chapterTitle": "A Green Plan for Europe",
-      "storyExample": "On 11 December 2019, it presented a new plan to the world.",
+      "storyExample": "On 11 December 2019, the EU brought a new plan to the world.",
       "category": "Ideas"
      },
      {
@@ -1595,7 +1587,7 @@
       "pronunciation": "/ˈfæktəri/",
       "chapter": 1,
       "chapterTitle": "A Green Plan for Europe",
-      "storyExample": "Today, cars and factories send bad gases into the air.",
+      "storyExample": "Today, cars and factories produce bad gases, and these gases go into the air.",
       "category": "Places"
      },
      {
@@ -1606,7 +1598,7 @@
       "pronunciation": "/er/",
       "chapter": 1,
       "chapterTitle": "A Green Plan for Europe",
-      "storyExample": "Today, cars and factories send bad gases into the air.",
+      "storyExample": "Today, cars and factories produce bad gases, and these gases go into the air.",
       "category": "Nature"
      },
      {
@@ -1617,18 +1609,7 @@
       "pronunciation": "/ɡæs/",
       "chapter": 1,
       "chapterTitle": "A Green Plan for Europe",
-      "storyExample": "These gases make our world hot.",
-      "category": "Science"
-     },
-     {
-      "word": "net zero",
-      "definition": "Same gas in and out of the air.",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "pronunciation": "/ˌnet ˈzɪroʊ/",
-      "chapter": 1,
-      "chapterTitle": "A Green Plan for Europe",
-      "storyExample": "The EU wants net zero in 2050.",
+      "storyExample": "Today, cars and factories produce bad gases, and these gases go into the air.",
       "category": "Science"
      },
      {
@@ -1676,17 +1657,6 @@
       "category": "Nature"
      },
      {
-      "word": "company",
-      "definition": "A business, like a shop or factory.",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "pronunciation": "/ˈkʌmpəni/",
-      "chapter": 2,
-      "chapterTitle": "Three Big Goals",
-      "storyExample": "The EU wants new green companies.",
-      "category": "Work"
-     },
-     {
       "word": "danger",
       "definition": "Something that can hurt you.",
       "partOfSpeech": "noun",
@@ -1705,7 +1675,7 @@
       "pronunciation": "/pəˈluːʃn/",
       "chapter": 3,
       "chapterTitle": "Why Do We Need It?",
-      "storyExample": "There is a lot of pollution in the air and in the water.",
+      "storyExample": "There is a lot of pollution in the air, in the water and in the soil.",
       "category": "Problems"
      },
      {
@@ -1749,7 +1719,7 @@
       "pronunciation": "/wɔːr/",
       "chapter": 3,
       "chapterTitle": "Why Do We Need It?",
-      "storyExample": "There are wars in some places.",
+      "storyExample": "Energy is a big problem today because of the wars in some countries.",
       "category": "Problems"
      },
      {
@@ -1771,18 +1741,7 @@
       "pronunciation": "/praɪs/",
       "chapter": 4,
       "chapterTitle": "Energy from the Wind and the Sun",
-      "storyExample": "They need clean energy at a good price.",
-      "category": "Money"
-     },
-     {
-      "word": "money",
-      "definition": "We pay for things with it.",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "pronunciation": "/ˈmʌni/",
-      "chapter": 4,
-      "chapterTitle": "Energy from the Wind and the Sun",
-      "storyExample": "They also need a lot of money for new clean machines.",
+      "storyExample": "Factories need clean energy at a good price.",
       "category": "Money"
      },
      {
@@ -1793,7 +1752,7 @@
       "pronunciation": "/məˈʃiːn/",
       "chapter": 5,
       "chapterTitle": "New Machines for Clean Energy",
-      "storyExample": "Then there will be new jobs, new machines and new kinds of energy.",
+      "storyExample": "To do this, there will be new jobs, new machines and new kinds of energy.",
       "category": "Things"
      },
      {
@@ -1815,7 +1774,7 @@
       "pronunciation": "/ˈbætəri/",
       "chapter": 5,
       "chapterTitle": "New Machines for Clean Energy",
-      "storyExample": "With this law, factories in Europe can make batteries, solar panels, and wind turbines.",
+      "storyExample": "With this law, factories in Europe can make batteries, solar panels and wind turbines.",
       "category": "Things"
      },
      {
@@ -1826,8 +1785,19 @@
       "pronunciation": "/ˌsoʊlər ˈpænl/",
       "chapter": 5,
       "chapterTitle": "New Machines for Clean Energy",
-      "storyExample": "With this law, factories in Europe can make batteries, solar panels, and wind turbines.",
+      "storyExample": "With this law, factories in Europe can make batteries, solar panels and wind turbines.",
       "category": "Energy"
+     },
+     {
+      "word": "company",
+      "definition": "A business, like a shop or factory.",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "pronunciation": "/ˈkʌmpəni/",
+      "chapter": 6,
+      "chapterTitle": "Repair and Reuse",
+      "storyExample": "Rule 1: Big companies in the EU mustn’t throw away new clothes.",
+      "category": "Work"
      },
      {
       "word": "rule",
@@ -1837,7 +1807,7 @@
       "pronunciation": "/ruːl/",
       "chapter": 6,
       "chapterTitle": "Repair and Reuse",
-      "storyExample": "The EU has new rules for green products, too.",
+      "storyExample": "The EU has new rules for green items, too.",
       "category": "Rules"
      },
      {
@@ -1881,7 +1851,7 @@
       "pronunciation": "/ˌɪnfərˈmeɪʃn/",
       "chapter": 7,
       "chapterTitle": "Smart Shopping and Green Jobs",
-      "storyExample": "Before they buy something, they need clear information.",
+      "storyExample": "Before they buy something, they need information about it.",
       "category": "Shopping"
      },
      {
@@ -1903,7 +1873,7 @@
       "pronunciation": "/skɪl/",
       "chapter": 7,
       "chapterTitle": "Smart Shopping and Green Jobs",
-      "storyExample": "People need new skills for these jobs.",
+      "storyExample": "Workers need new skills for these jobs.",
       "category": "Work"
      },
      {
@@ -1914,7 +1884,7 @@
       "pronunciation": "/ˈtreɪnɪŋ/",
       "chapter": 7,
       "chapterTitle": "Smart Shopping and Green Jobs",
-      "storyExample": "Countries need to offer training for these people.",
+      "storyExample": "Because of this, countries should give training to them.",
       "category": "Work"
      },
      {
@@ -1925,7 +1895,7 @@
       "pronunciation": "/ˌedʒuˈkeɪʃn/",
       "chapter": 8,
       "chapterTitle": "Learning and Working Together",
-      "storyExample": "Education is a big part of the Green Deal.",
+      "storyExample": "So, education is a big part of the Green Deal.",
       "category": "Learning"
      },
      {
@@ -1936,7 +1906,7 @@
       "pronunciation": "/təˈɡeðər/",
       "chapter": 8,
       "chapterTitle": "Learning and Working Together",
-      "storyExample": "Countries should work together.",
+      "storyExample": "Countries should work together to build a green future.",
       "category": "Learning"
      }
     ]
@@ -1949,11 +1919,11 @@
     "terms": [
      {
       "kind": "Idea",
-      "term": "net zero",
+      "term": "plan",
       "chapter": 1,
-      "definition": "The gas that goes into the air is the same as the gas that comes out of it.",
-      "termAr": "صَافِي الِانْبِعَاثَاتِ الصِّفْرِيُّ",
-      "definitionAr": "الْغَازُ الَّذِي يَدْخُلُ الْهَوَاءَ يُسَاوِي الْغَازَ الَّذِي يَخْرُجُ مِنْهُ."
+      "definition": "What you want to do and how.",
+      "termAr": "الْخُطَّةُ",
+      "definitionAr": "مَا تُرِيدُ أَنْ تَفْعَلَهُ وَكَيْفَ تَفْعَلُهُ."
      },
      {
       "kind": "Science",
@@ -2010,7 +1980,7 @@
       "meaning": "A building where people make things.",
       "partOfSpeech": "noun",
       "chapter": 1,
-      "context": "Today, cars and factories send bad gases into the air."
+      "context": "Today, cars and factories produce bad gases, and these gases go into the air."
      },
      {
       "word": "nature",
@@ -2024,7 +1994,7 @@
       "meaning": "Dirty air, water or land.",
       "partOfSpeech": "noun",
       "chapter": 3,
-      "context": "There is a lot of pollution in the air and in the water."
+      "context": "There is a lot of pollution in the air, in the water and in the soil."
      },
      {
       "word": "wind",
@@ -2045,7 +2015,7 @@
       "meaning": "Something you can do well.",
       "partOfSpeech": "noun",
       "chapter": 7,
-      "context": "People need new skills for these jobs."
+      "context": "Workers need new skills for these jobs."
      }
     ]
    },
@@ -2064,7 +2034,7 @@
       "question": "Which form is right?",
       "formChoices": [
        {
-        "sentence": "The EU [choice] net zero in 2050.",
+        "sentence": "The EU [choice] new green factories.",
         "options": [
          "wants",
          "want"
@@ -2072,7 +2042,7 @@
         "answer": 0
        },
        {
-        "sentence": "Factories [choice] a lot of energy.",
+        "sentence": "Factories [choice] clean energy at a good price.",
         "options": [
          "need",
          "needs"
@@ -2080,7 +2050,7 @@
         "answer": 0
        },
        {
-        "sentence": "The label [choice] you about the TV’s energy use.",
+        "sentence": "The label [choice] you about the TV’s energy.",
         "options": [
          "tells",
          "tell"
@@ -2112,7 +2082,7 @@
        {
         "group": "Do not do it (mustn’t)",
         "items": [
-         "Big companies mustn’t throw away unsold clothes."
+         "Big companies mustn’t throw away new clothes."
         ]
        }
       ],
@@ -2122,7 +2092,7 @@
         "We should not use too much water."
        ],
        "Do not do it (mustn’t)": [
-        "Big companies mustn’t throw away unsold clothes."
+        "Big companies mustn’t throw away new clothes."
        ]
       },
       "explanation": "Should = it is good to do it. Mustn’t = a rule: do not do it.",
@@ -2147,7 +2117,7 @@
         "answer": 0
        },
        {
-        "sentence": "There [choice] wars in some places.",
+        "sentence": "There [choice] wars in some countries.",
         "options": [
          "are",
          "is"
@@ -2173,10 +2143,10 @@
      {
       "id": "greenDeal-a1-language-review-4",
       "type": "word-bank",
-      "title": "Practise: Hotter, Cheaper, The Best",
+      "title": "Practise: Hotter, Cheaper, Leader",
       "instructions": "Fill the gaps with the words.",
       "question": "Which word goes in the gap?",
-      "fillBlanksText": "Our world is getting [blank]. Energy from the wind and the sun is often [blank]. Some countries can be the [blank] in the world at clean energy.",
+      "fillBlanksText": "Our world is getting [blank]. Energy from the wind and the sun is often [blank]. So, they will be the [blank] in the world at clean energy.",
       "wordBank": [
        "hotter",
        "cheaper",
@@ -2189,7 +2159,7 @@
        "cheaper",
        "best"
       ],
-      "explanation": "Hot → hotter. Cheap → cheaper. Good → the best.",
+      "explanation": "Hot → hotter. Cheap → cheaper. A leader is the first and the best.",
       "feedback": {
        "correct": "Correct.",
        "incorrect": "Find these words in Chapters 2, 4 and 5."
@@ -2203,12 +2173,12 @@
       "question": "Which word is wrong?",
       "errorItems": [
        {
-        "sentence": "The European Commission work for the EU.",
-        "error": "work",
+        "sentence": "The EU want 55% less bad gas in 2030.",
+        "error": "want",
         "options": [
-         "works",
-         "working",
-         "worked"
+         "wants",
+         "wanting",
+         "wanted"
         ],
         "answer": 0
        },
@@ -2224,7 +2194,7 @@
        }
       ],
       "correctAnswer": null,
-      "explanation": "The European Commission = one: works. Should never takes -s.",
+      "explanation": "The EU = one: wants. Should never takes -s.",
       "feedback": {
        "correct": "Well done.",
        "incorrect": "One thing + verb + -s. Should + verb, no -s."
@@ -2292,14 +2262,14 @@
       "instructions": "Choose the answer.",
       "question": "What does the EU want for Goal 3?",
       "options": [
-       "new green companies",
+       "new green factories",
        "more coal",
        "more cars"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 2: “The EU wants new green companies.”",
+      "explanation": "Chapter 2: “The EU wants new green factories.”",
       "feedback": {
-       "correct": "Yes. New green companies.",
+       "correct": "Yes. New green factories.",
        "incorrect": "Read the Goal 3 paragraph of Chapter 2."
       }
      },
@@ -2308,9 +2278,9 @@
       "type": "true-false",
       "title": "Oil, Gas and Coal",
       "instructions": "Is it true or false?",
-      "question": "One day, there will be no more oil, gas and coal.",
+      "question": "Oil, gas and coal will end one day.",
       "correctAnswer": true,
-      "explanation": "Chapter 3: “And one day, there will be no more oil, gas and coal.”",
+      "explanation": "Chapter 3: “They will also end one day because they are limited.”",
       "feedback": {
        "correct": "Yes, it is true.",
        "incorrect": "Read the second paragraph of Chapter 3."
@@ -2356,14 +2326,14 @@
       "type": "multiple-choice",
       "title": "The Law",
       "instructions": "Choose the answer.",
-      "question": "What is the name of the EU law?",
+      "question": "With the EU law, what can factories in Europe make?",
       "options": [
-       "the Net-Zero Industry Act",
-       "the Green Shop Act",
-       "the Clean Car Act"
+       "batteries, solar panels and wind turbines",
+       "coal and oil",
+       "plastic bags"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 5: “Its name is the Net-Zero Industry Act.”",
+      "explanation": "Chapter 5: “With this law, factories in Europe can make batteries, solar panels and wind turbines.”",
       "feedback": {
        "correct": "Yes.",
        "incorrect": "Read the second paragraph of Chapter 5."
@@ -2374,9 +2344,9 @@
       "type": "true-false",
       "title": "Clothes",
       "instructions": "Is it true or false?",
-      "question": "Big companies in the EU can throw away unsold clothes.",
+      "question": "Big companies in the EU can throw away new clothes.",
       "correctAnswer": false,
-      "explanation": "Chapter 6: “Big companies in the EU mustn’t throw away unsold clothes.”",
+      "explanation": "Chapter 6: “Big companies in the EU mustn’t throw away new clothes.”",
       "feedback": {
        "correct": "Yes, it is false. They mustn’t.",
        "incorrect": "Read the Rule 1 paragraph of Chapter 6."
@@ -2387,14 +2357,14 @@
       "type": "multiple-choice",
       "title": "Green Jobs",
       "instructions": "Choose the answer.",
-      "question": "What do people need for green jobs?",
+      "question": "What do workers need for green jobs?",
       "options": [
        "new skills",
        "more coal",
        "old machines"
       ],
       "correctAnswer": 0,
-      "explanation": "Chapter 7: “People need new skills for these jobs.”",
+      "explanation": "Chapter 7: “Workers need new skills for these jobs.”",
       "feedback": {
        "correct": "Yes. New skills.",
        "incorrect": "Read the second paragraph of Chapter 7."
@@ -2409,7 +2379,7 @@
       "sequencingItems": [
        {
         "id": "1",
-        "text": "2019: The European Commission shows the Green Deal."
+        "text": "2019: The EU brings the Green Deal to the world."
        },
        {
         "id": "2",
@@ -2417,11 +2387,11 @@
        },
        {
         "id": "3",
-        "text": "2030: The EU wants 55% less harmful gas."
+        "text": "2030: The EU wants 55% less bad gas."
        },
        {
         "id": "4",
-        "text": "2050: The EU wants net zero."
+        "text": "2050: The Green Deal plans no pollution in the air."
        }
       ],
       "correctAnswer": [
