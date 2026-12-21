@@ -13,54 +13,65 @@
    {
     "id": 1,
     "type": "story",
-    "title": "A Big Dream",
-    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch2.jpeg?alt=media",
-    "content": "It is Sunday morning. Yusuf and Grandpa are at the table in the kitchen. There is a big map on it. “Grandpa, where is Spain?” Yusuf asks. Grandpa shows him. “A long time ago, a man from Spain goes on a very long trip. His name is Ibn Jubayr. Do you want to hear his story?” “Yes, please!” Yusuf says.\n\n“Ibn Jubayr lives in Granada,” Grandpa says. “It is a beautiful city in Spain. Muslims live there. Ibn Jubayr has got a big dream. He wants to go on Hajj. He wants to see Mecca and the Ka’ba. He wants to see new cities, too. One day, he takes a small diary. ‘I can write about my trip every day,’ he says.”",
+    "title": "Al-Andalus",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch1.jpeg?alt=media",
+    "content": "It is story time! Zeynep and Grandma are in the living room. They have got an old map and a big book.\n\nGrandma points to Spain on the map. “Look, Zeynep! This is Al-Andalus,” she says. “It is a wonderful place. It is also the home of a great traveler, Ibn Jubayr. Listen! I know you love travel stories!”\n\nZeynep looks at the map. “Ooh, I am ready, Grandma!” she says.\n\nGrandma smiles and starts her story:\n\n“Al-Andalus is the old name for Spain and Portugal. Muslims rule here for 800 years. Muslims, Christians, and Jews live, work, and study together. It is an amazing place because people do great things here!\n\n“There are big, beautiful cities: Córdoba, Granada, and Seville. There are lovely houses, nice gardens, and beautiful art.\n\n“People there write great books. They are very good at science, medicine and writing. Ibn Rushd and Ibn Tufayl are famous doctors and writers there.\n\n“And look here, near the sea! This city is Valencia. Our hero, Ibn Jubayr, is from Valencia. He loves books and travel!”",
     "vocabulary": [
      {
-      "word": "map",
-      "definition": "A picture of countries, cities and seas."
+      "word": "points to",
+      "definition": "Shows something with a finger."
      },
      {
-      "word": "trip",
-      "definition": "Going from one place to another place."
+      "word": "travel stories",
+      "definition": "Stories about trips to other places."
      },
      {
-      "word": "diary",
-      "definition": "A small book. You write about your day in it."
+      "word": "rule",
+      "definition": "Lead a country. They are the bosses there."
+     },
+     {
+      "word": "amazing",
+      "definition": "Very, very good; wonderful."
+     },
+     {
+      "word": "science",
+      "definition": "Learning about the world: plants, animals, stars and numbers."
+     },
+     {
+      "word": "medicine",
+      "definition": "The work of doctors: helping sick people."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-1",
-      "title": "A Big Dream",
-      "type": "drag-drop",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
+      "title": "Al-Andalus",
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who or what?",
+       "right": "What do you know?"
+      },
+      "matchingPairs": [
        {
-        "group": "True",
-        "items": [
-         "Ibn Jubayr lives in Granada.",
-         "Ibn Jubayr wants to go on Hajj."
-        ]
+        "left": "Al-Andalus",
+        "right": "the old name for Spain and Portugal"
        },
        {
-        "group": "False",
-        "items": [
-         "Granada is in Egypt."
-        ]
+        "left": "Valencia",
+        "right": "Ibn Jubayr’s city"
+       },
+       {
+        "left": "Ibn Rushd",
+        "right": "a famous doctor and writer"
        }
       ],
       "correctAnswer": {
-       "True": [
-        "Ibn Jubayr lives in Granada.",
-        "Ibn Jubayr wants to go on Hajj."
-       ],
-       "False": [
-        "Granada is in Egypt."
-       ]
+       "Al-Andalus": "the old name for Spain and Portugal",
+       "Valencia": "Ibn Jubayr’s city",
+       "Ibn Rushd": "a famous doctor and writer"
       },
       "explanation": "The answer is in Chapter 1.",
       "feedback": {
@@ -72,49 +83,79 @@
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What is on the table?",
+     "question": "Guess: What have Zeynep and Grandma got?",
      "options": [
-      "a big map",
+      "an old map and a big book",
       "a big ship",
-      "a big diary"
+      "a small tent"
      ],
      "answer": 0,
-     "quote": "There is a big map on it."
+     "quote": "They have got an old map and a big book."
     },
     "iCan": [
-     "I can say: Ibn Jubayr writes in a diary."
+     "I can say: Ibn Jubayr is from Valencia."
     ]
    },
    {
     "id": 2,
     "type": "story",
-    "title": "A Storm at Sea",
+    "title": "A Big Dream",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch4.jpeg?alt=media",
-    "content": "Yusuf looks at the map. “How does he go, Grandpa? By plane?” he asks.\n\nGrandpa laughs. “No, Yusuf! There are no planes. He goes by ship,” he says. “The ship is on the sea for many days. One night, there is a big storm. The wind is very strong. The water is very high. The people on the ship are afraid. They pray to Allah. In the morning, the sea is quiet again. Everybody is safe. Ibn Jubayr writes about the storm in his diary.”",
+    "content": "Zeynep’s eyes shine. “Grandma, Ibn Battuta and Marco Polo are famous travelers. Is Ibn Jubayr a great traveler, too?” she asks.\n\n“Yes, he is!” says Grandma. “Ibn Jubayr is smart and brave. He works for the king of Granada, but he has got a big dream. He wants to go to Mecca for Hajj. He wants to see the world, too!\n\n“It is the year 1183. He packs his bag and starts his long trip. He takes a thick notebook with him. Every day, he writes about the new cities and people.\n\n“First, he gets on a big ship. The sea is wild! There are scary storms, and the waves are huge. But Ibn Jubayr is safe.",
     "vocabulary": [
      {
-      "word": "ship",
-      "definition": "A very big boat."
+      "word": "Ibn Battuta",
+      "definition": "A famous traveler from Morocco."
      },
      {
-      "word": "storm",
-      "definition": "Very bad weather with strong wind and rain."
+      "word": "Marco Polo",
+      "definition": "A famous traveler from Venice, in Italy."
+     },
+     {
+      "word": "thick",
+      "definition": "Not thin. A thick book has got many pages."
+     },
+     {
+      "word": "gets on",
+      "definition": "Goes onto a ship, a bus or a train."
+     },
+     {
+      "word": "wild",
+      "definition": "Not calm. Very strong and scary."
      }
     ],
     "hotspots": [],
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-2",
-      "title": "A Storm at Sea",
-      "type": "multiple-choice",
-      "instructions": "Choose the answer.",
-      "question": "How does Ibn Jubayr go?",
-      "options": [
-       "by ship",
-       "by plane",
-       "by car"
+      "title": "A Big Dream",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "Ibn Jubayr wants to go to Mecca for Hajj.",
+         "Ibn Jubayr writes about new cities and people."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "The sea is quiet."
+        ]
+       }
       ],
-      "correctAnswer": 0,
+      "correctAnswer": {
+       "True": [
+        "Ibn Jubayr wants to go to Mecca for Hajj.",
+        "Ibn Jubayr writes about new cities and people."
+       ],
+       "False": [
+        "The sea is quiet."
+       ]
+      },
       "explanation": "The answer is in Chapter 2.",
       "feedback": {
        "correct": "Well done!",
@@ -125,70 +166,40 @@
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: How does Ibn Jubayr go?",
+     "question": "Guess: What does Ibn Jubayr take with him?",
      "options": [
-      "by ship",
-      "by plane",
-      "by car"
+      "a thick notebook",
+      "a big map",
+      "a small tent"
      ],
      "answer": 0,
-     "quote": "He goes by ship"
+     "quote": "He takes a thick notebook with him."
     },
     "iCan": [
-     "I can say: Ibn Jubayr goes by ship."
+     "I can say: Ibn Jubayr has got a big dream."
     ]
    },
    {
     "id": 3,
     "type": "story",
-    "title": "A Free Hospital",
+    "title": "In Egypt",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch5.jpeg?alt=media",
-    "content": "“Where does the ship go, Grandpa?” Yusuf asks.\n\n“To Egypt,” Grandpa says. “Ibn Jubayr sees a very tall lighthouse there. Then he goes to Cairo. Cairo is a very big city. The sultan there is Saladin. He is a kind and fair man. There is a big hospital in Cairo. It is free for everybody. Every day, Saladin gives bread to poor people, too. Ibn Jubayr writes all this in his diary.”",
-    "vocabulary": [
-     {
-      "word": "lighthouse",
-      "definition": "A tall tower with a light. It helps ships at night."
-     },
-     {
-      "word": "hospital",
-      "definition": "A place for sick people. Doctors work there."
-     },
-     {
-      "word": "free",
-      "definition": "You do not pay money for it."
-     }
-    ],
+    "content": "“He arrives in Egypt. Egypt is a country with big, old cities. First, he visits Alexandria. There is a very big lighthouse here. It is super tall! Then, he goes to Cairo. In Cairo, he sees the big pyramids. The ruler of Egypt, Sultan Saladin, is very kind. He helps poor people and makes free hospitals and schools.”",
+    "vocabulary": [],
     "hotspots": [],
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-3",
-      "title": "A Free Hospital",
-      "type": "matching",
-      "instructions": "Match the two parts.",
-      "question": "Read and match.",
-      "matchingHeadings": {
-       "left": "Who or what?",
-       "right": "What do you know?"
-      },
-      "matchingPairs": [
-       {
-        "left": "Saladin",
-        "right": "a kind and fair man"
-       },
-       {
-        "left": "The hospital",
-        "right": "free for everybody"
-       },
-       {
-        "left": "Cairo",
-        "right": "a very big city"
-       }
+      "title": "In Egypt",
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "Who is the ruler of Egypt?",
+      "options": [
+       "Sultan Saladin",
+       "Ibn Rushd",
+       "Marco Polo"
       ],
-      "correctAnswer": {
-       "Saladin": "a kind and fair man",
-       "The hospital": "free for everybody",
-       "Cairo": "a very big city"
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 3.",
       "feedback": {
        "correct": "Well done!",
@@ -199,45 +210,58 @@
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What is free for everybody?",
+     "question": "Guess: What does Ibn Jubayr see in Cairo?",
      "options": [
-      "the hospital",
-      "the ship",
-      "the diary"
+      "the big pyramids",
+      "a big ship",
+      "big tents"
      ],
      "answer": 0,
-     "quote": "It is free for everybody."
+     "quote": "In Cairo, he sees the big pyramids."
     },
     "iCan": [
-     "I can say: The hospital in Cairo is free."
+     "I can say: Saladin helps poor people."
     ]
    },
    {
     "id": 4,
     "type": "story",
-    "title": "Eight Months in Mecca",
+    "title": "To Mecca",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch7.jpeg?alt=media",
-    "content": "Yusuf puts his finger on the map. “And then Mecca?” he asks.\n\n“Yes!” Grandpa says. “Ibn Jubayr goes across the desert with many camels. The sun is very hot. There is not much water. The trip is very hard. Then he goes across the Red Sea by ship. At last, he comes to Mecca. He sees the Ka’ba. He is very happy. People from many countries are there. Ibn Jubayr does Hajj. He stays in Mecca for eight months! He writes, ‘Mecca is small, but there is a place for everybody.’”",
-    "vocabulary": [
-     {
-      "word": "desert",
-      "definition": "A very hot, dry place with sand."
-     }
-    ],
+    "content": "Grandma moves her finger across the map to the desert.\n\n“Then, he goes across the hot desert. He is with a big group of camels and people. There are big, beautiful tents here. They are like moving palaces!\n\n“Finally, he arrives in Mecca. Mecca is a city between mountains. Thousands of people come here from all over the world! Mecca is small, but there is a place for everyone. It is a big wonder! They pray at the Ka’ba together. Ibn Jubayr is very happy.",
+    "vocabulary": [],
     "hotspots": [],
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-4",
-      "title": "Eight Months in Mecca",
-      "type": "multiple-choice",
-      "instructions": "Choose the answer.",
-      "question": "How long does Ibn Jubayr stay in Mecca?",
-      "options": [
-       "eight months",
-       "eight days",
-       "two years"
+      "title": "To Mecca",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "Mecca is a city between mountains.",
+         "People pray at the Ka’ba together."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "The desert is cold."
+        ]
+       }
       ],
-      "correctAnswer": 0,
+      "correctAnswer": {
+       "True": [
+        "Mecca is a city between mountains.",
+        "People pray at the Ka’ba together."
+       ],
+       "False": [
+        "The desert is cold."
+       ]
+      },
       "explanation": "The answer is in Chapter 4.",
       "feedback": {
        "correct": "Well done!",
@@ -248,51 +272,46 @@
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: How long is Ibn Jubayr in Mecca?",
+     "question": "Guess: What are the tents like?",
      "options": [
-      "eight months",
-      "eight days",
-      "eight years"
+      "moving palaces",
+      "small houses",
+      "big ships"
      ],
      "answer": 0,
-     "quote": "He stays in Mecca for eight months!"
+     "quote": "They are like moving palaces!"
     },
     "iCan": [
-     "I can say: Ibn Jubayr sees the Ka’ba."
+     "I can say: Ibn Jubayr arrives in Mecca."
     ]
    },
    {
     "id": 5,
     "type": "story",
-    "title": "Big Cities",
-    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch9.jpeg?alt=media",
-    "content": "“Does he go home now, Grandpa?” Yusuf asks.\n\n“Not yet,” Grandpa says. “He goes to Medina. Then he goes to Baghdad. Baghdad is a very big city. It has got many mosques and baths. Then he goes to Damascus. He sees the Great Mosque there. It has got beautiful walls and doors. Ibn Jubayr likes this city very much. His diary is full now.”",
-    "vocabulary": [
-     {
-      "word": "mosques",
-      "definition": "Places where Muslims pray."
-     }
-    ],
+    "title": "The Way Home",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch11.jpeg?alt=media",
+    "content": "“After Mecca, he visits Medina, Baghdad, and Damascus. There are lovely mosques and friendly people in every city.\n\n“On his way home, there is another big storm on the sea. His ship hits the ground near Sicily! It is very scary, but a kind king helps them. Finally, it is the year 1185! Ibn Jubayr arrives back home in Spain. He is safe and thankful.”",
+    "vocabulary": [],
     "hotspots": [],
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-5",
-      "title": "Big Cities",
+      "title": "The Way Home",
       "type": "sequencing",
       "instructions": "Put the sentences in order.",
       "question": "What happens first?",
       "sequencingItems": [
        {
         "id": "1",
-        "text": "Ibn Jubayr goes to Medina."
+        "text": "Ibn Jubayr visits Medina, Baghdad, and Damascus."
        },
        {
         "id": "2",
-        "text": "Ibn Jubayr goes to Baghdad."
+        "text": "The ship hits the ground near Sicily."
        },
        {
         "id": "3",
-        "text": "Ibn Jubayr goes to Damascus."
+        "text": "Ibn Jubayr arrives back home in Spain."
        }
       ],
       "correctAnswer": [
@@ -310,58 +329,49 @@
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: Which city has got the Great Mosque?",
+     "question": "Guess: Where does the ship hit the ground?",
      "options": [
-      "Damascus",
-      "Granada",
-      "Cairo"
+      "near Sicily",
+      "near Egypt",
+      "near Valencia"
      ],
      "answer": 0,
-     "quote": "He sees the Great Mosque there."
+     "quote": "His ship hits the ground near Sicily!"
     },
     "iCan": [
-     "I can say: Ibn Jubayr goes to big cities."
+     "I can say: Ibn Jubayr is safe and thankful."
     ]
    },
    {
     "id": 6,
     "type": "story",
-    "title": "Home Again",
-    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch11.jpeg?alt=media",
-    "content": "Yusuf looks at Grandpa. “Is the trip back easy, Grandpa?” he asks.\n\n“No, it isn’t,” Grandpa says. “Ibn Jubayr gets on a ship again. There are big storms again. The ship stops near an island. It can’t move! But people on the island come and help them. At last, Ibn Jubayr comes home to Spain. He thanks Allah. His trip is more than two years long. Then he writes a book from his diary. People read his book today, too.”\n\nYusuf runs to his room. He comes back with a small notebook. “Grandpa, I want a diary, too!” he says. Grandpa laughs. “Then let’s write about today, Yusuf!”",
-    "vocabulary": [],
+    "title": "A Famous Book",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch13.jpeg?alt=media",
+    "content": "Grandma points to the big book on the table. “Ibn Jubayr turns his notebook into a famous book. Its name is Rihla. It means ‘Journey’. Today, people all around the world read his story.\n\n“He has got one message for you: ‘Read, learn, and see the world!’”\n\nZeynep smiles and hugs Grandma. “Ibn Jubayr is amazing! I want a notebook for my adventures, too!”\n\nGrandma laughs. “Let’s get you one right now, my little traveler!”",
+    "vocabulary": [
+     {
+      "word": "adventures",
+      "definition": "Exciting trips and new things you do."
+     },
+     {
+      "word": "laughs",
+      "definition": "Makes a happy sound. Something is funny."
+     }
+    ],
     "hotspots": [],
     "exercises": [
      {
       "id": "ibnJubayr-pre-a1-quick-6",
-      "title": "Home Again",
-      "type": "drag-drop",
-      "instructions": "True or false?",
-      "question": "Read. Put each sentence in place.",
-      "dragDropGroups": [
-       {
-        "group": "True",
-        "items": [
-         "People on the island help the people on the ship.",
-         "Ibn Jubayr writes a book."
-        ]
-       },
-       {
-        "group": "False",
-        "items": [
-         "The trip is one month long."
-        ]
-       }
+      "title": "A Famous Book",
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What does Zeynep want?",
+      "options": [
+       "a notebook",
+       "a ship",
+       "a map"
       ],
-      "correctAnswer": {
-       "True": [
-        "People on the island help the people on the ship.",
-        "Ibn Jubayr writes a book."
-       ],
-       "False": [
-        "The trip is one month long."
-       ]
-      },
+      "correctAnswer": 0,
       "explanation": "The answer is in Chapter 6.",
       "feedback": {
        "correct": "Well done!",
@@ -372,17 +382,17 @@
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: Is the trip back easy?",
+     "question": "Guess: What is the name of Ibn Jubayr’s book?",
      "options": [
-      "No, it isn’t.",
-      "Yes, it is.",
-      "There is no trip back."
+      "Rihla",
+      "Hajj",
+      "Al-Andalus"
      ],
      "answer": 0,
-     "quote": "“No, it isn’t,” Grandpa says."
+     "quote": "Its name is Rihla."
     },
     "iCan": [
-     "I can say: People read his book today."
+     "I can say: Read, learn, and see the world!"
     ]
    },
    {
@@ -393,84 +403,108 @@
     "image": "",
     "vocabulary": [
      {
-      "word": "map",
-      "definition": "A picture of countries, cities and seas.",
+      "word": "points to",
+      "definition": "Shows something with a finger.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "A Big Dream",
-      "storyExample": "There is a big map on it."
+      "chapterTitle": "Al-Andalus",
+      "storyExample": "Grandma points to Spain on the map."
      },
      {
-      "word": "trip",
-      "definition": "Going from one place to another place.",
+      "word": "travel stories",
+      "definition": "Stories about trips to other places.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "A Big Dream",
-      "storyExample": "“A long time ago, a man from Spain goes on a very long trip."
+      "chapterTitle": "Al-Andalus",
+      "storyExample": "I know you love travel stories!”"
      },
      {
-      "word": "diary",
-      "definition": "A small book. You write about your day in it.",
+      "word": "rule",
+      "definition": "Lead a country. They are the bosses there.",
       "level": "Pre-A1",
       "chapter": 1,
-      "chapterTitle": "A Big Dream",
-      "storyExample": "One day, he takes a small diary."
+      "chapterTitle": "Al-Andalus",
+      "storyExample": "Muslims rule here for 800 years."
      },
      {
-      "word": "ship",
-      "definition": "A very big boat.",
+      "word": "amazing",
+      "definition": "Very, very good; wonderful.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "Al-Andalus",
+      "storyExample": "It is an amazing place because people do great things here!"
+     },
+     {
+      "word": "science",
+      "definition": "Learning about the world: plants, animals, stars and numbers.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "Al-Andalus",
+      "storyExample": "They are very good at science, medicine and writing."
+     },
+     {
+      "word": "medicine",
+      "definition": "The work of doctors: helping sick people.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "Al-Andalus",
+      "storyExample": "They are very good at science, medicine and writing."
+     },
+     {
+      "word": "Ibn Battuta",
+      "definition": "A famous traveler from Morocco.",
       "level": "Pre-A1",
       "chapter": 2,
-      "chapterTitle": "A Storm at Sea",
-      "storyExample": "He goes by ship,” he says."
+      "chapterTitle": "A Big Dream",
+      "storyExample": "“Grandma, Ibn Battuta and Marco Polo are famous travelers."
      },
      {
-      "word": "storm",
-      "definition": "Very bad weather with strong wind and rain.",
+      "word": "Marco Polo",
+      "definition": "A famous traveler from Venice, in Italy.",
       "level": "Pre-A1",
       "chapter": 2,
-      "chapterTitle": "A Storm at Sea",
-      "storyExample": "One night, there is a big storm."
+      "chapterTitle": "A Big Dream",
+      "storyExample": "“Grandma, Ibn Battuta and Marco Polo are famous travelers."
      },
      {
-      "word": "lighthouse",
-      "definition": "A tall tower with a light. It helps ships at night.",
+      "word": "thick",
+      "definition": "Not thin. A thick book has got many pages.",
       "level": "Pre-A1",
-      "chapter": 3,
-      "chapterTitle": "A Free Hospital",
-      "storyExample": "“Ibn Jubayr sees a very tall lighthouse there."
+      "chapter": 2,
+      "chapterTitle": "A Big Dream",
+      "storyExample": "He takes a thick notebook with him."
      },
      {
-      "word": "hospital",
-      "definition": "A place for sick people. Doctors work there.",
+      "word": "gets on",
+      "definition": "Goes onto a ship, a bus or a train.",
       "level": "Pre-A1",
-      "chapter": 3,
-      "chapterTitle": "A Free Hospital",
-      "storyExample": "There is a big hospital in Cairo."
+      "chapter": 2,
+      "chapterTitle": "A Big Dream",
+      "storyExample": "“First, he gets on a big ship."
      },
      {
-      "word": "free",
-      "definition": "You do not pay money for it.",
+      "word": "wild",
+      "definition": "Not calm. Very strong and scary.",
       "level": "Pre-A1",
-      "chapter": 3,
-      "chapterTitle": "A Free Hospital",
-      "storyExample": "It is free for everybody."
+      "chapter": 2,
+      "chapterTitle": "A Big Dream",
+      "storyExample": "The sea is wild!"
      },
      {
-      "word": "desert",
-      "definition": "A very hot, dry place with sand.",
+      "word": "adventures",
+      "definition": "Exciting trips and new things you do.",
       "level": "Pre-A1",
-      "chapter": 4,
-      "chapterTitle": "Eight Months in Mecca",
-      "storyExample": "“Ibn Jubayr goes across the desert with many camels."
+      "chapter": 6,
+      "chapterTitle": "A Famous Book",
+      "storyExample": "I want a notebook for my adventures, too!”"
      },
      {
-      "word": "mosques",
-      "definition": "Places where Muslims pray.",
+      "word": "laughs",
+      "definition": "Makes a happy sound. Something is funny.",
       "level": "Pre-A1",
-      "chapter": 5,
-      "chapterTitle": "Big Cities",
-      "storyExample": "It has got many mosques and baths."
+      "chapter": 6,
+      "chapterTitle": "A Famous Book",
+      "storyExample": "Grandma laughs."
      }
     ]
    },
@@ -484,16 +518,16 @@
      {
       "id": "ibnJubayr-pre-a1-final-1",
       "type": "multiple-choice",
-      "title": "Who tells Yusuf the story?",
+      "title": "Who tells Zeynep the story?",
       "instructions": "Choose the answer.",
-      "question": "Who tells Yusuf the story?",
+      "question": "Who tells Zeynep the story?",
       "options": [
-       "his grandpa",
-       "his dad",
-       "his mom"
+       "her grandma",
+       "her mom",
+       "her teacher"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: his grandpa.",
+      "explanation": "The answer: her grandma.",
       "feedback": {
        "correct": "Yes!",
        "incorrect": "Read the story again."
@@ -506,12 +540,12 @@
       "instructions": "Choose the answer.",
       "question": "Where is Ibn Jubayr from?",
       "options": [
-       "Spain",
-       "Egypt",
-       "Babylon"
+       "Valencia",
+       "Cairo",
+       "Mecca"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: Spain.",
+      "explanation": "The answer: Valencia.",
       "feedback": {
        "correct": "Yes!",
        "incorrect": "Read the story again."
@@ -520,16 +554,16 @@
      {
       "id": "ibnJubayr-pre-a1-final-3",
       "type": "multiple-choice",
-      "title": "Who is the sultan in Cairo?",
+      "title": "What is in Alexandria?",
       "instructions": "Choose the answer.",
-      "question": "Who is the sultan in Cairo?",
+      "question": "What is in Alexandria?",
       "options": [
-       "Saladin",
-       "Umayya",
-       "Pharaoh"
+       "a very big lighthouse",
+       "the big pyramids",
+       "the Ka’ba"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: Saladin.",
+      "explanation": "The answer: a very big lighthouse.",
       "feedback": {
        "correct": "Yes!",
        "incorrect": "Read the story again."
@@ -538,16 +572,16 @@
      {
       "id": "ibnJubayr-pre-a1-final-4",
       "type": "multiple-choice",
-      "title": "What does Yusuf want?",
+      "title": "What is Ibn Jubayr’s message?",
       "instructions": "Choose the answer.",
-      "question": "What does Yusuf want?",
+      "question": "What is Ibn Jubayr’s message?",
       "options": [
-       "a diary",
-       "a ship",
-       "a map"
+       "Read, learn, and see the world!",
+       "Stay at home!",
+       "Do not write!"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: a diary.",
+      "explanation": "The answer: Read, learn, and see the world!.",
       "feedback": {
        "correct": "Yes!",
        "incorrect": "Read the story again."
@@ -565,27 +599,22 @@
       },
       "matchingPairs": [
        {
-        "left": "map",
-        "right": "A picture of countries, cities and seas."
+        "left": "points to",
+        "right": "Shows something with a finger."
        },
        {
-        "left": "ship",
-        "right": "A very big boat."
+        "left": "Ibn Battuta",
+        "right": "A famous traveler from Morocco."
        },
        {
-        "left": "lighthouse",
-        "right": "A tall tower with a light. It helps ships at night."
-       },
-       {
-        "left": "desert",
-        "right": "A very hot, dry place with sand."
+        "left": "adventures",
+        "right": "Exciting trips and new things you do."
        }
       ],
       "correctAnswer": {
-       "map": "A picture of countries, cities and seas.",
-       "ship": "A very big boat.",
-       "lighthouse": "A tall tower with a light. It helps ships at night.",
-       "desert": "A very hot, dry place with sand."
+       "points to": "Shows something with a finger.",
+       "Ibn Battuta": "A famous traveler from Morocco.",
+       "adventures": "Exciting trips and new things you do."
       },
       "explanation": "The meanings are in the Word Notes.",
       "feedback": {
@@ -602,27 +631,27 @@
       "sequencingItems": [
        {
         "id": "1",
-        "text": "Ibn Jubayr takes a small diary."
+        "text": "Grandma tells Zeynep about Al-Andalus."
        },
        {
         "id": "2",
-        "text": "There is a big storm at sea."
+        "text": "Ibn Jubayr gets on a big ship."
        },
        {
         "id": "3",
-        "text": "Ibn Jubayr sees a free hospital in Cairo."
+        "text": "Ibn Jubayr visits Alexandria and Cairo."
        },
        {
         "id": "4",
-        "text": "Ibn Jubayr does Hajj in Mecca."
+        "text": "Ibn Jubayr arrives in Mecca."
        },
        {
         "id": "5",
-        "text": "Ibn Jubayr sees the Great Mosque in Damascus."
+        "text": "Ibn Jubayr’s ship hits the ground near Sicily."
        },
        {
         "id": "6",
-        "text": "Ibn Jubayr comes home to Spain."
+        "text": "Ibn Jubayr turns his notebook into a book."
        }
       ],
       "correctAnswer": [

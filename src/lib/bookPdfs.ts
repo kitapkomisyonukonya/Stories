@@ -14,7 +14,7 @@ export type BookPdfKind = 'story' | 'story-only' | 'story-activities' | 'teacher
 export const STORY_PDF_KINDS = ['story', 'story-only', 'story-activities'] as const;
 
 const SLUGS: Record<string, string> = { ibnJubayr: 'ibn-jubayr', yunusEmre: 'yunus-emre' };
-/** Shown in English only, except Ibn Jubayr Pre-A1, which has Arabic PDFs too. */
+/** Shown in English only. */
 const ENGLISH_ONLY = new Set(['ibnJubayr']);
 
 /** A1 PDFs are built for these books (2026-11-09); other A1 editions have none yet. */
@@ -23,8 +23,8 @@ const A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', '
 /** Books whose PDFs exist for some levels only (Zero Waste: A1 and A2, 2026-11-25; Pre-A1, 2026-12-06; B1 and B2, 2026-12-10). */
 const PDF_LEVELS: Record<string, readonly string[]> = { zeroWaste: ['Pre-A1', 'A1', 'A2', 'B1', 'B2'] };
 
-/** Pre-A1 PDFs, English and Arabic (2026-12-06). */
-const PRE_A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', 'ibnJubayr', 'zeroWaste']);
+/** Pre-A1 PDFs, English and Arabic (2026-12-06). Ibn Jubayr's Pre-A1 has a new text (2026-12-21): no PDFs until they are rebuilt. */
+const PRE_A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', 'zeroWaste']);
 
 /** Hidden books have no printable PDFs yet. */
 export const hasBookPdfs = (storyId: string, level: string) => !isHiddenStory(storyId)
