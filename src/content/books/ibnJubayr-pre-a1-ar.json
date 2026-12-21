@@ -15,31 +15,27 @@
     "type": "story",
     "title": "Al-Andalus",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch1.jpeg?alt=media",
-    "content": "It is story time! Zeynep and Grandma are in the living room. They have got an old map and a big book.\n\nGrandma points to Spain on the map. “Look, Zeynep! This is Al-Andalus,” she says. “It is a wonderful place. It is also the home of a great traveler, Ibn Jubayr. Listen! I know you love travel stories!”\n\nZeynep looks at the map. “Ooh, I am ready, Grandma!” she says.\n\nGrandma smiles and starts her story:\n\n“Al-Andalus is the old name for Spain and Portugal. Muslims rule here for 800 years. Muslims, Christians, and Jews live, work, and study together. It is an amazing place because people do great things here!\n\n“There are big, beautiful cities: Córdoba, Granada, and Seville. There are lovely houses, nice gardens, and beautiful art.\n\n“People there write great books. They are very good at science, medicine and writing. Ibn Rushd and Ibn Tufayl are famous doctors and writers there.\n\n“And look here, near the sea! This city is Valencia. Our hero, Ibn Jubayr, is from Valencia. He loves books and travel!”",
+    "content": "It is story time! Zeynep and Grandma are in the living room. They have got an old map and a big book.\n\nGrandma points to Spain on the map. “Look, Zeynep! This is Al-Andalus,” she says. “It is a wonderful place. It is also the home of a great traveler, Ibn Jubayr. Listen! I know you love travel stories!”\n\nZeynep looks at the map. “Ooh, I am ready, Grandma!” she says.\n\nGrandma smiles and starts her story:\n\n“Al-Andalus is the old name for Spain. Muslims rule here for many years. All people live, work, and study together. It is an amazing place because people do great things here!\n\n“There are big, beautiful cities. There are lovely houses, nice gardens, and big libraries.\n\n“People there write great books. They are very good at science and writing. Many famous doctors and writers live there.\n\n“And look here, near the sea! This city is Valencia. Our hero, Ibn Jubayr, is from Valencia. He loves books and travel!”",
     "vocabulary": [
      {
       "word": "points to",
       "definition": "Shows something with a finger."
      },
      {
+      "word": "traveler",
+      "definition": "A person who goes to many places."
+     },
+     {
       "word": "travel stories",
       "definition": "Stories about trips to other places."
      },
      {
-      "word": "rule",
-      "definition": "Lead a country. They are the bosses there."
-     },
-     {
-      "word": "amazing",
-      "definition": "Very, very good; wonderful."
+      "word": "Spain",
+      "definition": "A country in Europe."
      },
      {
       "word": "science",
       "definition": "Learning about the world: plants, animals, stars and numbers."
-     },
-     {
-      "word": "medicine",
-      "definition": "The work of doctors: helping sick people."
      }
     ],
     "hotspots": [],
@@ -57,21 +53,21 @@
       "matchingPairs": [
        {
         "left": "Al-Andalus",
-        "right": "the old name for Spain and Portugal"
+        "right": "the old name for Spain"
        },
        {
         "left": "Valencia",
         "right": "Ibn Jubayr’s city"
        },
        {
-        "left": "Ibn Rushd",
-        "right": "a famous doctor and writer"
+        "left": "Zeynep",
+        "right": "loves travel stories"
        }
       ],
       "correctAnswer": {
-       "Al-Andalus": "the old name for Spain and Portugal",
+       "Al-Andalus": "the old name for Spain",
        "Valencia": "Ibn Jubayr’s city",
-       "Ibn Rushd": "a famous doctor and writer"
+       "Zeynep": "loves travel stories"
       },
       "explanation": "The answer is in Chapter 1.",
       "feedback": {
@@ -101,7 +97,7 @@
     "type": "story",
     "title": "A Big Dream",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch4.jpeg?alt=media",
-    "content": "Zeynep’s eyes shine. “Grandma, Ibn Battuta and Marco Polo are famous travelers. Is Ibn Jubayr a great traveler, too?” she asks.\n\n“Yes, he is!” says Grandma. “Ibn Jubayr is smart and brave. He works for the king of Granada, but he has got a big dream. He wants to go to Mecca for Hajj. He wants to see the world, too!\n\n“It is the year 1183. He packs his bag and starts his long trip. He takes a thick notebook with him. Every day, he writes about the new cities and people.\n\n“First, he gets on a big ship. The sea is wild! There are scary storms, and the waves are huge. But Ibn Jubayr is safe.",
+    "content": "Zeynep’s eyes shine. “Grandma, Ibn Battuta and Marco Polo are famous travelers. Is Ibn Jubayr a great traveler, too?” she asks.\n\n“Yes, he is!” says Grandma. “Ibn Jubayr is clever and brave. He works for the king of Granada, but he has got a big dream. He wants to go to Mecca for Hajj. He wants to see the world, too!\n\n“It is the year 1183. He packs his bag and starts his long trip. He takes a thick notebook with him. Every day, he writes about the new cities and people.\n\n“First, he gets on a big ship. The sea is wild! There are scary storms, and the waves are very big. But Ibn Jubayr is safe.",
     "vocabulary": [
      {
       "word": "Ibn Battuta",
@@ -110,6 +106,14 @@
      {
       "word": "Marco Polo",
       "definition": "A famous traveler from Venice, in Italy."
+     },
+     {
+      "word": "brave",
+      "definition": "Not afraid."
+     },
+     {
+      "word": "packs",
+      "definition": "Puts things in a bag for a trip."
      },
      {
       "word": "thick",
@@ -121,7 +125,11 @@
      },
      {
       "word": "wild",
-      "definition": "Not calm. Very strong and scary."
+      "definition": "Not calm. Very strong."
+     },
+     {
+      "word": "scary",
+      "definition": "It makes you afraid."
      }
     ],
     "hotspots": [],
@@ -184,8 +192,13 @@
     "type": "story",
     "title": "In Egypt",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch5.jpeg?alt=media",
-    "content": "“He arrives in Egypt. Egypt is a country with big, old cities. First, he visits Alexandria. There is a very big lighthouse here. It is super tall! Then, he goes to Cairo. In Cairo, he sees the big pyramids. The ruler of Egypt, Sultan Saladin, is very kind. He helps poor people and makes free hospitals and schools.”",
-    "vocabulary": [],
+    "content": "“He goes to Egypt. Egypt is a big, old country. First, he visits a very big lighthouse there. It is super tall! Then, he sees the big pyramids. Sultan Saladin is the king of Egypt. He is very kind. He always helps people. He builds hospitals and schools.”",
+    "vocabulary": [
+     {
+      "word": "lighthouse",
+      "definition": "A tall tower with a light. It helps ships at night."
+     }
+    ],
     "hotspots": [],
     "exercises": [
      {
@@ -193,11 +206,11 @@
       "title": "In Egypt",
       "type": "multiple-choice",
       "instructions": "Choose the answer.",
-      "question": "Who is the ruler of Egypt?",
+      "question": "What does Saladin build?",
       "options": [
-       "Sultan Saladin",
-       "Ibn Rushd",
-       "Marco Polo"
+       "hospitals and schools",
+       "ships",
+       "pyramids"
       ],
       "correctAnswer": 0,
       "explanation": "The answer is in Chapter 3.",
@@ -210,17 +223,17 @@
     "languageFocusExercises": [],
     "beforeYouRead": {
      "kind": "guess",
-     "question": "Guess: What does Ibn Jubayr see in Cairo?",
+     "question": "Guess: What does Ibn Jubayr see in Egypt?",
      "options": [
       "the big pyramids",
-      "a big ship",
+      "a big desert",
       "big tents"
      ],
      "answer": 0,
-     "quote": "In Cairo, he sees the big pyramids."
+     "quote": "Then, he sees the big pyramids."
     },
     "iCan": [
-     "I can say: Saladin helps poor people."
+     "I can say: Saladin helps people."
     ]
    },
    {
@@ -228,8 +241,37 @@
     "type": "story",
     "title": "To Mecca",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch7.jpeg?alt=media",
-    "content": "Grandma moves her finger across the map to the desert.\n\n“Then, he goes across the hot desert. He is with a big group of camels and people. There are big, beautiful tents here. They are like moving palaces!\n\n“Finally, he arrives in Mecca. Mecca is a city between mountains. Thousands of people come here from all over the world! Mecca is small, but there is a place for everyone. It is a big wonder! They pray at the Ka’ba together. Ibn Jubayr is very happy.",
-    "vocabulary": [],
+    "content": "Grandma moves her finger across the map to the desert.\n\n“Then, he goes across the hot desert. He is with a big group of camels and people. There are big, beautiful tents here. They are like moving palaces!\n\n“Finally, he arrives in Mecca. Mecca is a city between mountains. Thousands of people come here from all over the world! Mecca is small, but there is a place for everyone. It is wonderful! They pray at the Ka’ba together. Ibn Jubayr is very happy.",
+    "vocabulary": [
+     {
+      "word": "finger",
+      "definition": "You have got five on each hand."
+     },
+     {
+      "word": "desert",
+      "definition": "A very hot, dry place with sand."
+     },
+     {
+      "word": "tents",
+      "definition": "Small houses of cloth. People sleep in them outside."
+     },
+     {
+      "word": "palaces",
+      "definition": "Very big, beautiful houses of kings."
+     },
+     {
+      "word": "Finally",
+      "definition": "At the end; after a long time."
+     },
+     {
+      "word": "arrives in",
+      "definition": "Comes to a place."
+     },
+     {
+      "word": "pray",
+      "definition": "Talk to Allah."
+     }
+    ],
     "hotspots": [],
     "exercises": [
      {
@@ -290,8 +332,17 @@
     "type": "story",
     "title": "The Way Home",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch11.jpeg?alt=media",
-    "content": "“After Mecca, he visits Medina, Baghdad, and Damascus. There are lovely mosques and friendly people in every city.\n\n“On his way home, there is another big storm on the sea. His ship hits the ground near Sicily! It is very scary, but a kind king helps them. Finally, it is the year 1185! Ibn Jubayr arrives back home in Spain. He is safe and thankful.”",
-    "vocabulary": [],
+    "content": "“After Mecca, he visits many big cities. There are lovely mosques and many friendly people in every city.\n\n“On his way home, there is another big storm on the sea. His ship hits the ground near an island! It is very scary, but a kind king helps them. Finally, it is the year 1185! Ibn Jubayr arrives back home in Spain. He is safe and happy.”",
+    "vocabulary": [
+     {
+      "word": "hits",
+      "definition": "Touches something very hard."
+     },
+     {
+      "word": "island",
+      "definition": "Land with water all around it."
+     }
+    ],
     "hotspots": [],
     "exercises": [
      {
@@ -303,11 +354,11 @@
       "sequencingItems": [
        {
         "id": "1",
-        "text": "Ibn Jubayr visits Medina, Baghdad, and Damascus."
+        "text": "Ibn Jubayr visits many big cities."
        },
        {
         "id": "2",
-        "text": "The ship hits the ground near Sicily."
+        "text": "The ship hits the ground near an island."
        },
        {
         "id": "3",
@@ -331,15 +382,15 @@
      "kind": "guess",
      "question": "Guess: Where does the ship hit the ground?",
      "options": [
-      "near Sicily",
+      "near an island",
       "near Egypt",
       "near Valencia"
      ],
      "answer": 0,
-     "quote": "His ship hits the ground near Sicily!"
+     "quote": "His ship hits the ground near an island!"
     },
     "iCan": [
-     "I can say: Ibn Jubayr is safe and thankful."
+     "I can say: Ibn Jubayr is safe and happy."
     ]
    },
    {
@@ -347,8 +398,12 @@
     "type": "story",
     "title": "A Famous Book",
     "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/andulus%2Fa2%2Fimages%2Fandulus_a2_ch13.jpeg?alt=media",
-    "content": "Grandma points to the big book on the table. “Ibn Jubayr turns his notebook into a famous book. Its name is Rihla. It means ‘Journey’. Today, people all around the world read his story.\n\n“He has got one message for you: ‘Read, learn, and see the world!’”\n\nZeynep smiles and hugs Grandma. “Ibn Jubayr is amazing! I want a notebook for my adventures, too!”\n\nGrandma laughs. “Let’s get you one right now, my little traveler!”",
+    "content": "Grandma points to the big book on the table. “He has got many notes in his thick notebook. He reads them. Then, he writes this famous book! Its name is Rihla. It means ‘Journey.’ Today, people all around the world read his story.\n\n“He has got one message for you: ‘Read, learn, and see the world!’”\n\nZeynep smiles and hugs Grandma. “Ibn Jubayr is amazing! I want a notebook for my adventures, too!”\n\nGrandma laughs. “Let’s get a notebook for you right now, my little traveler!”",
     "vocabulary": [
+     {
+      "word": "hugs",
+      "definition": "Puts the arms around someone with love."
+     },
      {
       "word": "adventures",
       "definition": "Exciting trips and new things you do."
@@ -356,6 +411,10 @@
      {
       "word": "laughs",
       "definition": "Makes a happy sound. Something is funny."
+     },
+     {
+      "word": "right now",
+      "definition": "At this time; now."
      }
     ],
     "hotspots": [],
@@ -411,6 +470,14 @@
       "storyExample": "Grandma points to Spain on the map."
      },
      {
+      "word": "traveler",
+      "definition": "A person who goes to many places.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "Al-Andalus",
+      "storyExample": "It is also the home of a great traveler, Ibn Jubayr."
+     },
+     {
       "word": "travel stories",
       "definition": "Stories about trips to other places.",
       "level": "Pre-A1",
@@ -419,20 +486,12 @@
       "storyExample": "I know you love travel stories!”"
      },
      {
-      "word": "rule",
-      "definition": "Lead a country. They are the bosses there.",
+      "word": "Spain",
+      "definition": "A country in Europe.",
       "level": "Pre-A1",
       "chapter": 1,
       "chapterTitle": "Al-Andalus",
-      "storyExample": "Muslims rule here for 800 years."
-     },
-     {
-      "word": "amazing",
-      "definition": "Very, very good; wonderful.",
-      "level": "Pre-A1",
-      "chapter": 1,
-      "chapterTitle": "Al-Andalus",
-      "storyExample": "It is an amazing place because people do great things here!"
+      "storyExample": "Grandma points to Spain on the map."
      },
      {
       "word": "science",
@@ -440,15 +499,7 @@
       "level": "Pre-A1",
       "chapter": 1,
       "chapterTitle": "Al-Andalus",
-      "storyExample": "They are very good at science, medicine and writing."
-     },
-     {
-      "word": "medicine",
-      "definition": "The work of doctors: helping sick people.",
-      "level": "Pre-A1",
-      "chapter": 1,
-      "chapterTitle": "Al-Andalus",
-      "storyExample": "They are very good at science, medicine and writing."
+      "storyExample": "They are very good at science and writing."
      },
      {
       "word": "Ibn Battuta",
@@ -465,6 +516,22 @@
       "chapter": 2,
       "chapterTitle": "A Big Dream",
       "storyExample": "“Grandma, Ibn Battuta and Marco Polo are famous travelers."
+     },
+     {
+      "word": "brave",
+      "definition": "Not afraid.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "A Big Dream",
+      "storyExample": "“Ibn Jubayr is clever and brave."
+     },
+     {
+      "word": "packs",
+      "definition": "Puts things in a bag for a trip.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "A Big Dream",
+      "storyExample": "He packs his bag and starts his long trip."
      },
      {
       "word": "thick",
@@ -484,11 +551,107 @@
      },
      {
       "word": "wild",
-      "definition": "Not calm. Very strong and scary.",
+      "definition": "Not calm. Very strong.",
       "level": "Pre-A1",
       "chapter": 2,
       "chapterTitle": "A Big Dream",
       "storyExample": "The sea is wild!"
+     },
+     {
+      "word": "scary",
+      "definition": "It makes you afraid.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "A Big Dream",
+      "storyExample": "There are scary storms, and the waves are very big."
+     },
+     {
+      "word": "lighthouse",
+      "definition": "A tall tower with a light. It helps ships at night.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "In Egypt",
+      "storyExample": "First, he visits a very big lighthouse there."
+     },
+     {
+      "word": "finger",
+      "definition": "You have got five on each hand.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "To Mecca",
+      "storyExample": "Grandma moves her finger across the map to the desert."
+     },
+     {
+      "word": "desert",
+      "definition": "A very hot, dry place with sand.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "To Mecca",
+      "storyExample": "Grandma moves her finger across the map to the desert."
+     },
+     {
+      "word": "tents",
+      "definition": "Small houses of cloth. People sleep in them outside.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "To Mecca",
+      "storyExample": "There are big, beautiful tents here."
+     },
+     {
+      "word": "palaces",
+      "definition": "Very big, beautiful houses of kings.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "To Mecca",
+      "storyExample": "They are like moving palaces!"
+     },
+     {
+      "word": "Finally",
+      "definition": "At the end; after a long time.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "To Mecca",
+      "storyExample": "“Finally, he arrives in Mecca."
+     },
+     {
+      "word": "arrives in",
+      "definition": "Comes to a place.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "To Mecca",
+      "storyExample": "“Finally, he arrives in Mecca."
+     },
+     {
+      "word": "pray",
+      "definition": "Talk to Allah.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "To Mecca",
+      "storyExample": "They pray at the Ka’ba together."
+     },
+     {
+      "word": "hits",
+      "definition": "Touches something very hard.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "The Way Home",
+      "storyExample": "His ship hits the ground near an island!"
+     },
+     {
+      "word": "island",
+      "definition": "Land with water all around it.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "The Way Home",
+      "storyExample": "His ship hits the ground near an island!"
+     },
+     {
+      "word": "hugs",
+      "definition": "Puts the arms around someone with love.",
+      "level": "Pre-A1",
+      "chapter": 6,
+      "chapterTitle": "A Famous Book",
+      "storyExample": "Zeynep smiles and hugs Grandma."
      },
      {
       "word": "adventures",
@@ -505,6 +668,14 @@
       "chapter": 6,
       "chapterTitle": "A Famous Book",
       "storyExample": "Grandma laughs."
+     },
+     {
+      "word": "right now",
+      "definition": "At this time; now.",
+      "level": "Pre-A1",
+      "chapter": 6,
+      "chapterTitle": "A Famous Book",
+      "storyExample": "“Let’s get a notebook for you right now, my little traveler!”"
      }
     ]
    },
@@ -541,7 +712,7 @@
       "question": "Where is Ibn Jubayr from?",
       "options": [
        "Valencia",
-       "Cairo",
+       "Egypt",
        "Mecca"
       ],
       "correctAnswer": 0,
@@ -554,16 +725,16 @@
      {
       "id": "ibnJubayr-pre-a1-final-3",
       "type": "multiple-choice",
-      "title": "What is in Alexandria?",
+      "title": "Who is the king of Egypt?",
       "instructions": "Choose the answer.",
-      "question": "What is in Alexandria?",
+      "question": "Who is the king of Egypt?",
       "options": [
-       "a very big lighthouse",
-       "the big pyramids",
-       "the Ka’ba"
+       "Sultan Saladin",
+       "Marco Polo",
+       "Ibn Battuta"
       ],
       "correctAnswer": 0,
-      "explanation": "The answer: a very big lighthouse.",
+      "explanation": "The answer: Sultan Saladin.",
       "feedback": {
        "correct": "Yes!",
        "incorrect": "Read the story again."
@@ -607,14 +778,19 @@
         "right": "A famous traveler from Morocco."
        },
        {
-        "left": "adventures",
-        "right": "Exciting trips and new things you do."
+        "left": "lighthouse",
+        "right": "A tall tower with a light. It helps ships at night."
+       },
+       {
+        "left": "finger",
+        "right": "You have got five on each hand."
        }
       ],
       "correctAnswer": {
        "points to": "Shows something with a finger.",
        "Ibn Battuta": "A famous traveler from Morocco.",
-       "adventures": "Exciting trips and new things you do."
+       "lighthouse": "A tall tower with a light. It helps ships at night.",
+       "finger": "You have got five on each hand."
       },
       "explanation": "The meanings are in the Word Notes.",
       "feedback": {
@@ -639,7 +815,7 @@
        },
        {
         "id": "3",
-        "text": "Ibn Jubayr visits Alexandria and Cairo."
+        "text": "Ibn Jubayr sees the big pyramids."
        },
        {
         "id": "4",
@@ -647,11 +823,11 @@
        },
        {
         "id": "5",
-        "text": "Ibn Jubayr’s ship hits the ground near Sicily."
+        "text": "Ibn Jubayr’s ship hits the ground near an island."
        },
        {
         "id": "6",
-        "text": "Ibn Jubayr turns his notebook into a book."
+        "text": "Ibn Jubayr writes a famous book."
        }
       ],
       "correctAnswer": [
