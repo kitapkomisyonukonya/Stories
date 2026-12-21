@@ -23,8 +23,8 @@ const A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', '
 /** Books whose PDFs exist for some levels only (Zero Waste: A1 and A2, 2026-11-25; Pre-A1, 2026-12-06; B1 and B2, 2026-12-10). */
 const PDF_LEVELS: Record<string, readonly string[]> = { zeroWaste: ['Pre-A1', 'A1', 'A2', 'B1', 'B2'] };
 
-/** Pre-A1 PDFs, English and Arabic (2026-12-06). Ibn Jubayr's Pre-A1 got a new text 2026-12-21: English PDFs rebuilt, Arabic waits for its new text. */
-const PRE_A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', 'ibnJubayr', 'zeroWaste']);
+/** Pre-A1 PDFs, English and Arabic (2026-12-06). Ibn Jubayr's Pre-A1 got a simplified text 2026-12-21 (after its PDFs were built): off until the next batch rebuild. */
+const PRE_A1_PDF_BOOKS = new Set(['adam', 'ibrahim', 'musa', 'mecca', 'yunusEmre', 'zeroWaste']);
 
 /** Hidden books have no printable PDFs yet. */
 export const hasBookPdfs = (storyId: string, level: string) => !isHiddenStory(storyId)
