@@ -1,0 +1,683 @@
+{
+ "schema": 1,
+ "storyId": "nuh",
+ "level": "Pre-A1",
+ "language": "ar",
+ "collection": "prophets",
+ "book": {
+  "id": "nuh-pre-a1-ar",
+  "title": "Prophet Noah (pbuh)",
+  "level": "Pre-A1",
+  "baseFontSize": 12,
+  "pages": [
+   {
+    "id": 1,
+    "type": "story",
+    "title": "A Rainy Day",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/nuh%2Fa2%2Fimages%2Fnuh_a2_ch1.jpeg?alt=media&token=f1e95805-3128-4c6d-8ba1-de8ea75eff0f",
+    "content": "It is a rainy day. Zeynep and Grandma sit by the big window in the living room. They watch the rain fall from the dark sky.\n\nZeynep looks at the big raindrops on the window. “Grandma, look at all this water!” she says.\n\nGrandma smiles. “Yes, Zeynep! Allah sends the rain. When I see heavy rain, I think of Prophet Noah!”\n\nZeynep looks at Grandma with bright eyes. “Ooh, Prophet Noah! I know he has got a big ship! Please tell me about him, Grandma!” she says.",
+    "vocabulary": [
+     {
+      "word": "rain",
+      "definition": "Water from the sky."
+     },
+     {
+      "word": "fall",
+      "definition": "Come down."
+     },
+     {
+      "word": "raindrops",
+      "definition": "Small bits of rain water."
+     },
+     {
+      "word": "sends",
+      "definition": "Makes something go to a place."
+     },
+     {
+      "word": "ship",
+      "definition": "A very big boat."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "nuh-pre-a1-quick-1",
+      "title": "A Rainy Day",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "It is a rainy day.",
+         "Allah sends the rain."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "Zeynep and Grandma are in the garden."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "It is a rainy day.",
+        "Allah sends the rain."
+       ],
+       "False": [
+        "Zeynep and Grandma are in the garden."
+       ]
+      },
+      "explanation": "The answer is in Chapter 1.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What do Zeynep and Grandma watch?",
+     "options": [
+      "the rain",
+      "a film",
+      "the birds"
+     ],
+     "answer": 0,
+     "quote": "They watch the rain fall from the dark sky."
+    },
+    "iCan": [
+     "I can say: Allah sends the rain."
+    ]
+   },
+   {
+    "id": 2,
+    "type": "story",
+    "title": "Stone Statues",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/nuh%2Fa2%2Fimages%2Fnuh_a2_ch2.jpeg?alt=media&token=11d9c194-4e92-4803-b80d-195fa82da0eb",
+    "content": "Grandma hugs Zeynep and begins:\n\n“Long ago, after Prophet Adam, people pray to Allah. At that time, there are five very good men. People love them very much. Later, these five good men die. People miss them, so they make stone statues of them.\n\n“After many years, people forget Allah. They start to pray to these stone statues! This is very wrong!",
+    "vocabulary": [
+     {
+      "word": "pray to",
+      "definition": "Talk to Allah and ask for help."
+     },
+     {
+      "word": "die",
+      "definition": "Stop living."
+     },
+     {
+      "word": "miss",
+      "definition": "Feel sad because someone is not here."
+     },
+     {
+      "word": "statues",
+      "definition": "People made of stone."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "nuh-pre-a1-quick-2",
+      "title": "Stone Statues",
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "Five good men die."
+       },
+       {
+        "id": "2",
+        "text": "People make stone statues of the five men."
+       },
+       {
+        "id": "3",
+        "text": "People start to pray to the statues."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
+      "explanation": "The answer is in Chapter 2.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What do the people make?",
+     "options": [
+      "stone statues",
+      "a big ship",
+      "a garden"
+     ],
+     "answer": 0,
+     "quote": "so they make stone statues of them"
+    },
+    "iCan": [
+     "I can say: People forget Allah."
+    ]
+   },
+   {
+    "id": 3,
+    "type": "story",
+    "title": "Noah Talks to His People",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/nuh%2Fa2%2Fimages%2Fnuh_a2_ch4.jpeg?alt=media&token=70a3dea5-b7a5-4736-b436-87f05327f7ca",
+    "content": "“So, Allah sends Prophet Noah to them. Noah is kind, honest, and very patient. He tells them: ‘O my people! Pray only to Allah! Do not pray to statues.’\n\n“Some poor people listen and believe him. But the rich men are proud. They laugh at Noah. Noah talks to his people day and night for 950 years! They put their fingers in their ears and do not listen.",
+    "vocabulary": [
+     {
+      "word": "patient",
+      "definition": "A patient person can wait and does not get angry."
+     },
+     {
+      "word": "proud",
+      "definition": "A proud person thinks, “I am better than you.”"
+     },
+     {
+      "word": "laugh",
+      "definition": "Laugh at someone: it is not kind."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "nuh-pre-a1-quick-3",
+      "title": "Noah Talks to His People",
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who?",
+       "right": "What?"
+      },
+      "matchingPairs": [
+       {
+        "left": "Noah",
+        "right": "talks day and night"
+       },
+       {
+        "left": "Some poor people",
+        "right": "listen and believe"
+       },
+       {
+        "left": "The rich men",
+        "right": "laugh at Noah"
+       }
+      ],
+      "correctAnswer": {
+       "Noah": "talks day and night",
+       "Some poor people": "listen and believe",
+       "The rich men": "laugh at Noah"
+      },
+      "explanation": "The answer is in Chapter 3.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: Do the rich men listen to Noah?",
+     "options": [
+      "No, they don’t.",
+      "Yes, they do.",
+      "There are no rich men."
+     ],
+     "answer": 0,
+     "quote": "They put their fingers in their ears and do not listen."
+    },
+    "iCan": [
+     "I can say: Pray only to Allah."
+    ]
+   },
+   {
+    "id": 4,
+    "type": "story",
+    "title": "A Big Ship",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/nuh%2Fa2%2Fimages%2Fnuh_a2_ch5.jpeg?alt=media&token=f417d545-792c-4a4c-bb0d-9f84a96acd2e",
+    "content": "“In the end, Allah says to Noah: ‘Make a very big ship!’\n\n“So, Noah and his friends work hard. They use wood and nails. They build a big ship on dry land, far from the sea! People see the ship and laugh: ‘Look! A ship, and there is no sea here!’ But Noah listens to Allah and works hard.\n\n“Then, the ship is ready. A lot of rain comes from the sky. Water comes up from the land, too! Now, there is water all around.\n\n“Allah says, ‘Go into the ship!’ Noah, his friends, and animals, two by two, go inside.",
+    "vocabulary": [
+     {
+      "word": "far from",
+      "definition": "Not near."
+     },
+     {
+      "word": "comes from",
+      "definition": "Starts in a place and comes here."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "nuh-pre-a1-quick-4",
+      "title": "A Big Ship",
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What do Noah and his friends use?",
+      "options": [
+       "wood and nails",
+       "stones and sand",
+       "paper and glass"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer is in Chapter 4.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What does Noah build?",
+     "options": [
+      "a big ship",
+      "a small house",
+      "a school"
+     ],
+     "answer": 0,
+     "quote": "They build a big ship on dry land"
+    },
+    "iCan": [
+     "I can say: Noah builds a big ship."
+    ]
+   },
+   {
+    "id": 5,
+    "type": "story",
+    "title": "Mount Judi",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/nuh%2Fa2%2Fimages%2Fnuh_a2_ch6.jpeg?alt=media&token=3655c718-d7a5-4477-82fb-f727415c89c8",
+    "content": "“Noah’s wife and one son do not go into the ship. Noah sees his son outside and calls, ‘My son, come with us!’\n\n“His son says, ‘No! I can go up a high mountain. The water cannot come there!’\n\n“Noah says, ‘Today, only Allah can help us!’ Then a big wave comes, and the son is gone.\n\n“Later, Allah says: ‘O earth, take your water back! O sky, stop!’ The rain stops, and the water goes down. The ship stops on Mount Judi.\n\n“Noah opens the door. All the animals and birds go out. Noah and his friends come out, too. Noah puts his head on the ground and thanks Allah.”\n\nOutside, the rain stops, and the sun shines. Zeynep smiles. “Prophet Noah is so patient and brave! He always listens to Allah.”\n\nGrandma kisses Zeynep’s head. “Yes, my dear. Allah is always with good and patient people!”",
+    "vocabulary": [
+     {
+      "word": "outside",
+      "definition": "Not in the ship."
+     },
+     {
+      "word": "Mount Judi",
+      "definition": "The name of a mountain."
+     },
+     {
+      "word": "kisses",
+      "definition": "Touches with her mouth to show love."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "nuh-pre-a1-quick-5",
+      "title": "Mount Judi",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "The rain stops.",
+         "Noah thanks Allah."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "Noah’s son goes into the ship."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "The rain stops.",
+        "Noah thanks Allah."
+       ],
+       "False": [
+        "Noah’s son goes into the ship."
+       ]
+      },
+      "explanation": "The answer is in Chapter 5.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: Where does the ship stop?",
+     "options": [
+      "on a mountain",
+      "in a city",
+      "near a school"
+     ],
+     "answer": 0,
+     "quote": "The ship stops on Mount Judi."
+    },
+    "iCan": [
+     "I can say: Noah thanks Allah."
+    ]
+   },
+   {
+    "id": 6,
+    "type": "glossary",
+    "title": "Master Glossary",
+    "content": "All the words of the story in one place.",
+    "image": "",
+    "vocabulary": [
+     {
+      "word": "rain",
+      "definition": "Water from the sky.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "A Rainy Day",
+      "storyExample": "They watch the rain fall from the dark sky."
+     },
+     {
+      "word": "fall",
+      "definition": "Come down.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "A Rainy Day",
+      "storyExample": "They watch the rain fall from the dark sky."
+     },
+     {
+      "word": "raindrops",
+      "definition": "Small bits of rain water.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "A Rainy Day",
+      "storyExample": "Zeynep looks at the big raindrops on the window."
+     },
+     {
+      "word": "sends",
+      "definition": "Makes something go to a place.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "A Rainy Day",
+      "storyExample": "Allah sends the rain."
+     },
+     {
+      "word": "ship",
+      "definition": "A very big boat.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "A Rainy Day",
+      "storyExample": "I know he has got a big ship!"
+     },
+     {
+      "word": "pray to",
+      "definition": "Talk to Allah and ask for help.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "Stone Statues",
+      "storyExample": "Grandma hugs Zeynep and begins: “Long ago, after Prophet Adam, people pray to Allah."
+     },
+     {
+      "word": "die",
+      "definition": "Stop living.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "Stone Statues",
+      "storyExample": "Later, these five good men die."
+     },
+     {
+      "word": "miss",
+      "definition": "Feel sad because someone is not here.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "Stone Statues",
+      "storyExample": "People miss them, so they make stone statues of them."
+     },
+     {
+      "word": "statues",
+      "definition": "People made of stone.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "Stone Statues",
+      "storyExample": "People miss them, so they make stone statues of them."
+     },
+     {
+      "word": "patient",
+      "definition": "A patient person can wait and does not get angry.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Noah Talks to His People",
+      "storyExample": "Noah is kind, honest, and very patient."
+     },
+     {
+      "word": "proud",
+      "definition": "A proud person thinks, “I am better than you.”",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Noah Talks to His People",
+      "storyExample": "But the rich men are proud."
+     },
+     {
+      "word": "laugh",
+      "definition": "Laugh at someone: it is not kind.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Noah Talks to His People",
+      "storyExample": "They laugh at Noah."
+     },
+     {
+      "word": "far from",
+      "definition": "Not near.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "A Big Ship",
+      "storyExample": "They build a big ship on dry land, far from the sea!"
+     },
+     {
+      "word": "comes from",
+      "definition": "Starts in a place and comes here.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "A Big Ship",
+      "storyExample": "A lot of rain comes from the sky."
+     },
+     {
+      "word": "outside",
+      "definition": "Not in the ship.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "Mount Judi",
+      "storyExample": "Noah sees his son outside and calls, ‘My son, come with us!’"
+     },
+     {
+      "word": "Mount Judi",
+      "definition": "The name of a mountain.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "Mount Judi",
+      "storyExample": "The ship stops on Mount Judi."
+     },
+     {
+      "word": "kisses",
+      "definition": "Touches with her mouth to show love.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "Mount Judi",
+      "storyExample": "Grandma kisses Zeynep’s head."
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "type": "final-challenge",
+    "title": "Final Challenge",
+    "content": "Answer the questions.",
+    "image": "",
+    "exercises": [
+     {
+      "id": "nuh-pre-a1-final-1",
+      "type": "multiple-choice",
+      "title": "Who sends Prophet Noah to the people?",
+      "instructions": "Choose the answer.",
+      "question": "Who sends Prophet Noah to the people?",
+      "options": [
+       "Allah",
+       "the rich men",
+       "Grandma"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: Allah.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "nuh-pre-a1-final-2",
+      "type": "multiple-choice",
+      "title": "How many years does Noah talk to his people?",
+      "instructions": "Choose the answer.",
+      "question": "How many years does Noah talk to his people?",
+      "options": [
+       "950",
+       "9",
+       "50"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: 950.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "nuh-pre-a1-final-3",
+      "type": "multiple-choice",
+      "title": "Who goes into the ship?",
+      "instructions": "Choose the answer.",
+      "question": "Who goes into the ship?",
+      "options": [
+       "Noah, his friends, and animals",
+       "the rich men",
+       "Noah’s wife and one son"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: Noah, his friends, and animals.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "nuh-pre-a1-final-4",
+      "type": "multiple-choice",
+      "title": "Where does the ship stop?",
+      "instructions": "Choose the answer.",
+      "question": "Where does the ship stop?",
+      "options": [
+       "on Mount Judi",
+       "in Konya",
+       "in Egypt"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: on Mount Judi.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "nuh-pre-a1-final-words",
+      "type": "matching",
+      "title": "Words",
+      "instructions": "Match the word and the meaning.",
+      "question": "What does it mean?",
+      "matchingHeadings": {
+       "left": "Word",
+       "right": "Meaning"
+      },
+      "matchingPairs": [
+       {
+        "left": "rain",
+        "right": "Water from the sky."
+       },
+       {
+        "left": "pray to",
+        "right": "Talk to Allah and ask for help."
+       },
+       {
+        "left": "patient",
+        "right": "A patient person can wait and does not get angry."
+       },
+       {
+        "left": "far from",
+        "right": "Not near."
+       }
+      ],
+      "correctAnswer": {
+       "rain": "Water from the sky.",
+       "pray to": "Talk to Allah and ask for help.",
+       "patient": "A patient person can wait and does not get angry.",
+       "far from": "Not near."
+      },
+      "explanation": "The meanings are in the Word Notes.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Look at the Master Glossary."
+      }
+     },
+     {
+      "id": "nuh-pre-a1-final-order",
+      "type": "sequencing",
+      "title": "The Story",
+      "instructions": "Put the story in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "Zeynep and Grandma watch the rain."
+       },
+       {
+        "id": "2",
+        "text": "People make stone statues."
+       },
+       {
+        "id": "3",
+        "text": "Noah talks to his people for 950 years."
+       },
+       {
+        "id": "4",
+        "text": "Noah and his friends build a big ship."
+       },
+       {
+        "id": "5",
+        "text": "The ship stops on Mount Judi."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "explanation": "This is the order of the chapters.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Look at the chapters again."
+      }
+     }
+    ]
+   }
+  ],
+  "teacherGuide": [],
+  "selfStudyGuide": []
+ }
+}

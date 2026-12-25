@@ -1,0 +1,731 @@
+{
+ "schema": 1,
+ "storyId": "ahilik",
+ "level": "Pre-A1",
+ "language": "en",
+ "collection": "turkish",
+ "book": {
+  "id": "ahilik-pre-a1",
+  "title": "A Secret in the Old Bazaar",
+  "level": "Pre-A1",
+  "baseFontSize": 12,
+  "pages": [
+   {
+    "id": 1,
+    "type": "story",
+    "title": "The Old Bazaar",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/ahilik%2Fa2%2Fimages%2Fahilik_a2_ch1.jpeg?alt=media&token=ed59d0a4-d16a-458a-9305-25b65f884c82",
+    "content": "It is a sunny day. Zeynep and her Grandma walk to the Bedesten Bazaar in Konya. This market is 500 years old! The market is busy and colorful. People buy gifts, clothes, and shoes.\n\nIn the middle of the market, they see a big poster. There is a picture of shoes on a roof! Zeynep points and asks, “Grandma, look at that picture! Why are the shoes on the roof?”\n\nGrandma smiles. “That is a story from long ago, Zeynep. Come, let’s walk and talk.”",
+    "vocabulary": [
+     {
+      "word": "gifts",
+      "definition": "Things you give to people you love."
+     },
+     {
+      "word": "poster",
+      "definition": "A big picture on a wall."
+     },
+     {
+      "word": "roof",
+      "definition": "The top of a house or a shop."
+     },
+     {
+      "word": "points",
+      "definition": "Shows something with a finger."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "ahilik-pre-a1-quick-1",
+      "title": "The Old Bazaar",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "The market is in Konya.",
+         "The market is busy and colorful."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "Zeynep walks to the market with her teacher."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "The market is in Konya.",
+        "The market is busy and colorful."
+       ],
+       "False": [
+        "Zeynep walks to the market with her teacher."
+       ]
+      },
+      "explanation": "The answer is in Chapter 1.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What is on the roof in the picture?",
+     "options": [
+      "shoes",
+      "a cat",
+      "cups"
+     ],
+     "answer": 0,
+     "quote": "There is a picture of shoes on a roof!"
+    },
+    "iCan": [
+     "I can say: The shoes are on the roof."
+    ]
+   },
+   {
+    "id": 2,
+    "type": "story",
+    "title": "The Ahîs",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/ahilik%2Fa2%2Fimages%2Fahilik_a2_ch3.jpeg?alt=media&token=d4368dbf-f33e-47d8-bd3f-94d79e5de82a",
+    "content": "“Long ago, there is a group of people in this market,” says Grandma. “They are the Ahîs. They are shopkeepers and workers in Anatolia. They work in shops. In the shops, a clever Master teaches a young learner a job. They are good workers and kind people. They are always honest. They share food and help poor people. The group has got a leader. The Ahî Leader visits the shops and checks the work.\n\n“In the evening, they meet at Ahî houses. These houses are schools, too. There, young learners learn good habits and help others. A Learner cannot open a shop alone. First, the Master says, ‘You are ready!’”",
+    "vocabulary": [
+     {
+      "word": "Ahîs",
+      "definition": "A group of good workers in old Anatolia."
+     },
+     {
+      "word": "Master",
+      "definition": "A very good worker. He teaches the job to others."
+     },
+     {
+      "word": "honest",
+      "definition": "An honest person does not lie."
+     },
+     {
+      "word": "share",
+      "definition": "Give some of your things to others."
+     },
+     {
+      "word": "checks",
+      "definition": "Looks carefully: is it good or bad?"
+     },
+     {
+      "word": "habits",
+      "definition": "Things you do every day."
+     },
+     {
+      "word": "others",
+      "definition": "Other people."
+     },
+     {
+      "word": "ready",
+      "definition": "You can start now."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "ahilik-pre-a1-quick-2",
+      "title": "The Ahîs",
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who or what?",
+       "right": "What do you know?"
+      },
+      "matchingPairs": [
+       {
+        "left": "The Master",
+        "right": "teaches a job"
+       },
+       {
+        "left": "The Ahî Leader",
+        "right": "checks the work"
+       },
+       {
+        "left": "Ahî houses",
+        "right": "are schools, too"
+       }
+      ],
+      "correctAnswer": {
+       "The Master": "teaches a job",
+       "The Ahî Leader": "checks the work",
+       "Ahî houses": "are schools, too"
+      },
+      "explanation": "The answer is in Chapter 2.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: Who teaches the young learners?",
+     "options": [
+      "a Master",
+      "a doctor",
+      "a soldier"
+     ],
+     "answer": 0,
+     "quote": "a clever Master teaches a young learner a job"
+    },
+    "iCan": [
+     "I can say: The Ahîs are honest."
+    ]
+   },
+   {
+    "id": 3,
+    "type": "story",
+    "title": "Shoes on the Roof",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/ahilik%2Fa2%2Fimages%2Fahilik_a2_ch5.jpeg?alt=media&token=8eeed381-817b-4d1f-8bcd-101398236a8a",
+    "content": "They look at the picture on the poster again. “These shoes have got an old story. In the story, there is a young shoemaker,” says Grandma. “He thinks, ‘I am good! I know everything!’ He does not ask his Master. He opens a new shoe shop. He makes shoes, but they are not good. People buy the shoes and wear them. Soon, the shoes fall apart!\n\n“The people go to the Ahî Leader. The Leader looks at the shoes. He wants to show them to everyone. He throws them up on the roof! This is a big warning for the shoemaker. Now, everyone sees the bad shoes. The young shoemaker learns a big lesson: Wait and learn from your Master!”",
+    "vocabulary": [
+     {
+      "word": "shoemaker",
+      "definition": "A person who makes shoes."
+     },
+     {
+      "word": "know",
+      "definition": "When you know something, it is in your head."
+     },
+     {
+      "word": "fall apart",
+      "definition": "Break into pieces."
+     },
+     {
+      "word": "throws",
+      "definition": "Sends something through the air with his hand."
+     },
+     {
+      "word": "warning",
+      "definition": "It tells you: Be careful!"
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "ahilik-pre-a1-quick-3",
+      "title": "Shoes on the Roof",
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "The shoemaker opens a new shop."
+       },
+       {
+        "id": "2",
+        "text": "The shoes fall apart."
+       },
+       {
+        "id": "3",
+        "text": "The Ahî Leader throws the shoes up on the roof."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
+      "explanation": "The answer is in Chapter 3.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: Are the new shoes good?",
+     "options": [
+      "No, they are not.",
+      "Yes, they are.",
+      "There are no shoes."
+     ],
+     "answer": 0,
+     "quote": "He makes shoes, but they are not good."
+    },
+    "iCan": [
+     "I can say: The shoes are not good."
+    ]
+   },
+   {
+    "id": 4,
+    "type": "story",
+    "title": "Not Yet, Ali!",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/ahilik%2Fa2%2Fimages%2Fahilik_a2_ch6.jpeg?alt=media&token=c328421a-adca-444e-bc88-a179ebbeba99",
+    "content": "Next, Zeynep and Grandma see a shiny glass shop. Zeynep sees bright glass cups in the window. “Ooh, pretty!” she says.\n\nGrandma smiles. “I know another Ahî story, Zeynep! Do you want to hear it?”\n\nZeynep jumps with joy. “Yes, please! Tell me, Grandma!”\n\n“Long ago, young Ali works in a glass shop,” says Grandma. “He makes cups with his Master. One day, Ali says, ‘I am ready! I want my own shop.’ The Master says, ‘Not yet, Ali. Wait and learn the secret of good work first.’\n\n“Ali does not listen. He opens a new shop. He makes many cups. Oh no! All the cups break! Ali is sad. He goes back to his Master. ‘I am sorry, Master,’ says Ali. ‘I am not ready. I want to learn more.’ His kind Master gives Ali a big father hug. ‘It is okay, my boy. We all make mistakes. Come, let’s work together.’”",
+    "vocabulary": [
+     {
+      "word": "father hug",
+      "definition": "A big, warm hug from a father."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "ahilik-pre-a1-quick-4",
+      "title": "Not Yet, Ali!",
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What happens to Ali’s cups?",
+      "options": [
+       "They break.",
+       "They fly.",
+       "They are very strong."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer is in Chapter 4.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What does Ali make?",
+     "options": [
+      "cups",
+      "shoes",
+      "cakes"
+     ],
+     "answer": 0,
+     "quote": "He makes cups with his Master."
+    },
+    "iCan": [
+     "I can say: I am sorry. I want to learn more."
+    ]
+   },
+   {
+    "id": 5,
+    "type": "story",
+    "title": "The Secret of the Glass",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/ahilik%2Fa2%2Fimages%2Fahilik_a2_ch7.jpeg?alt=media&token=b45033ba-25d7-4329-8b85-c753143b1c3f",
+    "content": "Grandma and Zeynep look inside the glass shop. A master is working with hot glass. He blows on the glass. Puff!\n\n“Look, Zeynep!” whispers Grandma. “Here is the secret! Long ago, young Ali and his Master do the same thing. They go into a dark room. A little light comes in. The Master holds a hot glass cup in the light. In the glass, there is a small air bubble! He blows on the glass a little. Puff! The small bubble is gone! Ali smiles. ‘Aha! The bubbles break the cups!’\n\n“Now, Ali knows the secret of the job. The Turkish name of this secret is ‘püf noktası.’ He works hard and makes strong, shiny cups. His Master says, ‘Now, you are ready, Master Ali!’”\n\nGrandma buys a shiny glass cup from the shop for Zeynep. “Remember, Zeynep,” says Grandma. “Listen to your Master and learn well. That is the secret of good work!”\n\nZeynep holds her cup and smiles. “I love the Bedesten Bazaar!”",
+    "vocabulary": [
+     {
+      "word": "blows",
+      "definition": "Sends air out of his mouth."
+     },
+     {
+      "word": "whispers",
+      "definition": "Speaks very quietly."
+     },
+     {
+      "word": "secret",
+      "definition": "Something only a few people know."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "ahilik-pre-a1-quick-5",
+      "title": "The Secret of the Glass",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "Ali and his Master go into a dark room.",
+         "Grandma buys a glass cup."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "Ali never makes strong cups."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "Ali and his Master go into a dark room.",
+        "Grandma buys a glass cup."
+       ],
+       "False": [
+        "Ali never makes strong cups."
+       ]
+      },
+      "explanation": "The answer is in Chapter 5.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What is in the glass?",
+     "options": [
+      "an air bubble",
+      "a fish",
+      "some tea"
+     ],
+     "answer": 0,
+     "quote": "In the glass, there is a small air bubble!"
+    },
+    "iCan": [
+     "I can say: Ali knows the secret."
+    ]
+   },
+   {
+    "id": 6,
+    "type": "glossary",
+    "title": "Master Glossary",
+    "content": "All the words of the story in one place.",
+    "image": "",
+    "vocabulary": [
+     {
+      "word": "gifts",
+      "definition": "Things you give to people you love.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "The Old Bazaar",
+      "storyExample": "People buy gifts, clothes, and shoes."
+     },
+     {
+      "word": "poster",
+      "definition": "A big picture on a wall.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "The Old Bazaar",
+      "storyExample": "In the middle of the market, they see a big poster."
+     },
+     {
+      "word": "roof",
+      "definition": "The top of a house or a shop.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "The Old Bazaar",
+      "storyExample": "There is a picture of shoes on a roof!"
+     },
+     {
+      "word": "points",
+      "definition": "Shows something with a finger.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "The Old Bazaar",
+      "storyExample": "Zeynep points and asks, “Grandma, look at that picture!"
+     },
+     {
+      "word": "Ahîs",
+      "definition": "A group of good workers in old Anatolia.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "“They are the Ahîs."
+     },
+     {
+      "word": "Master",
+      "definition": "A very good worker. He teaches the job to others.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "In the shops, a clever Master teaches a young learner a job."
+     },
+     {
+      "word": "honest",
+      "definition": "An honest person does not lie.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "They are always honest."
+     },
+     {
+      "word": "share",
+      "definition": "Give some of your things to others.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "They share food and help poor people."
+     },
+     {
+      "word": "checks",
+      "definition": "Looks carefully: is it good or bad?",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "The Ahî Leader visits the shops and checks the work."
+     },
+     {
+      "word": "habits",
+      "definition": "Things you do every day.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "There, young learners learn good habits and help others."
+     },
+     {
+      "word": "others",
+      "definition": "Other people.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "There, young learners learn good habits and help others."
+     },
+     {
+      "word": "ready",
+      "definition": "You can start now.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Ahîs",
+      "storyExample": "First, the Master says, ‘You are ready!’”"
+     },
+     {
+      "word": "shoemaker",
+      "definition": "A person who makes shoes.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Shoes on the Roof",
+      "storyExample": "In the story, there is a young shoemaker,” says Grandma."
+     },
+     {
+      "word": "know",
+      "definition": "When you know something, it is in your head.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Shoes on the Roof",
+      "storyExample": "I know everything!’"
+     },
+     {
+      "word": "fall apart",
+      "definition": "Break into pieces.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Shoes on the Roof",
+      "storyExample": "Soon, the shoes fall apart!"
+     },
+     {
+      "word": "throws",
+      "definition": "Sends something through the air with his hand.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Shoes on the Roof",
+      "storyExample": "He throws them up on the roof!"
+     },
+     {
+      "word": "warning",
+      "definition": "It tells you: Be careful!",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "Shoes on the Roof",
+      "storyExample": "This is a big warning for the shoemaker."
+     },
+     {
+      "word": "father hug",
+      "definition": "A big, warm hug from a father.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Not Yet, Ali!",
+      "storyExample": "His kind Master gives Ali a big father hug."
+     },
+     {
+      "word": "blows",
+      "definition": "Sends air out of his mouth.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "The Secret of the Glass",
+      "storyExample": "He blows on the glass."
+     },
+     {
+      "word": "whispers",
+      "definition": "Speaks very quietly.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "The Secret of the Glass",
+      "storyExample": "“Look, Zeynep!” whispers Grandma."
+     },
+     {
+      "word": "secret",
+      "definition": "Something only a few people know.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "The Secret of the Glass",
+      "storyExample": "“Here is the secret!"
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "type": "final-challenge",
+    "title": "Final Challenge",
+    "content": "Answer the questions.",
+    "image": "",
+    "exercises": [
+     {
+      "id": "ahilik-pre-a1-final-1",
+      "type": "multiple-choice",
+      "title": "Who tells Zeynep the stories?",
+      "instructions": "Choose the answer.",
+      "question": "Who tells Zeynep the stories?",
+      "options": [
+       "her grandma",
+       "her mom",
+       "her teacher"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: her grandma.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "ahilik-pre-a1-final-2",
+      "type": "multiple-choice",
+      "title": "Where is the Bedesten Bazaar?",
+      "instructions": "Choose the answer.",
+      "question": "Where is the Bedesten Bazaar?",
+      "options": [
+       "in Konya",
+       "in Kayseri",
+       "in Istanbul"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: in Konya.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "ahilik-pre-a1-final-3",
+      "type": "multiple-choice",
+      "title": "Who throws the bad shoes up on the roof?",
+      "instructions": "Choose the answer.",
+      "question": "Who throws the bad shoes up on the roof?",
+      "options": [
+       "the Ahî Leader",
+       "Ali",
+       "the shoemaker"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: the Ahî Leader.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "ahilik-pre-a1-final-4",
+      "type": "multiple-choice",
+      "title": "What breaks Ali’s cups?",
+      "instructions": "Choose the answer.",
+      "question": "What breaks Ali’s cups?",
+      "options": [
+       "the air bubbles",
+       "the hot tea",
+       "the shoes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: the air bubbles.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "ahilik-pre-a1-final-words",
+      "type": "matching",
+      "title": "Words",
+      "instructions": "Match the word and the meaning.",
+      "question": "What does it mean?",
+      "matchingHeadings": {
+       "left": "Word",
+       "right": "Meaning"
+      },
+      "matchingPairs": [
+       {
+        "left": "gifts",
+        "right": "Things you give to people you love."
+       },
+       {
+        "left": "Ahîs",
+        "right": "A group of good workers in old Anatolia."
+       },
+       {
+        "left": "shoemaker",
+        "right": "A person who makes shoes."
+       },
+       {
+        "left": "father hug",
+        "right": "A big, warm hug from a father."
+       }
+      ],
+      "correctAnswer": {
+       "gifts": "Things you give to people you love.",
+       "Ahîs": "A group of good workers in old Anatolia.",
+       "shoemaker": "A person who makes shoes.",
+       "father hug": "A big, warm hug from a father."
+      },
+      "explanation": "The meanings are in the Word Notes.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Look at the Master Glossary."
+      }
+     },
+     {
+      "id": "ahilik-pre-a1-final-order",
+      "type": "sequencing",
+      "title": "The Story",
+      "instructions": "Put the story in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "Zeynep sees a picture of shoes on a roof."
+       },
+       {
+        "id": "2",
+        "text": "Grandma talks about the Ahîs."
+       },
+       {
+        "id": "3",
+        "text": "The Ahî Leader throws the bad shoes up on the roof."
+       },
+       {
+        "id": "4",
+        "text": "Ali’s new cups break."
+       },
+       {
+        "id": "5",
+        "text": "Ali learns the secret of the glass."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "explanation": "This is the order of the chapters.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Look at the chapters again."
+      }
+     }
+    ]
+   }
+  ],
+  "teacherGuide": [],
+  "selfStudyGuide": []
+ }
+}

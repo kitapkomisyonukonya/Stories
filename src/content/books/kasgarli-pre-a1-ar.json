@@ -1,0 +1,683 @@
+{
+ "schema": 1,
+ "storyId": "kasgarli",
+ "level": "Pre-A1",
+ "language": "ar",
+ "collection": "turkish",
+ "book": {
+  "id": "kasgarli-pre-a1-ar",
+  "title": "Mahmud of Kashgar",
+  "level": "Pre-A1",
+  "baseFontSize": 12,
+  "pages": [
+   {
+    "id": 1,
+    "type": "story",
+    "title": "A Very Old Book",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/kasgarli%2Fa2%2Fimages%2Fkasgarli_a2_ch1.jpeg?alt=media&token=806d693c-a346-4ffc-aa71-7047e8efa81a",
+    "content": "It is a sunny morning at school. Zeynep is in her social studies class. She sits next to her friend, Meryem. Their teacher, Ms. Elif, smiles at the class.\n\n“Good morning, kids!” says Ms. Elif. “Today, we have a great story about a very old book.”\n\nMs. Elif holds up a big picture of a thick, old book. “Look! This is the first Turkish dictionary,” she says. The kids look at the picture. They are surprised! “So, who writes this book?”",
+    "vocabulary": [
+     {
+      "word": "dictionary",
+      "definition": "A book of words. It tells you what words mean."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "kasgarli-pre-a1-quick-1",
+      "title": "A Very Old Book",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "Zeynep sits next to Meryem.",
+         "Ms. Elif is a teacher."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "Ms. Elif has got a picture of a car."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "Zeynep sits next to Meryem.",
+        "Ms. Elif is a teacher."
+       ],
+       "False": [
+        "Ms. Elif has got a picture of a car."
+       ]
+      },
+      "explanation": "The answer is in Chapter 1.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What is the old book?",
+     "options": [
+      "a dictionary",
+      "a cookbook",
+      "a book of maps"
+     ],
+     "answer": 0,
+     "quote": "This is the first Turkish dictionary"
+    },
+    "iCan": [
+     "I can say: This is a very old book."
+    ]
+   },
+   {
+    "id": 2,
+    "type": "story",
+    "title": "The Man on the Horse",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/kasgarli%2Fa2%2Fimages%2Fkasgarli_a2_ch3.jpeg?alt=media&token=107c33e5-ba7a-4c49-ab61-2423cb075d12",
+    "content": "Then, she shows a picture of a man. “His name is Mahmud of Kashgar. He is a clever man, and he writes this dictionary. He lives in a very old Turkish city. Its name is Kashgar. He loves the Turkish language. He travels on his horse and listens to people. He learns Turkish words, songs, and fun stories. Then, he writes them in a big book of words.”\n\nAli raises his hand. “Does he write many words, Ms. Elif?”\n\n“Yes, Ali! He writes thousands of Turkish words,” says Ms. Elif.",
+    "vocabulary": [
+     {
+      "word": "Kashgar",
+      "definition": "A very old Turkish city."
+     },
+     {
+      "word": "raises",
+      "definition": "Puts up."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "kasgarli-pre-a1-quick-2",
+      "title": "The Man on the Horse",
+      "type": "multiple-choice",
+      "instructions": "Choose the answer.",
+      "question": "What does Mahmud learn from people?",
+      "options": [
+       "words, songs, and stories",
+       "games and jobs",
+       "numbers and colors"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer is in Chapter 2.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: How does Mahmud travel?",
+     "options": [
+      "on his horse",
+      "on a ship",
+      "on a bus"
+     ],
+     "answer": 0,
+     "quote": "He travels on his horse and listens to people."
+    },
+    "iCan": [
+     "I can say: His name is Mahmud of Kashgar."
+    ]
+   },
+   {
+    "id": 3,
+    "type": "story",
+    "title": "The Khan’s Idea",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/kasgarli%2Fa2%2Fimages%2Fkasgarli_a2_ch5.jpeg?alt=media&token=0fdfc4d5-7b21-491a-9e8d-c4a2146f6c31",
+    "content": "Meryem looks at the picture of the book. “What else is in the dictionary?” she asks.\n\n“Many interesting things!” says Ms. Elif. “There is a story about an old Turkish khan and twelve animals. One day, the Khan asks his people about an old war, and they give the wrong year! The Khan thinks, ‘My people need a calendar. We must count the years!’ The Turkish people love animals and nature. So, the Khan has got an idea!",
+    "vocabulary": [
+     {
+      "word": "calendar",
+      "definition": "It shows the days, months, and years."
+     },
+     {
+      "word": "count",
+      "definition": "Say the numbers: one, two, three."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "kasgarli-pre-a1-quick-3",
+      "title": "The Khan’s Idea",
+      "type": "drag-drop",
+      "instructions": "True or false?",
+      "question": "Read. Put each sentence in place.",
+      "dragDropGroups": [
+       {
+        "group": "True",
+        "items": [
+         "The Khan asks about an old war.",
+         "The Turkish people love animals."
+        ]
+       },
+       {
+        "group": "False",
+        "items": [
+         "The people give the right year."
+        ]
+       }
+      ],
+      "correctAnswer": {
+       "True": [
+        "The Khan asks about an old war.",
+        "The Turkish people love animals."
+       ],
+       "False": [
+        "The people give the right year."
+       ]
+      },
+      "explanation": "The answer is in Chapter 3.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What do the Khan’s people need?",
+     "options": [
+      "a calendar",
+      "a school",
+      "a bridge"
+     ],
+     "answer": 0,
+     "quote": "My people need a calendar."
+    },
+    "iCan": [
+     "I can say: The Khan has got an idea."
+    ]
+   },
+   {
+    "id": 4,
+    "type": "story",
+    "title": "Twelve Animals",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/kasgarli%2Fa2%2Fimages%2Fkasgarli_a2_ch4.jpeg?alt=media&token=c02e1c4f-6f5f-4a18-9c43-f4f0222dbd9d",
+    "content": "“Here is the story: The Khan goes hunting with his people. He says, ‘Chase the animals to the big river!’ His people run after the animals, and the animals jump into the water. Only twelve animals swim across the river.\n\n“The rat crosses first, so the first year is the Year of the Rat. Next are the ox, the leopard, the rabbit, and the crocodile. After them are the snake, the horse, the sheep, and the monkey. The last three animals are the rooster, the dog, and the pig. So, the Khan gives the twelve years these animal names.”\n\nThe kids laugh and clap.",
+    "vocabulary": [
+     {
+      "word": "hunting",
+      "definition": "Going out to catch wild animals."
+     },
+     {
+      "word": "jump into",
+      "definition": "Go into something with a jump."
+     },
+     {
+      "word": "crosses",
+      "definition": "Goes from one side to the other side."
+     },
+     {
+      "word": "ox",
+      "definition": "A big, strong farm animal."
+     },
+     {
+      "word": "leopard",
+      "definition": "A big wild cat with black spots."
+     },
+     {
+      "word": "crocodile",
+      "definition": "A big animal with a long mouth. It lives in rivers."
+     },
+     {
+      "word": "rooster",
+      "definition": "A male chicken."
+     },
+     {
+      "word": "laugh",
+      "definition": "Make a happy sound: Ha ha!"
+     },
+     {
+      "word": "clap",
+      "definition": "Hit your two hands together to say “Great!”"
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "kasgarli-pre-a1-quick-4",
+      "title": "Twelve Animals",
+      "type": "sequencing",
+      "instructions": "Put the sentences in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "The Khan goes hunting."
+       },
+       {
+        "id": "2",
+        "text": "The animals jump into the water."
+       },
+       {
+        "id": "3",
+        "text": "The Khan gives the years animal names."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3"
+      ],
+      "explanation": "The answer is in Chapter 4.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: Which animal crosses the river first?",
+     "options": [
+      "the rat",
+      "the horse",
+      "the dog"
+     ],
+     "answer": 0,
+     "quote": "The rat crosses first"
+    },
+    "iCan": [
+     "I can say the names of the twelve animals."
+    ]
+   },
+   {
+    "id": 5,
+    "type": "story",
+    "title": "A Big Treasure",
+    "image": "https://firebasestorage.googleapis.com/v0/b/gen-lang-client-0373200489.firebasestorage.app/o/kasgarli%2Fa2%2Fimages%2Fkasgarli_a2_ch7.jpeg?alt=media&token=e1e48600-97aa-4c5b-b98c-c0fea41aa791",
+    "content": "“Look here, too,” says Ms. Elif. She points to a colorful page in the picture. “Mahmud of Kashgar draws a world map! Japan is on this map. It is the first world map with Japan on it!”\n\n“Wow, that is amazing!” says Zeynep. “I see Japan on the map!”\n\nThe school bell rings. Ring, ring!\n\nMs. Elif puts the pictures down. “This book is a big treasure for us,” she says. “It teaches us about old Turkish games, clothes, food, and our nice Turkish words.”\n\nZeynep smiles at Meryem and Ali. “Turkish is great!” says Zeynep.\n\nThe kids are very happy. They learn something wonderful today.",
+    "vocabulary": [
+     {
+      "word": "points to",
+      "definition": "Shows something with a finger."
+     },
+     {
+      "word": "draws",
+      "definition": "Makes a picture with a pen or a pencil."
+     },
+     {
+      "word": "treasure",
+      "definition": "Something very important and special."
+     }
+    ],
+    "hotspots": [],
+    "exercises": [
+     {
+      "id": "kasgarli-pre-a1-quick-5",
+      "title": "A Big Treasure",
+      "type": "matching",
+      "instructions": "Match the two parts.",
+      "question": "Read and match.",
+      "matchingHeadings": {
+       "left": "Who or what?",
+       "right": "What do you know?"
+      },
+      "matchingPairs": [
+       {
+        "left": "Mahmud",
+        "right": "draws a world map"
+       },
+       {
+        "left": "Japan",
+        "right": "is on the map"
+       },
+       {
+        "left": "The school bell",
+        "right": "rings"
+       }
+      ],
+      "correctAnswer": {
+       "Mahmud": "draws a world map",
+       "Japan": "is on the map",
+       "The school bell": "rings"
+      },
+      "explanation": "The answer is in Chapter 5.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Read the chapter again."
+      }
+     }
+    ],
+    "languageFocusExercises": [],
+    "beforeYouRead": {
+     "kind": "guess",
+     "question": "Guess: What does Mahmud draw?",
+     "options": [
+      "a world map",
+      "a big house",
+      "a ship"
+     ],
+     "answer": 0,
+     "quote": "Mahmud of Kashgar draws a world map!"
+    },
+    "iCan": [
+     "I can say: Turkish is great!"
+    ]
+   },
+   {
+    "id": 6,
+    "type": "glossary",
+    "title": "Master Glossary",
+    "content": "All the words of the story in one place.",
+    "image": "",
+    "vocabulary": [
+     {
+      "word": "dictionary",
+      "definition": "A book of words. It tells you what words mean.",
+      "level": "Pre-A1",
+      "chapter": 1,
+      "chapterTitle": "A Very Old Book",
+      "storyExample": "This is the first Turkish dictionary,” she says."
+     },
+     {
+      "word": "Kashgar",
+      "definition": "A very old Turkish city.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Man on the Horse",
+      "storyExample": "“His name is Mahmud of Kashgar."
+     },
+     {
+      "word": "raises",
+      "definition": "Puts up.",
+      "level": "Pre-A1",
+      "chapter": 2,
+      "chapterTitle": "The Man on the Horse",
+      "storyExample": "Ali raises his hand."
+     },
+     {
+      "word": "calendar",
+      "definition": "It shows the days, months, and years.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "The Khan’s Idea",
+      "storyExample": "The Khan thinks, ‘My people need a calendar."
+     },
+     {
+      "word": "count",
+      "definition": "Say the numbers: one, two, three.",
+      "level": "Pre-A1",
+      "chapter": 3,
+      "chapterTitle": "The Khan’s Idea",
+      "storyExample": "We must count the years!’"
+     },
+     {
+      "word": "hunting",
+      "definition": "Going out to catch wild animals.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "“Here is the story: The Khan goes hunting with his people."
+     },
+     {
+      "word": "jump into",
+      "definition": "Go into something with a jump.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "His people run after the animals, and the animals jump into the water."
+     },
+     {
+      "word": "crosses",
+      "definition": "Goes from one side to the other side.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "“The rat crosses first, so the first year is the Year of the Rat."
+     },
+     {
+      "word": "ox",
+      "definition": "A big, strong farm animal.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "Next are the ox, the leopard, the rabbit, and the crocodile."
+     },
+     {
+      "word": "leopard",
+      "definition": "A big wild cat with black spots.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "Next are the ox, the leopard, the rabbit, and the crocodile."
+     },
+     {
+      "word": "crocodile",
+      "definition": "A big animal with a long mouth. It lives in rivers.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "Next are the ox, the leopard, the rabbit, and the crocodile."
+     },
+     {
+      "word": "rooster",
+      "definition": "A male chicken.",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "The last three animals are the rooster, the dog, and the pig."
+     },
+     {
+      "word": "laugh",
+      "definition": "Make a happy sound: Ha ha!",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "The kids laugh and clap."
+     },
+     {
+      "word": "clap",
+      "definition": "Hit your two hands together to say “Great!”",
+      "level": "Pre-A1",
+      "chapter": 4,
+      "chapterTitle": "Twelve Animals",
+      "storyExample": "The kids laugh and clap."
+     },
+     {
+      "word": "points to",
+      "definition": "Shows something with a finger.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "A Big Treasure",
+      "storyExample": "She points to a colorful page in the picture."
+     },
+     {
+      "word": "draws",
+      "definition": "Makes a picture with a pen or a pencil.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "A Big Treasure",
+      "storyExample": "“Mahmud of Kashgar draws a world map!"
+     },
+     {
+      "word": "treasure",
+      "definition": "Something very important and special.",
+      "level": "Pre-A1",
+      "chapter": 5,
+      "chapterTitle": "A Big Treasure",
+      "storyExample": "“This book is a big treasure for us,” she says."
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "type": "final-challenge",
+    "title": "Final Challenge",
+    "content": "Answer the questions.",
+    "image": "",
+    "exercises": [
+     {
+      "id": "kasgarli-pre-a1-final-1",
+      "type": "multiple-choice",
+      "title": "Who tells the kids the story?",
+      "instructions": "Choose the answer.",
+      "question": "Who tells the kids the story?",
+      "options": [
+       "Ms. Elif",
+       "Grandma",
+       "Ali"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: Ms. Elif.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "kasgarli-pre-a1-final-2",
+      "type": "multiple-choice",
+      "title": "Who writes the first Turkish dictionary?",
+      "instructions": "Choose the answer.",
+      "question": "Who writes the first Turkish dictionary?",
+      "options": [
+       "Mahmud of Kashgar",
+       "the Khan",
+       "Meryem"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: Mahmud of Kashgar.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "kasgarli-pre-a1-final-3",
+      "type": "multiple-choice",
+      "title": "How many animals swim across the river?",
+      "instructions": "Choose the answer.",
+      "question": "How many animals swim across the river?",
+      "options": [
+       "twelve",
+       "two",
+       "twenty"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: twelve.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "kasgarli-pre-a1-final-4",
+      "type": "multiple-choice",
+      "title": "Which country is on Mahmud’s map?",
+      "instructions": "Choose the answer.",
+      "question": "Which country is on Mahmud’s map?",
+      "options": [
+       "Japan",
+       "Spain",
+       "Brazil"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The answer: Japan.",
+      "feedback": {
+       "correct": "Yes!",
+       "incorrect": "Read the story again."
+      }
+     },
+     {
+      "id": "kasgarli-pre-a1-final-words",
+      "type": "matching",
+      "title": "Words",
+      "instructions": "Match the word and the meaning.",
+      "question": "What does it mean?",
+      "matchingHeadings": {
+       "left": "Word",
+       "right": "Meaning"
+      },
+      "matchingPairs": [
+       {
+        "left": "dictionary",
+        "right": "A book of words. It tells you what words mean."
+       },
+       {
+        "left": "Kashgar",
+        "right": "A very old Turkish city."
+       },
+       {
+        "left": "calendar",
+        "right": "It shows the days, months, and years."
+       },
+       {
+        "left": "hunting",
+        "right": "Going out to catch wild animals."
+       }
+      ],
+      "correctAnswer": {
+       "dictionary": "A book of words. It tells you what words mean.",
+       "Kashgar": "A very old Turkish city.",
+       "calendar": "It shows the days, months, and years.",
+       "hunting": "Going out to catch wild animals."
+      },
+      "explanation": "The meanings are in the Word Notes.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Look at the Master Glossary."
+      }
+     },
+     {
+      "id": "kasgarli-pre-a1-final-order",
+      "type": "sequencing",
+      "title": "The Story",
+      "instructions": "Put the story in order.",
+      "question": "What happens first?",
+      "sequencingItems": [
+       {
+        "id": "1",
+        "text": "Ms. Elif shows a picture of an old book."
+       },
+       {
+        "id": "2",
+        "text": "Ms. Elif talks about Mahmud of Kashgar."
+       },
+       {
+        "id": "3",
+        "text": "The Khan asks about an old war."
+       },
+       {
+        "id": "4",
+        "text": "Twelve animals swim across the river."
+       },
+       {
+        "id": "5",
+        "text": "Zeynep sees Japan on the map."
+       }
+      ],
+      "correctAnswer": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "explanation": "This is the order of the chapters.",
+      "feedback": {
+       "correct": "Well done!",
+       "incorrect": "Look at the chapters again."
+      }
+     }
+    ]
+   }
+  ],
+  "teacherGuide": [],
+  "selfStudyGuide": []
+ }
+}

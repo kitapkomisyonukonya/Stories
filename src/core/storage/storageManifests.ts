@@ -227,6 +227,11 @@ export const storageManifests: Record<string, BookAssetManifest> = {
   // 2026-12-21: new Pre-A1 text (hoca), old recordings unlinked until it is voiced again.
   [manifestKey('ibnJubayr', 'Pre-A1')]: media([], [], []),
   [manifestKey('yunusEmre', 'Pre-A1')]: media([], ['yunusEmre/pre-a1/audio'], ['yunusEmre/pre-a1/audio/arabic_audio']),
+  // 2026-12-25: hidden Pre-A1 editions, not voiced yet.
+  [manifestKey('ahilik', 'Pre-A1')]: media([], [], []),
+  [manifestKey('gevherNesibe', 'Pre-A1')]: media([], [], []),
+  [manifestKey('kasgarli', 'Pre-A1')]: media([], [], []),
+  [manifestKey('nuh', 'Pre-A1')]: media([], [], []),
   [manifestKey('zeroWaste', 'Pre-A1')]: media([], ['zeroWaste/pre-a1/audio'], ['zeroWaste/pre-a1/audio/arabic_audio']),
 
 };
