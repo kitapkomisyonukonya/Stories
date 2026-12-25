@@ -1,6 +1,9 @@
 import { detectDevice } from './feedback';
 import { parseHashRoute } from './hashRoute';
 import { isStandalone } from './pwa';
+import { previewMode } from './previewMode';
+import { isEnglishOnlyEdition, isHiddenEdition, isHiddenStory } from '../core/content/storyCatalog';
+import type { Level } from '../types';
 
 /**
  * Anonymous usage counts for the content panel's "İstatistikler" page.
@@ -11,6 +14,8 @@ import { isStandalone } from './pwa';
  * sent, and the server keeps only totals per day. The browser keeps three marks of its own so the
  * same device is not counted twice ("counted today", "seen before", "installed"); they never
  * leave the device. A visitor who asked not to be tracked (Do Not Track) is not counted at all.
+ * Hidden books and levels are not counted, and neither is a browser in preview mode (?gizli=…):
+ * only the team and the reviewing teachers open those, and the numbers are about readers.
  */
 
 const ENDPOINT = '/stats-api/hit';
@@ -30,7 +35,7 @@ const sessionOnce = new Set<string>();
 
 const allowed = () => {
   try {
-    if (!import.meta.env.PROD || navigator.doNotTrack === '1') return false;
+    if (!import.meta.env.PROD || navigator.doNotTrack === '1' || previewMode) return false;
     // The app shown inside the content panel is the team at work, not a reader.
     if (window.top !== window.self && window.top?.location.pathname.startsWith('/panel')) return false;
     return true;
@@ -103,9 +108,22 @@ const countInstall = (how: string) => {
   add({ k: 'install', os: os(), how });
 };
 
-const currentBook = () => {
+/** A book or level readers cannot see on the shelf (opened from a preview link). */
+const isHiddenBook = (storyId: string, level: string, lang: string) =>
+  isHiddenStory(storyId) || isHiddenEdition(storyId, level as Level) || (lang === 'ar' && isEnglishOnlyEdition(storyId, level as Level));
+
+const currentRoute = () => {
   const route = parseHashRoute(window.location.hash);
   return route ? { s: route.storyId, l: route.level, lang: appLang(), p: route.pageIndex + 1 } : null;
+};
+
+const currentBook = () => {
+  const book = currentRoute();
+  return book && !isHiddenBook(book.s, book.l, book.lang) ? book : null;
+};
+const inHiddenBook = () => {
+  const route = currentRoute();
+  return Boolean(route && isHiddenBook(route.s, route.l, route.lang));
 };
 
 const watchRoute = () => {
@@ -117,6 +135,7 @@ const watchRoute = () => {
 
 /** One use of a feature (a PDF, the journal, a guide…), at most once per visit for each book. */
 export const countFeature = (feature: StatsFeature) => {
+  if (inHiddenBook()) return;
   const book = currentBook();
   add({ k: 'feature', f: feature, ...(book ? { s: book.s, l: book.l } : {}) }, `feature|${feature}|${book?.s ?? ''}|${book?.l ?? ''}`);
 };
@@ -149,7 +168,7 @@ export const startStats = () => {
     'play',
     event => {
       const target = event.target as HTMLMediaElement | null;
-      if (!target || target.tagName !== 'AUDIO') return;
+      if (!target || target.tagName !== 'AUDIO' || inHiddenBook()) return;
       const book = currentBook();
       const src = target.currentSrc || target.src || '';
       add({ k: 'audio', ...(book ? { s: book.s, l: book.l, lang: book.lang } : {}) }, `audio|${src}`);

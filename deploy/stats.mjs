@@ -40,7 +40,8 @@ const SYSTEMS = new Set(['android', 'ios', 'windows', 'mac', 'linux', 'chromeos'
 const LANGS = new Set(['en', 'ar']);
 const LEVELS = new Set(['Pre-A1', 'A1', 'A2', 'B1', 'B2']);
 const FEATURES = new Set(['offline', 'pdf', 'journal', 'teacher-guide', 'self-study']);
-const STORY = /^[a-z0-9-]{1,40}$/;
+// Book ids as the app's routes use them (adam, yunusEmre, zeroWaste…).
+const STORY = /^[A-Za-z0-9-]{1,40}$/;
 
 const turkeyTime = date => new Date(date.getTime() + TURKEY_OFFSET_MS);
 export const dayOf = date => turkeyTime(date).toISOString().slice(0, 10);
