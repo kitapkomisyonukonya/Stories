@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "backlogPaused": true,
   "requests": [
     {
       "id": "yunus-b1-ch11-rowan-20260928-hadith-love-fix",
@@ -7390,6 +7391,73 @@
       "modelId": "eleven_v4",
       "speed": 1.0,
       "stability": 0.5
+    },
+    {
+      "id": "mecca-b2-ch6-rowan-20261228-impassable",
+      "enabled": true,
+      "allowOverwrite": true,
+      "chapterNumber": 6,
+      "storagePath": "mecca/b2/audio/05_Chapter_6_Sacred_Months_and_Trade.mp3",
+      "narrationText": "Sacred Months and Trade\n\nDuring this period, the Silk Road—the most important of the eastern trade routes that connected the Indian Ocean to the Mediterranean—became impassable in the 6th century CE due to the wars between the Byzantine and Sassanid empires. This made the Red Sea route and the overland route through Arabia highly important.\n\nThe safe environment created by the sacred months made it possible for more people to perform the Hajj. The sacred months are the four lunar months in which fighting is prohibited: Dhu al-Qadah, Dhu al-Hijjah, Muharram, and Rajab. During this period, people focus on worship, show respect, and refrain from sinning, so that there is an atmosphere of peace. (During the pre-Islamic Jahiliyyah period, the Arabs continued to visit the Ka’ba and the sacred sites in its neighborhood. Pagan people would walk around the Ka’ba, perform the sa’y between Safa and Marwah, and stand in Arafat.)\n\nHajj also meant livelier trade. In addition, major trade festivals such as Ukaz, Majannah, and Dhul-Majaz were also held during the sacred months. They were particularly held during the Hajj season, and after people attended these fairs, they went to Arafat.\n\nBecause of its extensive trade activities, Mecca was described as the “Republic of Traders.”\n\nSo, at the beginning of the 7th century, the Quraysh gained control of the most important trade route and wealth in Arabia.",
+      "bookText": "Sacred Months and Trade\n\nDuring this period, the Silk Road—the most important of the eastern trade routes that connected the Indian Ocean to the Mediterranean—became impassable in the 6th century CE due to the wars between the Byzantine and Sassanid empires. This made the Red Sea route and the overland route through Arabia highly important.\n\nThe safe environment created by the sacred months made it possible for more people to perform the Hajj. The sacred months are the four lunar months in which fighting is prohibited: Dhu al-Qadah, Dhu al-Hijjah, Muharram, and Rajab. During this period, people focus on worship, show respect, and refrain from sinning, so that there is an atmosphere of peace. (During the pre-Islamic Jahiliyyah period, the Arabs continued to visit the Ka’ba and the sacred sites in its neighborhood. Pagan people would walk around the Ka’ba, perform the sa’y between Safa and Marwah, and stand in Arafat.)\n\nHajj also meant livelier trade. In addition, major trade festivals such as Ukaz, Majannah, and Dhul-Majaz were also held during the sacred months. They were particularly held during the Hajj season, and after people attended these fairs, they went to Arafat.\n\nBecause of its extensive trade activities, Mecca was described as the “Republic of Traders.”\n\nSo, at the beginning of the 7th century, the Quraysh gained control of the most important trade route and wealth in Arabia.",
+      "patch": {
+        "baseRequestId": "mecca-b2-ch6-rowan-20261030-revoice",
+        "baseNarrationText": "Sacred Months and Trade\n\nDuring this period, the Silk Road—the most important of the eastern trade routes that connected the Indian Ocean to the Mediterranean—became unusable in the 6th century CE due to the wars between the Byzantine and Sassanid empires. This made the Red Sea route and the overland route through Arabia highly important.\n\nThe safe environment created by the sacred months made it possible for more people to perform the Hajj. The sacred months are the four lunar months in which fighting is prohibited: Dhu al-Qadah, Dhu al-Hijjah, Muharram, and Rajab. During this period, people focus on worship, show respect, and refrain from sinning, so that there is an atmosphere of peace. (During the pre-Islamic Jahiliyyah period, the Arabs continued to visit the Ka’ba and the sacred sites in its neighborhood. Pagan people would walk around the Ka’ba, perform the sa’y between Safa and Marwah, and stand in Arafat.)\n\nHajj also meant livelier trade. In addition, major trade festivals such as Ukaz, Majannah, and Dhul-Majaz were also held during the sacred months. They were particularly held during the Hajj season, and after people attended these fairs, they went to Arafat.\n\nBecause of its extensive trade activities, Mecca was described as the “Republic of Traders.”\n\nSo, at the beginning of the 7th century, the Quraysh gained control of the most important trade route and wealth in Arabia."
+      }
+    },
+    {
+      "id": "ibnjubayr-pre-a1-ch1-rowan-20261228",
+      "enabled": true,
+      "allowOverwrite": true,
+      "chapterNumber": 1,
+      "storagePath": "ibnJubayr/pre-a1/audio-v2/ibnJubayr_pre-a1_ch1.mp3",
+      "narrationText": "Al-Andalus\n\nIt is story time! Zeynep and Grandma are in the living room. They have got an old map and a big book.\n\nGrandma points to Spain on the map. “Look, Zeynep! This is Al-Andalus,” she says. “It is a wonderful place. It is also the home of a great traveler, Ibn Jubayr. Listen! I know you love travel stories!”\n\nZeynep looks at the map. “Ooh, I am ready, Grandma!” she says.\n\nGrandma smiles and starts her story:\n\n“Al-Andalus is the old name for Spain. Muslims rule here for many years. All people live, work, and study together. It is an amazing place because people do great things here!\n\n“There are big, beautiful cities. There are lovely houses, nice gardens, and big libraries.\n\n“People there write great books. They are very good at science and writing. Many famous doctors and writers live there.\n\n“And look here, near the sea! This city is Valencia. Our hero, Ibn Jubayr, is from Valencia. He loves books and travel!”",
+      "bookText": "Al-Andalus\n\nIt is story time! Zeynep and Grandma are in the living room. They have got an old map and a big book.\n\nGrandma points to Spain on the map. “Look, Zeynep! This is Al-Andalus,” she says. “It is a wonderful place. It is also the home of a great traveler, Ibn Jubayr. Listen! I know you love travel stories!”\n\nZeynep looks at the map. “Ooh, I am ready, Grandma!” she says.\n\nGrandma smiles and starts her story:\n\n“Al-Andalus is the old name for Spain. Muslims rule here for many years. All people live, work, and study together. It is an amazing place because people do great things here!\n\n“There are big, beautiful cities. There are lovely houses, nice gardens, and big libraries.\n\n“People there write great books. They are very good at science and writing. Many famous doctors and writers live there.\n\n“And look here, near the sea! This city is Valencia. Our hero, Ibn Jubayr, is from Valencia. He loves books and travel!”"
+    },
+    {
+      "id": "ibnjubayr-pre-a1-ch2-rowan-20261228",
+      "enabled": true,
+      "allowOverwrite": true,
+      "chapterNumber": 2,
+      "storagePath": "ibnJubayr/pre-a1/audio-v2/ibnJubayr_pre-a1_ch2.mp3",
+      "narrationText": "A Big Dream\n\nZeynep’s eyes shine. “Grandma, Ibn Battuta and Marco Polo are famous travelers. Is Ibn Jubayr a great traveler, too?” she asks.\n\n“Yes, he is!” says Grandma. “Ibn Jubayr is clever and brave. He works for the sultan of Granada, but he has got a big dream. He wants to go to Mecca for Hajj. He wants to see the world, too!\n\n“It is the year 1183. He packs his bag and starts his long trip. He takes a thick notebook with him. Every day, he writes about the new cities and people.\n\n“First, he gets on a big ship. The sea is wild! There are scary storms, and the waves are very big. But Ibn Jubayr is safe.",
+      "bookText": "A Big Dream\n\nZeynep’s eyes shine. “Grandma, Ibn Battuta and Marco Polo are famous travelers. Is Ibn Jubayr a great traveler, too?” she asks.\n\n“Yes, he is!” says Grandma. “Ibn Jubayr is clever and brave. He works for the sultan of Granada, but he has got a big dream. He wants to go to Mecca for Hajj. He wants to see the world, too!\n\n“It is the year 1183. He packs his bag and starts his long trip. He takes a thick notebook with him. Every day, he writes about the new cities and people.\n\n“First, he gets on a big ship. The sea is wild! There are scary storms, and the waves are very big. But Ibn Jubayr is safe."
+    },
+    {
+      "id": "ibnjubayr-pre-a1-ch3-rowan-20261228",
+      "enabled": true,
+      "allowOverwrite": true,
+      "chapterNumber": 3,
+      "storagePath": "ibnJubayr/pre-a1/audio-v2/ibnJubayr_pre-a1_ch3.mp3",
+      "narrationText": "In Egypt\n\n“He goes to Egypt. Egypt is a big, old country. First, he visits a very big lighthouse there. It is super tall! Then, he sees the big pyramids. Saladin is the sultan of Egypt. He is very kind. He always helps people. He builds hospitals and schools.”",
+      "bookText": "In Egypt\n\n“He goes to Egypt. Egypt is a big, old country. First, he visits a very big lighthouse there. It is super tall! Then, he sees the big pyramids. Saladin is the sultan of Egypt. He is very kind. He always helps people. He builds hospitals and schools.”"
+    },
+    {
+      "id": "ibnjubayr-pre-a1-ch4-rowan-20261228",
+      "enabled": true,
+      "allowOverwrite": true,
+      "chapterNumber": 4,
+      "storagePath": "ibnJubayr/pre-a1/audio-v2/ibnJubayr_pre-a1_ch4.mp3",
+      "narrationText": "To Mecca\n\nGrandma moves her finger across the map to the desert.\n\n“Then, he goes across the hot desert. He is with a big group of camels and people. There are big, beautiful tents here. They are like moving palaces!\n\n“Finally, he arrives in Mecca. Mecca is a city between mountains. Thousands of people come here from all over the world! Mecca is small, but there is a place for everyone. It is wonderful! They pray at the Ka’ba together. Ibn Jubayr is very happy.",
+      "bookText": "To Mecca\n\nGrandma moves her finger across the map to the desert.\n\n“Then, he goes across the hot desert. He is with a big group of camels and people. There are big, beautiful tents here. They are like moving palaces!\n\n“Finally, he arrives in Mecca. Mecca is a city between mountains. Thousands of people come here from all over the world! Mecca is small, but there is a place for everyone. It is wonderful! They pray at the Ka’ba together. Ibn Jubayr is very happy."
+    },
+    {
+      "id": "ibnjubayr-pre-a1-ch5-rowan-20261228",
+      "enabled": true,
+      "allowOverwrite": true,
+      "chapterNumber": 5,
+      "storagePath": "ibnJubayr/pre-a1/audio-v2/ibnJubayr_pre-a1_ch5.mp3",
+      "narrationText": "The Way Home\n\n“After Mecca, he visits many big cities. There are lovely mosques and many friendly people in every city.\n\n“On his way home, there is another big storm on the sea. His ship hits the ground near an island! It is very scary, but a kind king helps them. Finally, it is the year 1185! Ibn Jubayr arrives back home in Spain. He is safe and happy.”",
+      "bookText": "The Way Home\n\n“After Mecca, he visits many big cities. There are lovely mosques and many friendly people in every city.\n\n“On his way home, there is another big storm on the sea. His ship hits the ground near an island! It is very scary, but a kind king helps them. Finally, it is the year 1185! Ibn Jubayr arrives back home in Spain. He is safe and happy.”"
+    },
+    {
+      "id": "ibnjubayr-pre-a1-ch6-rowan-20261228",
+      "enabled": true,
+      "allowOverwrite": true,
+      "chapterNumber": 6,
+      "storagePath": "ibnJubayr/pre-a1/audio-v2/ibnJubayr_pre-a1_ch6.mp3",
+      "narrationText": "A Famous Book\n\nGrandma points to the big book on the table. “He has got many notes in his thick notebook. He reads them. Then, he writes this famous book! Its name is Rihla. It means ‘Journey.’ Today, people all around the world read his story.\n\n“He has got one message for you: ‘Read, learn, and see the world!’”\n\nZeynep smiles and hugs Grandma. “Ibn Jubayr is amazing! I want a notebook for my adventures, too!”\n\nGrandma laughs. “Let’s get a notebook for you right now, my little traveler!”",
+      "bookText": "A Famous Book\n\nGrandma points to the big book on the table. “He has got many notes in his thick notebook. He reads them. Then, he writes this famous book! Its name is Rihla. It means ‘Journey.’ Today, people all around the world read his story.\n\n“He has got one message for you: ‘Read, learn, and see the world!’”\n\nZeynep smiles and hugs Grandma. “Ibn Jubayr is amazing! I want a notebook for my adventures, too!”\n\nGrandma laughs. “Let’s get a notebook for you right now, my little traveler!”"
     }
   ]
 }

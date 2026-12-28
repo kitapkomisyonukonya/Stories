@@ -185,7 +185,15 @@ def load_requests() -> list[dict[str, Any]]:
         if isinstance(item, dict) and item.get("enabled", True):
             latest_by_path[str(item.get("storagePath", ""))] = item
     # Backlog requests (whole hidden sets) wait behind everything else, as in the English queue.
-    return sorted(latest_by_path.values(), key=lambda item: bool(item.get("backlog")))
+    chosen = list(latest_by_path.values())
+    # "backlogPaused": true at the top of the file holds every backlog request (user 2026-12-28:
+    # hidden books get no audio for now). They are dropped after the per-path choice above, so an
+    # older request for the same path never takes their place.
+    if payload.get("backlogPaused"):
+        held = sum(1 for item in chosen if item.get("backlog"))
+        chosen = [item for item in chosen if not item.get("backlog")]
+        log(f"Backlog paused: {held} backlog requests held.")
+    return sorted(chosen, key=lambda item: bool(item.get("backlog")))
 
 
 def patch_item(

@@ -224,8 +224,9 @@ export const storageManifests: Record<string, BookAssetManifest> = {
   [manifestKey('ibrahim', 'Pre-A1')]: media([], ['ibrahim/pre-a1/audio'], ['ibrahim/pre-a1/audio/arabic_audio']),
   [manifestKey('musa', 'Pre-A1')]: media([], ['musa/pre-a1/audio'], ['musa/pre-a1/audio/arabic_audio']),
   [manifestKey('mecca', 'Pre-A1')]: media([], ['mecca/pre-a1/audio'], ['mecca/pre-a1/audio/arabic_audio']),
-  // 2026-12-21: new Pre-A1 text (hoca), old recordings unlinked until it is voiced again.
-  [manifestKey('ibnJubayr', 'Pre-A1')]: media([], [], []),
+  // 2026-12-21: new Pre-A1 text (hoca); the old recordings stay unlinked. 2026-12-28: the new text is
+  // voiced into a fresh folder, so a chapter shows audio only once its new recording exists.
+  [manifestKey('ibnJubayr', 'Pre-A1')]: media([], ['ibnJubayr/pre-a1/audio-v2'], []),
   [manifestKey('yunusEmre', 'Pre-A1')]: media([], ['yunusEmre/pre-a1/audio'], ['yunusEmre/pre-a1/audio/arabic_audio']),
   // 2026-12-25: hidden Pre-A1 editions, not voiced yet.
   [manifestKey('ahilik', 'Pre-A1')]: media([], [], []),
